@@ -39604,7 +39604,12 @@
         "marginHigh": 16.558923791550164,
         "totalLow": 201.18682025571167,
         "totalHigh": 250.79125885337652
-      }
+      },
+      "actual": {
+        "home": 91,
+        "away": 116
+      },
+      "settledAt": "2026-11-29T02:35:10.286Z"
     },
     {
       "id": "2026:401910047",
@@ -39761,7 +39766,12 @@
         "marginHigh": 24.515908143020496,
         "totalLow": 189.16187827888552,
         "totalHigh": 238.76631687655038
-      }
+      },
+      "actual": {
+        "home": 116,
+        "away": 118
+      },
+      "settledAt": "2026-11-29T02:35:10.286Z"
     },
     {
       "id": "2026:401910048",
@@ -41657,39 +41667,39 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T21:15:07.610Z",
+  "updatedAt": "2026-11-29T02:35:10.286Z",
   "model": {
     "status": "validated-learning",
-    "sample": 267,
+    "sample": 269,
     "minimum": 50,
-    "holdout": 67,
+    "holdout": 68,
     "marginWeights": null,
     "totalWeights": [
-      -3.705513153521695,
-      -0.15297548656586613,
-      -1.4730844479014835,
-      0.7395582606604877,
-      0.7890945683606336
+      -3.691239458742692,
+      -0.0849832893995256,
+      -1.5895376073997978,
+      0.7200814797052216,
+      0.7020256343452996
     ],
     "marginValidated": false,
     "totalValidated": true,
-    "marginHoldoutMAE": 9.942068008449533,
-    "marginModelHoldoutMAE": 9.81390875324414,
-    "totalHoldoutMAE": 17.699415392031245,
-    "totalModelHoldoutMAE": 17.041813806491895,
-    "sigmaMargin": 14.181636263518847,
-    "sigmaTotal": 19.32927384404
+    "marginHoldoutMAE": 9.786367630813608,
+    "marginModelHoldoutMAE": 9.616028447793353,
+    "totalHoldoutMAE": 17.85317978225566,
+    "totalModelHoldoutMAE": 17.17132837276338,
+    "sigmaMargin": 14.208445160844045,
+    "sigmaTotal": 19.332035226950303
   },
   "summary": {
-    "n": 267,
-    "winnerAccuracy": 0.6741573033707865,
-    "decisiveAccuracy": 0.6995073891625616,
-    "decisiveN": 203,
-    "scoreMAE": 9.883693059561494,
-    "marginMAE": 10.978527284002999,
-    "totalMAE": 15.706535254563734,
-    "brier": 0.21196685638407262,
-    "margin80Coverage": 0.8014981273408239
+    "n": 269,
+    "winnerAccuracy": 0.6728624535315985,
+    "decisiveAccuracy": 0.696078431372549,
+    "decisiveN": 204,
+    "scoreMAE": 9.890637583960132,
+    "marginMAE": 11.013731661952166,
+    "totalMAE": 15.734832174518004,
+    "brier": 0.2128030435623605,
+    "margin80Coverage": 0.7992565055762082
   },
   "contextCache": {
     "schema": 4,
