@@ -5400,6 +5400,3984 @@
       },
       "notes": "Multi-factor heuristic: current margin and wins, recent form, observed rotation talent, previous two seasons, normalized championship-market prices. Injury and rest adjustments per known game, estimated longer-term availability for playoffs. Missing components reweighted. Random tiebreaks and unknown schedule pairings. Not calibrated.",
       "standingsAsOf": "2026-11-21T22:30:26.376Z"
+    },
+    {
+      "model": "atlas-season-v2",
+      "weights": {
+        "performance": 0.35,
+        "form": 0.1,
+        "roster": 0.25,
+        "history": 0.15,
+        "market": 0.15
+      },
+      "coverage": {
+        "performance": 30,
+        "form": 30,
+        "roster": 30,
+        "history": 30,
+        "market": 30,
+        "injuries": 28,
+        "marketSources": [
+          "polymarket",
+          "kalshi"
+        ],
+        "historicalSeasons": [
+          2026,
+          2025
+        ],
+        "playerCount": 228
+      },
+      "season": 2027,
+      "asOf": "2026-11-30T08:30:26.576Z",
+      "simulations": 10000,
+      "knownGames": 930,
+      "unassignedGames": 4,
+      "scheduleAsOf": "2026-11-30T08:30:25.220Z",
+      "rows": [
+        {
+          "id": "15",
+          "name": "Milwaukee Bucks",
+          "short": "Bucks",
+          "abbr": "MIL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+          "color": "",
+          "conference": "East",
+          "wins": 3,
+          "losses": 18,
+          "currentSeed": 15,
+          "form": -4.2,
+          "rating": -4.1,
+          "factors": {
+            "performance": {
+              "score": -5.4,
+              "weight": 35
+            },
+            "form": {
+              "score": -4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": -3,
+              "weight": 25
+            },
+            "history": {
+              "score": -3,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "4395725",
+              "name": "Tyler Herro",
+              "mpg": 31.5,
+              "value": 31.5
+            },
+            {
+              "id": "5105623",
+              "name": "Kel'el Ware",
+              "mpg": 19.8,
+              "value": 27.9
+            },
+            {
+              "id": "5082206",
+              "name": "Brayden Burries",
+              "mpg": 23.9,
+              "value": 25.6
+            },
+            {
+              "id": "4432848",
+              "name": "Jaime Jaquez Jr.",
+              "mpg": 27.8,
+              "value": 24.4
+            },
+            {
+              "id": "4591725",
+              "name": "Ryan Rollins",
+              "mpg": 24.6,
+              "value": 22.5
+            },
+            {
+              "id": "3134907",
+              "name": "Kyle Kuzma",
+              "mpg": 28,
+              "value": 20.9
+            },
+            {
+              "id": "3133628",
+              "name": "Myles Turner",
+              "mpg": 26.2,
+              "value": 20.1
+            },
+            {
+              "id": "5164559",
+              "name": "Nate Ament",
+              "mpg": 18.7,
+              "value": 15.9
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Myles Turner",
+              "status": "OUT",
+              "until": 1796169600000,
+              "cost": 0.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 0.8,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.4,
+          "remainingGames": 61,
+          "projectedWins": 26.2,
+          "projectedSeed": 13.1,
+          "modeSeed": 15,
+          "seedLow": 10,
+          "seedHigh": 15,
+          "winsLow": 19,
+          "winsHigh": 34,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.2,
+            0.6,
+            1.4,
+            3.1,
+            5.4,
+            8.8,
+            12.4,
+            17.3,
+            22.2,
+            28.5
+          ],
+          "direct": 0.4,
+          "playin": 10.4,
+          "playoffs": 3.6,
+          "semi": 0.8,
+          "conferenceFinal": 0.3,
+          "finals": 0.1,
+          "champion": 0
+        },
+        {
+          "id": "30",
+          "name": "Charlotte Hornets",
+          "short": "Hornets",
+          "abbr": "CHA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+          "color": "",
+          "conference": "East",
+          "wins": 4,
+          "losses": 14,
+          "currentSeed": 14,
+          "form": -5.6000000000000005,
+          "rating": -4.5,
+          "factors": {
+            "performance": {
+              "score": -4.5,
+              "weight": 35
+            },
+            "form": {
+              "score": -5.6,
+              "weight": 10
+            },
+            "roster": {
+              "score": -7.5,
+              "weight": 25
+            },
+            "history": {
+              "score": 0.3,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "4395651",
+              "name": "Coby White",
+              "mpg": 22.4,
+              "value": 28.5
+            },
+            {
+              "id": "3135045",
+              "name": "Grayson Allen",
+              "mpg": 27,
+              "value": 26.7
+            },
+            {
+              "id": "4433249",
+              "name": "Moussa Diabate",
+              "mpg": 30.5,
+              "value": 24.4
+            },
+            {
+              "id": "4396971",
+              "name": "Naz Reid",
+              "mpg": 32.1,
+              "value": 24
+            },
+            {
+              "id": "4433287",
+              "name": "Brandon Miller",
+              "mpg": 31.3,
+              "value": 23.9
+            },
+            {
+              "id": "4576060",
+              "name": "Ryan Kalkbrenner",
+              "mpg": 18.1,
+              "value": 23.3
+            },
+            {
+              "id": "2583632",
+              "name": "Royce O'Neale",
+              "mpg": 19.4,
+              "value": 12.5
+            },
+            {
+              "id": "4602025",
+              "name": "Sion James",
+              "mpg": 27,
+              "value": 10.3
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.2,
+          "remainingGames": 64,
+          "projectedWins": 26.2,
+          "projectedSeed": 13.1,
+          "modeSeed": 15,
+          "seedLow": 10,
+          "seedHigh": 15,
+          "winsLow": 19,
+          "winsHigh": 34,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0.1,
+            0.1,
+            0.4,
+            0.6,
+            1.5,
+            2.6,
+            5.1,
+            8.5,
+            13.2,
+            17.1,
+            22.1,
+            28.7
+          ],
+          "direct": 0.5,
+          "playin": 9.8,
+          "playoffs": 3.3,
+          "semi": 0.6,
+          "conferenceFinal": 0.3,
+          "finals": 0.1,
+          "champion": 0
+        },
+        {
+          "id": "17",
+          "name": "Brooklyn Nets",
+          "short": "Nets",
+          "abbr": "BKN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+          "color": "",
+          "conference": "East",
+          "wins": 5,
+          "losses": 14,
+          "currentSeed": 13,
+          "form": -2.8000000000000003,
+          "rating": -4,
+          "factors": {
+            "performance": {
+              "score": -4.1,
+              "weight": 35
+            },
+            "form": {
+              "score": -2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -1.9,
+              "weight": 25
+            },
+            "history": {
+              "score": -8,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "3064514",
+              "name": "Julius Randle",
+              "mpg": 33.5,
+              "value": 29.9
+            },
+            {
+              "id": "4432194",
+              "name": "Day'Ron Sharpe",
+              "mpg": 24.4,
+              "value": 29.2
+            },
+            {
+              "id": "5279130",
+              "name": "Nolan Traore",
+              "mpg": 22.3,
+              "value": 26.9
+            },
+            {
+              "id": "4278104",
+              "name": "Michael Porter Jr.",
+              "mpg": 32.9,
+              "value": 26.3
+            },
+            {
+              "id": "5101761",
+              "name": "Mikel Brown Jr.",
+              "mpg": 23.7,
+              "value": 21.5
+            },
+            {
+              "id": "5175643",
+              "name": "Egor Demin",
+              "mpg": 23.5,
+              "value": 19.9
+            },
+            {
+              "id": "5107173",
+              "name": "Danny Wolf",
+              "mpg": 22.8,
+              "value": 19.8
+            },
+            {
+              "id": "4712896",
+              "name": "Noah Clowney",
+              "mpg": 21.7,
+              "value": 18.3
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Nolan Traore",
+              "status": "OUT",
+              "until": 1801008000000,
+              "cost": 1.2
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.2,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.2,
+          "remainingGames": 63,
+          "projectedWins": 27.3,
+          "projectedSeed": 12.8,
+          "modeSeed": 15,
+          "seedLow": 10,
+          "seedHigh": 15,
+          "winsLow": 20,
+          "winsHigh": 35,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0.1,
+            0.2,
+            0.4,
+            0.9,
+            2.1,
+            3.6,
+            6.6,
+            10,
+            14.9,
+            18.2,
+            21.5,
+            21.7
+          ],
+          "direct": 0.7,
+          "playin": 13.1,
+          "playoffs": 4.8,
+          "semi": 1.2,
+          "conferenceFinal": 0.4,
+          "finals": 0.1,
+          "champion": 0
+        },
+        {
+          "id": "11",
+          "name": "Indiana Pacers",
+          "short": "Pacers",
+          "abbr": "IND",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "color": "",
+          "conference": "East",
+          "wins": 6,
+          "losses": 14,
+          "currentSeed": 12,
+          "form": -2.8000000000000003,
+          "rating": -2.6,
+          "factors": {
+            "performance": {
+              "score": -2.3,
+              "weight": 35
+            },
+            "form": {
+              "score": -2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -3.3,
+              "weight": 25
+            },
+            "history": {
+              "score": -4.4,
+              "weight": 15
+            },
+            "market": {
+              "score": -0.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 1.2,
+          "rotationPlayers": [
+            {
+              "id": "3149673",
+              "name": "Pascal Siakam",
+              "mpg": 31.8,
+              "value": 30.5
+            },
+            {
+              "id": "4278355",
+              "name": "Obi Toppin",
+              "mpg": 20.5,
+              "value": 25.1
+            },
+            {
+              "id": "4017837",
+              "name": "Ivica Zubac",
+              "mpg": 25,
+              "value": 24.4
+            },
+            {
+              "id": "4592829",
+              "name": "Quenton Jackson",
+              "mpg": 21.6,
+              "value": 23.7
+            },
+            {
+              "id": "3133603",
+              "name": "Kelly Oubre Jr.",
+              "mpg": 24.9,
+              "value": 23.6
+            },
+            {
+              "id": "4395712",
+              "name": "Andrew Nembhard",
+              "mpg": 32.9,
+              "value": 23.1
+            },
+            {
+              "id": "4396909",
+              "name": "Aaron Nesmith",
+              "mpg": 27.6,
+              "value": 16.8
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Quenton Jackson",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 0.5
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 0.5,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 62,
+          "projectedWins": 32,
+          "projectedSeed": 11.1,
+          "modeSeed": 11,
+          "seedLow": 8,
+          "seedHigh": 14,
+          "winsLow": 24,
+          "winsHigh": 40,
+          "seedProb": [
+            0,
+            0.2,
+            0.3,
+            0.6,
+            1.1,
+            2.1,
+            3.3,
+            6,
+            9.4,
+            14,
+            16.2,
+            16,
+            14.2,
+            10.5,
+            6.4
+          ],
+          "direct": 4.2,
+          "playin": 32.7,
+          "playoffs": 16.1,
+          "semi": 4.3,
+          "conferenceFinal": 1.6,
+          "finals": 0.5,
+          "champion": 0.1
+        },
+        {
+          "id": "27",
+          "name": "Washington Wizards",
+          "short": "Wizards",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+          "color": "",
+          "conference": "East",
+          "wins": 7,
+          "losses": 13,
+          "currentSeed": 11,
+          "form": -2.8000000000000003,
+          "rating": -3.8,
+          "factors": {
+            "performance": {
+              "score": -3.2,
+              "weight": 35
+            },
+            "form": {
+              "score": -2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -1.4,
+              "weight": 25
+            },
+            "history": {
+              "score": -10.5,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.1,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.4,
+          "rotationPlayers": [
+            {
+              "id": "6583",
+              "name": "Anthony Davis",
+              "mpg": 34,
+              "value": 35.3
+            },
+            {
+              "id": "4277905",
+              "name": "Trae Young",
+              "mpg": 34.5,
+              "value": 26.8
+            },
+            {
+              "id": "5174563",
+              "name": "Kyshawn George",
+              "mpg": 33.9,
+              "value": 25.9
+            },
+            {
+              "id": "5160992",
+              "name": "Alex Sarr",
+              "mpg": 26.6,
+              "value": 23.9
+            },
+            {
+              "id": "5142718",
+              "name": "AJ Dybantsa",
+              "mpg": 34.5,
+              "value": 21.5
+            },
+            {
+              "id": "5104155",
+              "name": "Bilal Coulibaly",
+              "mpg": 24.8,
+              "value": 17.2
+            },
+            {
+              "id": "5238230",
+              "name": "Tre Johnson",
+              "mpg": 19.7,
+              "value": 14.7
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0,
+          "remainingGames": 62,
+          "projectedWins": 30.3,
+          "projectedSeed": 11.7,
+          "modeSeed": 12,
+          "seedLow": 9,
+          "seedHigh": 14,
+          "winsLow": 23,
+          "winsHigh": 38,
+          "seedProb": [
+            0,
+            0.1,
+            0.1,
+            0.3,
+            0.7,
+            1.1,
+            2.1,
+            3.6,
+            6.9,
+            11.3,
+            15.8,
+            17.5,
+            16.4,
+            14.1,
+            10
+          ],
+          "direct": 2.2,
+          "playin": 24,
+          "playoffs": 9.4,
+          "semi": 2.2,
+          "conferenceFinal": 0.6,
+          "finals": 0.2,
+          "champion": 0
+        },
+        {
+          "id": "4",
+          "name": "Chicago Bulls",
+          "short": "Bulls",
+          "abbr": "CHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+          "color": "",
+          "conference": "East",
+          "wins": 7,
+          "losses": 12,
+          "currentSeed": 10,
+          "form": 1.3999999999999997,
+          "rating": -2,
+          "factors": {
+            "performance": {
+              "score": -2.8,
+              "weight": 35
+            },
+            "form": {
+              "score": 1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": -0.3,
+              "weight": 25
+            },
+            "history": {
+              "score": -3.6,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "4397189",
+              "name": "Jalen Smith",
+              "mpg": 25.6,
+              "value": 31.1
+            },
+            {
+              "id": "4395626",
+              "name": "Tre Jones",
+              "mpg": 20.3,
+              "value": 30.3
+            },
+            {
+              "id": "2595516",
+              "name": "Norman Powell",
+              "mpg": 29.5,
+              "value": 28.2
+            },
+            {
+              "id": "2990984",
+              "name": "Buddy Hield",
+              "mpg": 19.8,
+              "value": 27.8
+            },
+            {
+              "id": "4871145",
+              "name": "Josh Giddey",
+              "mpg": 28.5,
+              "value": 25
+            },
+            {
+              "id": "4711294",
+              "name": "Matas Buzelis",
+              "mpg": 28.5,
+              "value": 25
+            },
+            {
+              "id": "4431687",
+              "name": "Patrick Williams",
+              "mpg": 20.5,
+              "value": 17.6
+            },
+            {
+              "id": "4432822",
+              "name": "Isaac Okoro",
+              "mpg": 24.9,
+              "value": 16
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Josh Giddey",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 0.7
+            },
+            {
+              "name": "Norman Powell",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 0.9
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.6,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 63,
+          "projectedWins": 34.6,
+          "projectedSeed": 10.1,
+          "modeSeed": 10,
+          "seedLow": 7,
+          "seedHigh": 13,
+          "winsLow": 26,
+          "winsHigh": 43,
+          "seedProb": [
+            0.2,
+            0.3,
+            0.8,
+            1.4,
+            2.4,
+            3.8,
+            6,
+            9.2,
+            13.3,
+            16.6,
+            15.4,
+            12.3,
+            8.9,
+            6,
+            3.5
+          ],
+          "direct": 8.8,
+          "playin": 45.1,
+          "playoffs": 26.3,
+          "semi": 6.9,
+          "conferenceFinal": 2.5,
+          "finals": 1.1,
+          "champion": 0.2
+        },
+        {
+          "id": "28",
+          "name": "Toronto Raptors",
+          "short": "Raptors",
+          "abbr": "TOR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+          "color": "",
+          "conference": "East",
+          "wins": 8,
+          "losses": 11,
+          "currentSeed": 9,
+          "form": -2.8000000000000003,
+          "rating": 0,
+          "factors": {
+            "performance": {
+              "score": 0.7,
+              "weight": 35
+            },
+            "form": {
+              "score": -2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -1,
+              "weight": 25
+            },
+            "history": {
+              "score": 0.5,
+              "weight": 15
+            },
+            "market": {
+              "score": 1.7,
+              "weight": 15
+            }
+          },
+          "marketTitle": 3.1,
+          "rotationPlayers": [
+            {
+              "id": "4433134",
+              "name": "Scottie Barnes",
+              "mpg": 34.5,
+              "value": 33.8
+            },
+            {
+              "id": "4395724",
+              "name": "Immanuel Quickley",
+              "mpg": 32.4,
+              "value": 27.5
+            },
+            {
+              "id": "4395625",
+              "name": "RJ Barrett",
+              "mpg": 34.1,
+              "value": 26.8
+            },
+            {
+              "id": "3134908",
+              "name": "Jakob Poeltl",
+              "mpg": 24.9,
+              "value": 23.9
+            },
+            {
+              "id": "4431893",
+              "name": "Jamison Battle",
+              "mpg": 18.7,
+              "value": 21.9
+            },
+            {
+              "id": "5093267",
+              "name": "Collin Murray-Boyles",
+              "mpg": 23.6,
+              "value": 21.9
+            },
+            {
+              "id": "4432241",
+              "name": "Jamal Shead",
+              "mpg": 23.2,
+              "value": 20.6
+            },
+            {
+              "id": "4684272",
+              "name": "Ja'Kobe Walter",
+              "mpg": 31.2,
+              "value": 17.6
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "RJ Barrett",
+              "status": "OUT",
+              "until": 1797120000000,
+              "cost": 1.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.8,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 63,
+          "projectedWins": 39.6,
+          "projectedSeed": 8,
+          "modeSeed": 9,
+          "seedLow": 4,
+          "seedHigh": 12,
+          "winsLow": 31,
+          "winsHigh": 48,
+          "seedProb": [
+            1,
+            2.2,
+            3.4,
+            5.1,
+            6.7,
+            9.5,
+            12.1,
+            14.5,
+            15.1,
+            11.8,
+            8.3,
+            5.1,
+            3.1,
+            1.6,
+            0.6
+          ],
+          "direct": 28,
+          "playin": 53.3,
+          "playoffs": 55.7,
+          "semi": 20.9,
+          "conferenceFinal": 9.1,
+          "finals": 4,
+          "champion": 1.1
+        },
+        {
+          "id": "5",
+          "name": "Cleveland Cavaliers",
+          "short": "Cavaliers",
+          "abbr": "CLE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+          "color": "",
+          "conference": "East",
+          "wins": 9,
+          "losses": 11,
+          "currentSeed": 8,
+          "form": -1.3999999999999997,
+          "rating": 1.4,
+          "factors": {
+            "performance": {
+              "score": 0,
+              "weight": 35
+            },
+            "form": {
+              "score": -1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": 3.1,
+              "weight": 25
+            },
+            "history": {
+              "score": 5.1,
+              "weight": 15
+            },
+            "market": {
+              "score": 0.1,
+              "weight": 15
+            }
+          },
+          "marketTitle": 1.5,
+          "rotationPlayers": [
+            {
+              "id": "3908809",
+              "name": "Donovan Mitchell",
+              "mpg": 33.4,
+              "value": 34.1
+            },
+            {
+              "id": "4432158",
+              "name": "Evan Mobley",
+              "mpg": 32,
+              "value": 28.6
+            },
+            {
+              "id": "4066328",
+              "name": "Jarrett Allen",
+              "mpg": 27.3,
+              "value": 28
+            },
+            {
+              "id": "3992",
+              "name": "James Harden",
+              "mpg": 33.9,
+              "value": 27.8
+            },
+            {
+              "id": "5041951",
+              "name": "Meleek Thomas",
+              "mpg": 23,
+              "value": 24.9
+            },
+            {
+              "id": "2995706",
+              "name": "Mario Hezonja",
+              "mpg": 18.7,
+              "value": 24.2
+            },
+            {
+              "id": "5023693",
+              "name": "Tyrese Proctor",
+              "mpg": 20.2,
+              "value": 23.3
+            },
+            {
+              "id": "4576087",
+              "name": "Peyton Watson",
+              "mpg": 27.8,
+              "value": 19.4
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Evan Mobley",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 1.9
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.9,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.4,
+          "remainingGames": 62,
+          "projectedWins": 43.5,
+          "projectedSeed": 6.4,
+          "modeSeed": 7,
+          "seedLow": 3,
+          "seedHigh": 10,
+          "winsLow": 35,
+          "winsHigh": 51,
+          "seedProb": [
+            3.2,
+            5.7,
+            7.7,
+            10.1,
+            11.5,
+            13.3,
+            13.9,
+            12.1,
+            9.6,
+            6.1,
+            3.7,
+            1.8,
+            0.8,
+            0.4,
+            0.1
+          ],
+          "direct": 51.6,
+          "playin": 41.6,
+          "playoffs": 76.6,
+          "semi": 37.3,
+          "conferenceFinal": 17.7,
+          "finals": 8.8,
+          "champion": 2.8
+        },
+        {
+          "id": "19",
+          "name": "Orlando Magic",
+          "short": "Magic",
+          "abbr": "ORL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+          "color": "",
+          "conference": "East",
+          "wins": 9,
+          "losses": 10,
+          "currentSeed": 7,
+          "form": 2.7999999999999994,
+          "rating": -0.5,
+          "factors": {
+            "performance": {
+              "score": -1.2,
+              "weight": 35
+            },
+            "form": {
+              "score": 2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -0.2,
+              "weight": 25
+            },
+            "history": {
+              "score": 0.4,
+              "weight": 15
+            },
+            "market": {
+              "score": -2.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.5,
+          "rotationPlayers": [
+            {
+              "id": "4566434",
+              "name": "Franz Wagner",
+              "mpg": 36.2,
+              "value": 32.4
+            },
+            {
+              "id": "4712849",
+              "name": "Anthony Black",
+              "mpg": 32.7,
+              "value": 24.3
+            },
+            {
+              "id": "4277847",
+              "name": "Wendell Carter Jr.",
+              "mpg": 32.1,
+              "value": 24.3
+            },
+            {
+              "id": "4066320",
+              "name": "Desmond Bane",
+              "mpg": 34.4,
+              "value": 23.9
+            },
+            {
+              "id": "4702382",
+              "name": "Tristan da Silva",
+              "mpg": 29.8,
+              "value": 22.1
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0,
+          "remainingGames": 63,
+          "projectedWins": 39.7,
+          "projectedSeed": 8,
+          "modeSeed": 8,
+          "seedLow": 4,
+          "seedHigh": 11,
+          "winsLow": 32,
+          "winsHigh": 48,
+          "seedProb": [
+            1.1,
+            1.9,
+            3.5,
+            4.8,
+            7.3,
+            9.4,
+            12.1,
+            15.2,
+            14.8,
+            11.8,
+            8.2,
+            4.6,
+            3.1,
+            1.5,
+            0.4
+          ],
+          "direct": 28.1,
+          "playin": 54,
+          "playoffs": 55.4,
+          "semi": 18.7,
+          "conferenceFinal": 7.6,
+          "finals": 3.1,
+          "champion": 0.9
+        },
+        {
+          "id": "2",
+          "name": "Boston Celtics",
+          "short": "Celtics",
+          "abbr": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "color": "",
+          "conference": "East",
+          "wins": 12,
+          "losses": 8,
+          "currentSeed": 5,
+          "form": -1.3999999999999997,
+          "rating": 3.1,
+          "factors": {
+            "performance": {
+              "score": 3.6,
+              "weight": 35
+            },
+            "form": {
+              "score": -1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": 1.6,
+              "weight": 25
+            },
+            "history": {
+              "score": 7.1,
+              "weight": 15
+            },
+            "market": {
+              "score": 3.6,
+              "weight": 15
+            }
+          },
+          "marketTitle": 7.5,
+          "rotationPlayers": [
+            {
+              "id": "4065648",
+              "name": "Jayson Tatum",
+              "mpg": 34.7,
+              "value": 35.9
+            },
+            {
+              "id": "4251",
+              "name": "Paul George",
+              "mpg": 30.3,
+              "value": 31.2
+            },
+            {
+              "id": "4397424",
+              "name": "Neemias Queta",
+              "mpg": 23.9,
+              "value": 27.1
+            },
+            {
+              "id": "4066354",
+              "name": "Payton Pritchard",
+              "mpg": 28.1,
+              "value": 21.3
+            },
+            {
+              "id": "3078576",
+              "name": "Derrick White",
+              "mpg": 30.1,
+              "value": 21.2
+            },
+            {
+              "id": "4065804",
+              "name": "Sam Hauser",
+              "mpg": 21.4,
+              "value": 20.4
+            },
+            {
+              "id": "4593841",
+              "name": "Baylor Scheierman",
+              "mpg": 18.7,
+              "value": 16.3
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 61,
+          "projectedWins": 50.2,
+          "projectedSeed": 3.7,
+          "modeSeed": 1,
+          "seedLow": 1,
+          "seedHigh": 7,
+          "winsLow": 42,
+          "winsHigh": 58,
+          "seedProb": [
+            22,
+            17.2,
+            15.6,
+            12.8,
+            10.5,
+            8.2,
+            5.5,
+            4.1,
+            2.4,
+            1.1,
+            0.4,
+            0.2,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 86.3,
+          "playin": 13,
+          "playoffs": 95,
+          "semi": 61.6,
+          "conferenceFinal": 37.2,
+          "finals": 20.9,
+          "champion": 8.6
+        },
+        {
+          "id": "18",
+          "name": "New York Knicks",
+          "short": "Knicks",
+          "abbr": "NY",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+          "color": "",
+          "conference": "East",
+          "wins": 12,
+          "losses": 8,
+          "currentSeed": 6,
+          "form": 1.3999999999999997,
+          "rating": 1.7,
+          "factors": {
+            "performance": {
+              "score": 2.2,
+              "weight": 35
+            },
+            "form": {
+              "score": 1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": -1.8,
+              "weight": 25
+            },
+            "history": {
+              "score": 5,
+              "weight": 15
+            },
+            "market": {
+              "score": 3.5,
+              "weight": 15
+            }
+          },
+          "marketTitle": 7,
+          "rotationPlayers": [
+            {
+              "id": "3136195",
+              "name": "Karl-Anthony Towns",
+              "mpg": 32.7,
+              "value": 36.5
+            },
+            {
+              "id": "3934672",
+              "name": "Jalen Brunson",
+              "mpg": 34.8,
+              "value": 31.9
+            },
+            {
+              "id": "3934719",
+              "name": "OG Anunoby",
+              "mpg": 33.9,
+              "value": 21.9
+            },
+            {
+              "id": "3914044",
+              "name": "Landry Shamet",
+              "mpg": 27.7,
+              "value": 20.4
+            },
+            {
+              "id": "3147657",
+              "name": "Mikal Bridges",
+              "mpg": 27.4,
+              "value": 16
+            },
+            {
+              "id": "3062679",
+              "name": "Josh Hart",
+              "mpg": 31.2,
+              "value": 14.9
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Josh Hart",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 0.3
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 0.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.4,
+          "remainingGames": 62,
+          "projectedWins": 47.1,
+          "projectedSeed": 4.8,
+          "modeSeed": 4,
+          "seedLow": 1,
+          "seedHigh": 8,
+          "winsLow": 39,
+          "winsHigh": 55,
+          "seedProb": [
+            10.3,
+            11.9,
+            12.5,
+            13.7,
+            12.7,
+            11.9,
+            10.3,
+            7.4,
+            4.8,
+            2.5,
+            1,
+            0.6,
+            0.2,
+            0.1,
+            0
+          ],
+          "direct": 73,
+          "playin": 25,
+          "playoffs": 89.2,
+          "semi": 47.2,
+          "conferenceFinal": 23.7,
+          "finals": 11.9,
+          "champion": 4
+        },
+        {
+          "id": "8",
+          "name": "Detroit Pistons",
+          "short": "Pistons",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+          "color": "",
+          "conference": "East",
+          "wins": 12,
+          "losses": 7,
+          "currentSeed": 3,
+          "form": 1.3999999999999997,
+          "rating": 2.1,
+          "factors": {
+            "performance": {
+              "score": 2.6,
+              "weight": 35
+            },
+            "form": {
+              "score": 1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": -0.2,
+              "weight": 25
+            },
+            "history": {
+              "score": 5.5,
+              "weight": 15
+            },
+            "market": {
+              "score": 1.9,
+              "weight": 15
+            }
+          },
+          "marketTitle": 3.4,
+          "rotationPlayers": [
+            {
+              "id": "4432166",
+              "name": "Cade Cunningham",
+              "mpg": 34.8,
+              "value": 34.6
+            },
+            {
+              "id": "4278562",
+              "name": "Paul Reed",
+              "mpg": 25.8,
+              "value": 27.1
+            },
+            {
+              "id": "4684742",
+              "name": "Ausar Thompson",
+              "mpg": 29.2,
+              "value": 26.8
+            },
+            {
+              "id": "3157465",
+              "name": "Duncan Robinson",
+              "mpg": 30.5,
+              "value": 25.5
+            },
+            {
+              "id": "5107199",
+              "name": "Daniss Jenkins",
+              "mpg": 30.7,
+              "value": 22.9
+            },
+            {
+              "id": "3908845",
+              "name": "John Collins",
+              "mpg": 25.7,
+              "value": 22.4
+            },
+            {
+              "id": "2596112",
+              "name": "Javonte Green",
+              "mpg": 19.7,
+              "value": 19.8
+            },
+            {
+              "id": "4066372",
+              "name": "Kevin Huerter",
+              "mpg": 27.1,
+              "value": 18.6
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Duncan Robinson",
+              "status": "OUT",
+              "until": 1796632225247,
+              "cost": 1.5
+            },
+            {
+              "name": "Cade Cunningham",
+              "status": "OUT",
+              "until": 1796632225247,
+              "cost": 2.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 4.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 62,
+          "projectedWins": 48.3,
+          "projectedSeed": 4.4,
+          "modeSeed": 2,
+          "seedLow": 1,
+          "seedHigh": 8,
+          "winsLow": 40,
+          "winsHigh": 56,
+          "seedProb": [
+            14,
+            14.9,
+            14.6,
+            13.4,
+            11.3,
+            10.1,
+            8.1,
+            6.4,
+            3.5,
+            2.1,
+            1,
+            0.4,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 78.3,
+          "playin": 20.1,
+          "playoffs": 91.3,
+          "semi": 52.8,
+          "conferenceFinal": 27.5,
+          "finals": 14.3,
+          "champion": 5.2
+        },
+        {
+          "id": "14",
+          "name": "Miami Heat",
+          "short": "Heat",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+          "color": "",
+          "conference": "East",
+          "wins": 12,
+          "losses": 7,
+          "currentSeed": 4,
+          "form": 5.6000000000000005,
+          "rating": 2.6,
+          "factors": {
+            "performance": {
+              "score": 0.7,
+              "weight": 35
+            },
+            "form": {
+              "score": 5.6,
+              "weight": 10
+            },
+            "roster": {
+              "score": 5.2,
+              "weight": 25
+            },
+            "history": {
+              "score": 1.5,
+              "weight": 15
+            },
+            "market": {
+              "score": 1.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 3.3,
+          "rotationPlayers": [
+            {
+              "id": "3032977",
+              "name": "Giannis Antetokounmpo",
+              "mpg": 32.4,
+              "value": 44.6
+            },
+            {
+              "id": "4066261",
+              "name": "Bam Adebayo",
+              "mpg": 33,
+              "value": 32.3
+            },
+            {
+              "id": "4278053",
+              "name": "Davion Mitchell",
+              "mpg": 35.8,
+              "value": 27.7
+            },
+            {
+              "id": "6475",
+              "name": "Klay Thompson",
+              "mpg": 24.4,
+              "value": 25.4
+            },
+            {
+              "id": "4601025",
+              "name": "Pelle Larsson",
+              "mpg": 28.5,
+              "value": 21.7
+            },
+            {
+              "id": "3064482",
+              "name": "Bobby Portis",
+              "mpg": 19.4,
+              "value": 20
+            },
+            {
+              "id": "5107157",
+              "name": "Ryan Conwell",
+              "mpg": 18.7,
+              "value": 18
+            },
+            {
+              "id": "3059319",
+              "name": "Andrew Wiggins",
+              "mpg": 25.9,
+              "value": 17.2
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.5,
+          "remainingGames": 63,
+          "projectedWins": 50.3,
+          "projectedSeed": 3.6,
+          "modeSeed": 1,
+          "seedLow": 1,
+          "seedHigh": 7,
+          "winsLow": 42,
+          "winsHigh": 58,
+          "seedProb": [
+            22.7,
+            18.7,
+            15.1,
+            12.2,
+            10.1,
+            8.1,
+            5.5,
+            3.7,
+            2.3,
+            1,
+            0.5,
+            0.2,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 86.8,
+          "playin": 12.4,
+          "playoffs": 95,
+          "semi": 59.3,
+          "conferenceFinal": 33.3,
+          "finals": 17.8,
+          "champion": 6.6
+        },
+        {
+          "id": "1",
+          "name": "Atlanta Hawks",
+          "short": "Hawks",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+          "color": "",
+          "conference": "East",
+          "wins": 13,
+          "losses": 6,
+          "currentSeed": 2,
+          "form": 4.200000000000001,
+          "rating": 0.8,
+          "factors": {
+            "performance": {
+              "score": 2.1,
+              "weight": 35
+            },
+            "form": {
+              "score": 4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": -2.3,
+              "weight": 25
+            },
+            "history": {
+              "score": 1.2,
+              "weight": 15
+            },
+            "market": {
+              "score": 0,
+              "weight": 15
+            }
+          },
+          "marketTitle": 1.5,
+          "rotationPlayers": [
+            {
+              "id": "4701230",
+              "name": "Jalen Johnson",
+              "mpg": 34.3,
+              "value": 29.7
+            },
+            {
+              "id": "4278039",
+              "name": "Nickeil Alexander-Walker",
+              "mpg": 31.7,
+              "value": 27.8
+            },
+            {
+              "id": "2490149",
+              "name": "CJ McCollum",
+              "mpg": 26.4,
+              "value": 25.6
+            },
+            {
+              "id": "4397183",
+              "name": "Aaron Wiggins",
+              "mpg": 25.5,
+              "value": 24.8
+            },
+            {
+              "id": "4431680",
+              "name": "Onyeka Okongwu",
+              "mpg": 31,
+              "value": 24.3
+            },
+            {
+              "id": "4869342",
+              "name": "Dyson Daniels",
+              "mpg": 31.9,
+              "value": 23.1
+            },
+            {
+              "id": "5149077",
+              "name": "Kingston Flemings",
+              "mpg": 22.1,
+              "value": 19.2
+            },
+            {
+              "id": "4397020",
+              "name": "Luguentz Dort",
+              "mpg": 25,
+              "value": 17.5
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "CJ McCollum",
+              "status": "OUT",
+              "until": 1797638400000,
+              "cost": 1.3
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 62,
+          "projectedWins": 46.5,
+          "projectedSeed": 5.1,
+          "modeSeed": 5,
+          "seedLow": 2,
+          "seedHigh": 9,
+          "winsLow": 38,
+          "winsHigh": 55,
+          "seedProb": [
+            8.9,
+            10.9,
+            11.5,
+            12.5,
+            12.9,
+            12.4,
+            11,
+            8.3,
+            5.9,
+            3.2,
+            1.6,
+            0.7,
+            0.4,
+            0,
+            0
+          ],
+          "direct": 69,
+          "playin": 28.3,
+          "playoffs": 85.9,
+          "semi": 39.5,
+          "conferenceFinal": 17.1,
+          "finals": 7.4,
+          "champion": 2.3
+        },
+        {
+          "id": "20",
+          "name": "Philadelphia 76ers",
+          "short": "76ers",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+          "color": "",
+          "conference": "East",
+          "wins": 16,
+          "losses": 5,
+          "currentSeed": 1,
+          "form": 2.7999999999999994,
+          "rating": 1.2,
+          "factors": {
+            "performance": {
+              "score": 1,
+              "weight": 35
+            },
+            "form": {
+              "score": 2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": 0.6,
+              "weight": 25
+            },
+            "history": {
+              "score": -1.7,
+              "weight": 15
+            },
+            "market": {
+              "score": 4.3,
+              "weight": 15
+            }
+          },
+          "marketTitle": 10,
+          "rotationPlayers": [
+            {
+              "id": "4431678",
+              "name": "Tyrese Maxey",
+              "mpg": 35.2,
+              "value": 32.6
+            },
+            {
+              "id": "1966",
+              "name": "LeBron James",
+              "mpg": 32.3,
+              "value": 30.3
+            },
+            {
+              "id": "3059318",
+              "name": "Joel Embiid",
+              "mpg": 31.8,
+              "value": 29.9
+            },
+            {
+              "id": "3917376",
+              "name": "Jaylen Brown",
+              "mpg": 33.2,
+              "value": 29
+            },
+            {
+              "id": "5124612",
+              "name": "VJ Edgecombe",
+              "mpg": 34.2,
+              "value": 23.3
+            },
+            {
+              "id": "4351851",
+              "name": "Anfernee Simons",
+              "mpg": 22.1,
+              "value": 21.2
+            },
+            {
+              "id": "2581018",
+              "name": "Kentavious Caldwell-Pope",
+              "mpg": 23.7,
+              "value": 18.2
+            },
+            {
+              "id": "3912848",
+              "name": "Dean Wade",
+              "mpg": 26.6,
+              "value": 13.1
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Dean Wade",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 0.1
+            },
+            {
+              "name": "LeBron James",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 1.1
+            },
+            {
+              "name": "Joel Embiid",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 1
+            },
+            {
+              "name": "Jaylen Brown",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 1
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 3.2,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 60,
+          "projectedWins": 49.1,
+          "projectedSeed": 4.1,
+          "modeSeed": 1,
+          "seedLow": 1,
+          "seedHigh": 7,
+          "winsLow": 41,
+          "winsHigh": 57,
+          "seedProb": [
+            16.6,
+            16.1,
+            14.8,
+            13,
+            12.4,
+            9.2,
+            8.1,
+            4.8,
+            2.8,
+            1.5,
+            0.6,
+            0.2,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 82,
+          "playin": 17.2,
+          "playoffs": 92.6,
+          "semi": 46.9,
+          "conferenceFinal": 21.3,
+          "finals": 9.8,
+          "champion": 3.2
+        },
+        {
+          "id": "23",
+          "name": "Sacramento Kings",
+          "short": "Kings",
+          "abbr": "SAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+          "color": "",
+          "conference": "West",
+          "wins": 2,
+          "losses": 17,
+          "currentSeed": 15,
+          "form": -5.6000000000000005,
+          "rating": -4.9,
+          "factors": {
+            "performance": {
+              "score": -6.5,
+              "weight": 35
+            },
+            "form": {
+              "score": -5.6,
+              "weight": 10
+            },
+            "roster": {
+              "score": -2.5,
+              "weight": 25
+            },
+            "history": {
+              "score": -6,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "3155942",
+              "name": "Domantas Sabonis",
+              "mpg": 33.5,
+              "value": 31.1
+            },
+            {
+              "id": "5142620",
+              "name": "Darius Acuff Jr.",
+              "mpg": 36.6,
+              "value": 27.5
+            },
+            {
+              "id": "3064440",
+              "name": "Zach LaVine",
+              "mpg": 33,
+              "value": 26.7
+            },
+            {
+              "id": "4431679",
+              "name": "Precious Achiuwa",
+              "mpg": 23.1,
+              "value": 22.2
+            },
+            {
+              "id": "4065732",
+              "name": "De'Andre Hunter",
+              "mpg": 34.2,
+              "value": 20.3
+            },
+            {
+              "id": "4594327",
+              "name": "Keegan Murray",
+              "mpg": 32.1,
+              "value": 15.3
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Zach LaVine",
+              "status": "OUT",
+              "until": 1796632225247,
+              "cost": 1.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.8,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.1,
+          "remainingGames": 63,
+          "projectedWins": 23.2,
+          "projectedSeed": 13.9,
+          "modeSeed": 15,
+          "seedLow": 12,
+          "seedHigh": 15,
+          "winsLow": 16,
+          "winsHigh": 31,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.3,
+            1,
+            3.5,
+            9.1,
+            16,
+            24.8,
+            45.2
+          ],
+          "direct": 0,
+          "playin": 1.5,
+          "playoffs": 0.3,
+          "semi": 0.1,
+          "conferenceFinal": 0,
+          "finals": 0,
+          "champion": 0
+        },
+        {
+          "id": "26",
+          "name": "Utah Jazz",
+          "short": "Jazz",
+          "abbr": "UTAH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "color": "",
+          "conference": "West",
+          "wins": 4,
+          "losses": 17,
+          "currentSeed": 14,
+          "form": -2.8000000000000003,
+          "rating": -4.4,
+          "factors": {
+            "performance": {
+              "score": -3.8,
+              "weight": 35
+            },
+            "form": {
+              "score": -2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -4.3,
+              "weight": 25
+            },
+            "history": {
+              "score": -7.6,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "4433627",
+              "name": "Keyonte George",
+              "mpg": 33.3,
+              "value": 28.8
+            },
+            {
+              "id": "4277919",
+              "name": "Mo Bamba",
+              "mpg": 21.3,
+              "value": 28.6
+            },
+            {
+              "id": "5105839",
+              "name": "Brice Sensabaugh",
+              "mpg": 18.2,
+              "value": 26.9
+            },
+            {
+              "id": "4397077",
+              "name": "Jaxson Hayes",
+              "mpg": 23.6,
+              "value": 26.1
+            },
+            {
+              "id": "5041955",
+              "name": "Darryn Peterson",
+              "mpg": 30.4,
+              "value": 24.8
+            },
+            {
+              "id": "4873138",
+              "name": "Ace Bailey",
+              "mpg": 30.1,
+              "value": 21.1
+            },
+            {
+              "id": "3133602",
+              "name": "Svi Mykhailiuk",
+              "mpg": 20.1,
+              "value": 16.4
+            },
+            {
+              "id": "4432811",
+              "name": "Josh Green",
+              "mpg": 20.3,
+              "value": 10.3
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Svi Mykhailiuk",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 0.3
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 0.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.2,
+          "remainingGames": 61,
+          "projectedWins": 25.9,
+          "projectedSeed": 13.4,
+          "modeSeed": 14,
+          "seedLow": 11,
+          "seedHigh": 15,
+          "winsLow": 19,
+          "winsHigh": 33,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.3,
+            0.7,
+            2.6,
+            6.5,
+            15.4,
+            22.3,
+            27,
+            25.1
+          ],
+          "direct": 0,
+          "playin": 3.7,
+          "playoffs": 1,
+          "semi": 0.1,
+          "conferenceFinal": 0,
+          "finals": 0,
+          "champion": 0
+        },
+        {
+          "id": "12",
+          "name": "LA Clippers",
+          "short": "Clippers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+          "color": "",
+          "conference": "West",
+          "wins": 4,
+          "losses": 15,
+          "currentSeed": 13,
+          "form": -4.2,
+          "rating": -3.3,
+          "factors": {
+            "performance": {
+              "score": -3.5,
+              "weight": 35
+            },
+            "form": {
+              "score": -4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": -6.2,
+              "weight": 25
+            },
+            "history": {
+              "score": 1.9,
+              "weight": 15
+            },
+            "market": {
+              "score": -2.5,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.5,
+          "rotationPlayers": [
+            {
+              "id": "3448",
+              "name": "Brook Lopez",
+              "mpg": 24.2,
+              "value": 29.6
+            },
+            {
+              "id": "4396907",
+              "name": "Darius Garland",
+              "mpg": 32.9,
+              "value": 27.5
+            },
+            {
+              "id": "5254165",
+              "name": "Keaton Wagler",
+              "mpg": 21.3,
+              "value": 23
+            },
+            {
+              "id": "4066648",
+              "name": "Rui Hachimura",
+              "mpg": 30.2,
+              "value": 21.6
+            },
+            {
+              "id": "2991139",
+              "name": "Kris Dunn",
+              "mpg": 25.3,
+              "value": 21.4
+            },
+            {
+              "id": "3936099",
+              "name": "Derrick Jones Jr.",
+              "mpg": 27.8,
+              "value": 19.3
+            },
+            {
+              "id": "4065778",
+              "name": "Max Strus",
+              "mpg": 23.9,
+              "value": 17.8
+            },
+            {
+              "id": "4702352",
+              "name": "Kobe Sanders",
+              "mpg": 19.3,
+              "value": 17.6
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.3,
+          "remainingGames": 63,
+          "projectedWins": 28,
+          "projectedSeed": 12.9,
+          "modeSeed": 13,
+          "seedLow": 11,
+          "seedHigh": 15,
+          "winsLow": 20,
+          "winsHigh": 36,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.1,
+            0.3,
+            0.7,
+            1.8,
+            4.6,
+            10.3,
+            20.3,
+            23.8,
+            22,
+            16.1
+          ],
+          "direct": 0.2,
+          "playin": 7.4,
+          "playoffs": 2,
+          "semi": 0.4,
+          "conferenceFinal": 0.1,
+          "finals": 0,
+          "champion": 0
+        },
+        {
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "short": "Pelicans",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+          "color": "",
+          "conference": "West",
+          "wins": 6,
+          "losses": 15,
+          "currentSeed": 12,
+          "form": -4.2,
+          "rating": -3.3,
+          "factors": {
+            "performance": {
+              "score": -3.7,
+              "weight": 35
+            },
+            "form": {
+              "score": -4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": -0.6,
+              "weight": 25
+            },
+            "history": {
+              "score": -5.4,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.3,
+          "rotationPlayers": [
+            {
+              "id": "4395628",
+              "name": "Zion Williamson",
+              "mpg": 32.7,
+              "value": 32.4
+            },
+            {
+              "id": "4869780",
+              "name": "Derik Queen",
+              "mpg": 21.9,
+              "value": 29.2
+            },
+            {
+              "id": "4277956",
+              "name": "Jordan Poole",
+              "mpg": 22.6,
+              "value": 27.8
+            },
+            {
+              "id": "5144091",
+              "name": "Jeremiah Fears",
+              "mpg": 30.7,
+              "value": 25.2
+            },
+            {
+              "id": "4397688",
+              "name": "Trey Murphy III",
+              "mpg": 32.8,
+              "value": 23.9
+            },
+            {
+              "id": "4397136",
+              "name": "Saddiq Bey",
+              "mpg": 30.4,
+              "value": 23.8
+            },
+            {
+              "id": "4277813",
+              "name": "Herbert Jones",
+              "mpg": 25.2,
+              "value": 11.6
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Zion Williamson",
+              "status": "OUT",
+              "until": 1796632225247,
+              "cost": 2.4
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 2.4,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.4,
+          "remainingGames": 61,
+          "projectedWins": 28.8,
+          "projectedSeed": 12.7,
+          "modeSeed": 13,
+          "seedLow": 11,
+          "seedHigh": 15,
+          "winsLow": 21,
+          "winsHigh": 37,
+          "seedProb": [
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.1,
+            0.2,
+            0.9,
+            2.1,
+            5.1,
+            12.3,
+            23.3,
+            23.4,
+            20.6,
+            12
+          ],
+          "direct": 0.2,
+          "playin": 8.3,
+          "playoffs": 2.6,
+          "semi": 0.4,
+          "conferenceFinal": 0.2,
+          "finals": 0.1,
+          "champion": 0
+        },
+        {
+          "id": "21",
+          "name": "Phoenix Suns",
+          "short": "Suns",
+          "abbr": "PHX",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+          "color": "",
+          "conference": "West",
+          "wins": 9,
+          "losses": 10,
+          "currentSeed": 11,
+          "form": 1.3999999999999997,
+          "rating": -1.2,
+          "factors": {
+            "performance": {
+              "score": -0.8,
+              "weight": 35
+            },
+            "form": {
+              "score": 1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": -2.5,
+              "weight": 25
+            },
+            "history": {
+              "score": 0.2,
+              "weight": 15
+            },
+            "market": {
+              "score": -3.1,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.4,
+          "rotationPlayers": [
+            {
+              "id": "3136193",
+              "name": "Devin Booker",
+              "mpg": 34.8,
+              "value": 31.1
+            },
+            {
+              "id": "4066383",
+              "name": "Miles Bridges",
+              "mpg": 29.1,
+              "value": 26.8
+            },
+            {
+              "id": "5203685",
+              "name": "Khaman Maluach",
+              "mpg": 18.5,
+              "value": 26.1
+            },
+            {
+              "id": "4278402",
+              "name": "Jordan Goodwin",
+              "mpg": 20.5,
+              "value": 24.9
+            },
+            {
+              "id": "4278585",
+              "name": "Collin Gillespie",
+              "mpg": 24.9,
+              "value": 22.3
+            },
+            {
+              "id": "3155526",
+              "name": "Dillon Brooks",
+              "mpg": 29.2,
+              "value": 21.5
+            },
+            {
+              "id": "4437244",
+              "name": "Jalen Green",
+              "mpg": 27.3,
+              "value": 20.5
+            },
+            {
+              "id": "4601023",
+              "name": "Oso Ighodaro",
+              "mpg": 23.8,
+              "value": 19.2
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.3,
+          "remainingGames": 63,
+          "projectedWins": 37.6,
+          "projectedSeed": 10.1,
+          "modeSeed": 11,
+          "seedLow": 7,
+          "seedHigh": 12,
+          "winsLow": 30,
+          "winsHigh": 46,
+          "seedProb": [
+            0,
+            0.2,
+            0.4,
+            0.7,
+            1.7,
+            2.6,
+            4.4,
+            7.6,
+            13.8,
+            22.3,
+            23.8,
+            12.6,
+            6.4,
+            2.7,
+            0.8
+          ],
+          "direct": 5.6,
+          "playin": 48.1,
+          "playoffs": 21.6,
+          "semi": 4.9,
+          "conferenceFinal": 1.6,
+          "finals": 0.5,
+          "champion": 0.2
+        },
+        {
+          "id": "25",
+          "name": "Oklahoma City Thunder",
+          "short": "Thunder",
+          "abbr": "OKC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+          "color": "",
+          "conference": "West",
+          "wins": 10,
+          "losses": 10,
+          "currentSeed": 10,
+          "form": -4.2,
+          "rating": 3,
+          "factors": {
+            "performance": {
+              "score": 1,
+              "weight": 35
+            },
+            "form": {
+              "score": -4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": 3.9,
+              "weight": 25
+            },
+            "history": {
+              "score": 10.1,
+              "weight": 15
+            },
+            "market": {
+              "score": 4.2,
+              "weight": 15
+            }
+          },
+          "marketTitle": 9.8,
+          "rotationPlayers": [
+            {
+              "id": "4278073",
+              "name": "Shai Gilgeous-Alexander",
+              "mpg": 33.9,
+              "value": 39.2
+            },
+            {
+              "id": "4900671",
+              "name": "Ajay Mitchell",
+              "mpg": 28.5,
+              "value": 27.9
+            },
+            {
+              "id": "5174983",
+              "name": "Aday Mara",
+              "mpg": 22.4,
+              "value": 27.9
+            },
+            {
+              "id": "2991350",
+              "name": "Alex Caruso",
+              "mpg": 20.1,
+              "value": 26.6
+            },
+            {
+              "id": "4222252",
+              "name": "Isaiah Hartenstein",
+              "mpg": 26,
+              "value": 24.8
+            },
+            {
+              "id": "3133626",
+              "name": "Kenrich Williams",
+              "mpg": 21.6,
+              "value": 22.4
+            },
+            {
+              "id": "5241364",
+              "name": "Bennett Stirtz",
+              "mpg": 19.4,
+              "value": 22.1
+            },
+            {
+              "id": "4683778",
+              "name": "Jared McCain",
+              "mpg": 28,
+              "value": 19.2
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Aday Mara",
+              "status": "OUT",
+              "until": 1796169600000,
+              "cost": 1.3
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0,
+          "remainingGames": 62,
+          "projectedWins": 47.6,
+          "projectedSeed": 6.5,
+          "modeSeed": 7,
+          "seedLow": 3,
+          "seedHigh": 10,
+          "winsLow": 40,
+          "winsHigh": 55,
+          "seedProb": [
+            2,
+            4.6,
+            6.9,
+            10,
+            11.5,
+            13.1,
+            14.3,
+            14.2,
+            11.7,
+            7.2,
+            2.9,
+            1.2,
+            0.2,
+            0.1,
+            0
+          ],
+          "direct": 48.2,
+          "playin": 47.4,
+          "playoffs": 77.2,
+          "semi": 36,
+          "conferenceFinal": 16.4,
+          "finals": 7.8,
+          "champion": 4.7
+        },
+        {
+          "id": "9",
+          "name": "Golden State Warriors",
+          "short": "Warriors",
+          "abbr": "GS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+          "color": "",
+          "conference": "West",
+          "wins": 11,
+          "losses": 9,
+          "currentSeed": 9,
+          "form": -1.3999999999999997,
+          "rating": -2.2,
+          "factors": {
+            "performance": {
+              "score": -0.3,
+              "weight": 35
+            },
+            "form": {
+              "score": -1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": -8.2,
+              "weight": 25
+            },
+            "history": {
+              "score": 0.4,
+              "weight": 15
+            },
+            "market": {
+              "score": 0.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 1.7,
+          "rotationPlayers": [
+            {
+              "id": "5175737",
+              "name": "Yaxel Lendeborg",
+              "mpg": 31.7,
+              "value": 28.5
+            },
+            {
+              "id": "4709138",
+              "name": "Brandin Podziemski",
+              "mpg": 32.4,
+              "value": 24.1
+            },
+            {
+              "id": "4066436",
+              "name": "De'Anthony Melton",
+              "mpg": 22.8,
+              "value": 24
+            },
+            {
+              "id": "4997536",
+              "name": "Gui Santos",
+              "mpg": 18.8,
+              "value": 21
+            },
+            {
+              "id": "4897262",
+              "name": "Will Richard",
+              "mpg": 19.6,
+              "value": 17
+            },
+            {
+              "id": "2990969",
+              "name": "Georges Niang",
+              "mpg": 18.1,
+              "value": 15.9
+            },
+            {
+              "id": "6589",
+              "name": "Draymond Green",
+              "mpg": 25.8,
+              "value": 15
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0,
+          "remainingGames": 62,
+          "projectedWins": 37.5,
+          "projectedSeed": 10.2,
+          "modeSeed": 11,
+          "seedLow": 8,
+          "seedHigh": 12,
+          "winsLow": 30,
+          "winsHigh": 46,
+          "seedProb": [
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.3,
+            2.5,
+            4.4,
+            7.3,
+            13.3,
+            23,
+            24.2,
+            12.8,
+            6.5,
+            2.5,
+            0.8
+          ],
+          "direct": 5.3,
+          "playin": 47.9,
+          "playoffs": 19.2,
+          "semi": 3.3,
+          "conferenceFinal": 1,
+          "finals": 0.3,
+          "champion": 0.1
+        },
+        {
+          "id": "7",
+          "name": "Denver Nuggets",
+          "short": "Nuggets",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+          "color": "",
+          "conference": "West",
+          "wins": 11,
+          "losses": 7,
+          "currentSeed": 8,
+          "form": 1.3999999999999997,
+          "rating": 1.9,
+          "factors": {
+            "performance": {
+              "score": 0.4,
+              "weight": 35
+            },
+            "form": {
+              "score": 1.4,
+              "weight": 10
+            },
+            "roster": {
+              "score": 3.3,
+              "weight": 25
+            },
+            "history": {
+              "score": 4.2,
+              "weight": 15
+            },
+            "market": {
+              "score": 1.2,
+              "weight": 15
+            }
+          },
+          "marketTitle": 2.5,
+          "rotationPlayers": [
+            {
+              "id": "3112335",
+              "name": "Nikola Jokic",
+              "mpg": 36.8,
+              "value": 38.1
+            },
+            {
+              "id": "3936299",
+              "name": "Jamal Murray",
+              "mpg": 36.9,
+              "value": 34.8
+            },
+            {
+              "id": "4431767",
+              "name": "Christian Braun",
+              "mpg": 33.5,
+              "value": 23.3
+            },
+            {
+              "id": "3138196",
+              "name": "Cameron Johnson",
+              "mpg": 29.1,
+              "value": 20.5
+            },
+            {
+              "id": "3064290",
+              "name": "Aaron Gordon",
+              "mpg": 29.1,
+              "value": 19
+            },
+            {
+              "id": "3978",
+              "name": "DeMar DeRozan",
+              "mpg": 22.1,
+              "value": 18.2
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0,
+          "remainingGames": 64,
+          "projectedWins": 47.4,
+          "projectedSeed": 6.6,
+          "modeSeed": 7,
+          "seedLow": 3,
+          "seedHigh": 10,
+          "winsLow": 39,
+          "winsHigh": 55,
+          "seedProb": [
+            2.4,
+            4.6,
+            7.3,
+            9.1,
+            10.8,
+            12.6,
+            14,
+            13.8,
+            12.5,
+            7.5,
+            3.5,
+            1.4,
+            0.4,
+            0.1,
+            0
+          ],
+          "direct": 46.8,
+          "playin": 47.8,
+          "playoffs": 73.5,
+          "semi": 28.4,
+          "conferenceFinal": 11.6,
+          "finals": 4.6,
+          "champion": 2.6
+        },
+        {
+          "id": "6",
+          "name": "Dallas Mavericks",
+          "short": "Mavericks",
+          "abbr": "DAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+          "color": "",
+          "conference": "West",
+          "wins": 12,
+          "losses": 7,
+          "currentSeed": 7,
+          "form": 2.7999999999999994,
+          "rating": 0.7,
+          "factors": {
+            "performance": {
+              "score": 0.7,
+              "weight": 35
+            },
+            "form": {
+              "score": 2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": 3.4,
+              "weight": 25
+            },
+            "history": {
+              "score": -3.8,
+              "weight": 15
+            },
+            "market": {
+              "score": -0.6,
+              "weight": 15
+            }
+          },
+          "marketTitle": 1.1,
+          "rotationPlayers": [
+            {
+              "id": "5041939",
+              "name": "Cooper Flagg",
+              "mpg": 33.8,
+              "value": 37.2
+            },
+            {
+              "id": "6442",
+              "name": "Kyrie Irving",
+              "mpg": 30.9,
+              "value": 31.2
+            },
+            {
+              "id": "4278049",
+              "name": "Daniel Gafford",
+              "mpg": 22.3,
+              "value": 28.7
+            },
+            {
+              "id": "4896372",
+              "name": "Walter Clayton Jr.",
+              "mpg": 18.2,
+              "value": 23.5
+            },
+            {
+              "id": "4278594",
+              "name": "Naji Marshall",
+              "mpg": 24.6,
+              "value": 22.6
+            },
+            {
+              "id": "3138160",
+              "name": "Caleb Martin",
+              "mpg": 21.9,
+              "value": 21.9
+            },
+            {
+              "id": "4278078",
+              "name": "P.J. Washington",
+              "mpg": 30.1,
+              "value": 21.5
+            },
+            {
+              "id": "5211175",
+              "name": "Zaccharie Risacher",
+              "mpg": 24.1,
+              "value": 20.6
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Daniel Gafford",
+              "status": "GTD",
+              "until": 1796632225247,
+              "cost": 0.7
+            },
+            {
+              "name": "Caleb Martin",
+              "status": "GTD",
+              "until": 1796632225247,
+              "cost": 0.4
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.1,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.2,
+          "remainingGames": 62,
+          "projectedWins": 44.3,
+          "projectedSeed": 7.8,
+          "modeSeed": 9,
+          "seedLow": 4,
+          "seedHigh": 11,
+          "winsLow": 36,
+          "winsHigh": 53,
+          "seedProb": [
+            0.8,
+            1.9,
+            3.6,
+            5.8,
+            7.3,
+            9.3,
+            12.2,
+            15.9,
+            17.5,
+            14,
+            8,
+            2.8,
+            0.8,
+            0.2,
+            0
+          ],
+          "direct": 28.7,
+          "playin": 59.5,
+          "playoffs": 56.7,
+          "semi": 17.1,
+          "conferenceFinal": 6,
+          "finals": 2.2,
+          "champion": 1.2
+        },
+        {
+          "id": "22",
+          "name": "Portland Trail Blazers",
+          "short": "Trail Blazers",
+          "abbr": "POR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+          "color": "",
+          "conference": "West",
+          "wins": 14,
+          "losses": 6,
+          "currentSeed": 6,
+          "form": 2.7999999999999994,
+          "rating": 2.3,
+          "factors": {
+            "performance": {
+              "score": 3.5,
+              "weight": 35
+            },
+            "form": {
+              "score": 2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": 2.3,
+              "weight": 25
+            },
+            "history": {
+              "score": -0.9,
+              "weight": 15
+            },
+            "market": {
+              "score": 2.1,
+              "weight": 15
+            }
+          },
+          "marketTitle": 3.7,
+          "rotationPlayers": [
+            {
+              "id": "4683021",
+              "name": "Deni Avdija",
+              "mpg": 32.9,
+              "value": 36.3
+            },
+            {
+              "id": "5105565",
+              "name": "Donovan Clingan",
+              "mpg": 26.2,
+              "value": 31.1
+            },
+            {
+              "id": "6606",
+              "name": "Damian Lillard",
+              "mpg": 29.9,
+              "value": 29.8
+            },
+            {
+              "id": "3995",
+              "name": "Jrue Holiday",
+              "mpg": 27.7,
+              "value": 27.1
+            },
+            {
+              "id": "4431736",
+              "name": "Toumani Camara",
+              "mpg": 30.1,
+              "value": 19.4
+            },
+            {
+              "id": "5081727",
+              "name": "Sidy Cissoko",
+              "mpg": 25.2,
+              "value": 18.2
+            },
+            {
+              "id": "4683678",
+              "name": "Scoot Henderson",
+              "mpg": 23.6,
+              "value": 16.1
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Deni Avdija",
+              "status": "GTD",
+              "until": 1796083200000,
+              "cost": 1.4
+            },
+            {
+              "name": "Damian Lillard",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 1.9
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 3.3,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.1,
+          "remainingGames": 61,
+          "projectedWins": 50.1,
+          "projectedSeed": 5.5,
+          "modeSeed": 6,
+          "seedLow": 2,
+          "seedHigh": 9,
+          "winsLow": 42,
+          "winsHigh": 58,
+          "seedProb": [
+            5.4,
+            9.1,
+            10.6,
+            12.3,
+            12.7,
+            14,
+            11.8,
+            10.1,
+            7.7,
+            4.2,
+            1.6,
+            0.4,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 64.1,
+          "playin": 33.8,
+          "playoffs": 84.1,
+          "semi": 36.4,
+          "conferenceFinal": 14.8,
+          "finals": 6.2,
+          "champion": 3.6
+        },
+        {
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "short": "Timberwolves",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+          "color": "",
+          "conference": "West",
+          "wins": 15,
+          "losses": 6,
+          "currentSeed": 4,
+          "form": 2.7999999999999994,
+          "rating": 2.9,
+          "factors": {
+            "performance": {
+              "score": 5.1,
+              "weight": 35
+            },
+            "form": {
+              "score": 2.8,
+              "weight": 10
+            },
+            "roster": {
+              "score": -0.9,
+              "weight": 25
+            },
+            "history": {
+              "score": 3.4,
+              "weight": 15
+            },
+            "market": {
+              "score": 3.4,
+              "weight": 15
+            }
+          },
+          "marketTitle": 6.9,
+          "rotationPlayers": [
+            {
+              "id": "4431671",
+              "name": "Jaden McDaniels",
+              "mpg": 33.9,
+              "value": 29.7
+            },
+            {
+              "id": "4432816",
+              "name": "LaMelo Ball",
+              "mpg": 28.4,
+              "value": 29.4
+            },
+            {
+              "id": "4397002",
+              "name": "Ayo Dosunmu",
+              "mpg": 32.1,
+              "value": 28.1
+            },
+            {
+              "id": "4432847",
+              "name": "Terrence Shannon Jr.",
+              "mpg": 23.3,
+              "value": 25.5
+            },
+            {
+              "id": "4433247",
+              "name": "Jonathan Kuminga",
+              "mpg": 31.4,
+              "value": 21.1
+            },
+            {
+              "id": "3136196",
+              "name": "Trey Lyles",
+              "mpg": 19.3,
+              "value": 20
+            },
+            {
+              "id": "3032976",
+              "name": "Rudy Gobert",
+              "mpg": 29.7,
+              "value": 18
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "LaMelo Ball",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 1.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 1.8,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.1,
+          "remainingGames": 61,
+          "projectedWins": 50.8,
+          "projectedSeed": 5.2,
+          "modeSeed": 4,
+          "seedLow": 2,
+          "seedHigh": 9,
+          "winsLow": 43,
+          "winsHigh": 59,
+          "seedProb": [
+            6.5,
+            10.5,
+            12.1,
+            13.4,
+            13.1,
+            12.4,
+            11.4,
+            9.7,
+            6.6,
+            2.7,
+            1.3,
+            0.3,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 67.9,
+          "playin": 30.5,
+          "playoffs": 86.7,
+          "semi": 41.3,
+          "conferenceFinal": 18.7,
+          "finals": 8.3,
+          "champion": 4.9
+        },
+        {
+          "id": "29",
+          "name": "Memphis Grizzlies",
+          "short": "Grizzlies",
+          "abbr": "MEM",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+          "color": "",
+          "conference": "West",
+          "wins": 15,
+          "losses": 6,
+          "currentSeed": 5,
+          "form": 4.200000000000001,
+          "rating": 3.3,
+          "factors": {
+            "performance": {
+              "score": 4.3,
+              "weight": 35
+            },
+            "form": {
+              "score": 4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": 8.2,
+              "weight": 25
+            },
+            "history": {
+              "score": -2.5,
+              "weight": 15
+            },
+            "market": {
+              "score": -1.7,
+              "weight": 15
+            }
+          },
+          "marketTitle": 0.7,
+          "rotationPlayers": [
+            {
+              "id": "4065733",
+              "name": "Ty Jerome",
+              "mpg": 29.6,
+              "value": 34.9
+            },
+            {
+              "id": "4433083",
+              "name": "Cam Spencer",
+              "mpg": 23.2,
+              "value": 33.4
+            },
+            {
+              "id": "4903027",
+              "name": "Cedric Coward",
+              "mpg": 28.7,
+              "value": 30.3
+            },
+            {
+              "id": "5041935",
+              "name": "Cameron Boozer",
+              "mpg": 30.9,
+              "value": 28.9
+            },
+            {
+              "id": "4432810",
+              "name": "Isaiah Stewart",
+              "mpg": 18.2,
+              "value": 28.3
+            },
+            {
+              "id": "4600663",
+              "name": "Zach Edey",
+              "mpg": 19.8,
+              "value": 27.4
+            },
+            {
+              "id": "4781746",
+              "name": "Javon Small",
+              "mpg": 21,
+              "value": 24.5
+            },
+            {
+              "id": "2991070",
+              "name": "Jerami Grant",
+              "mpg": 22.3,
+              "value": 22.2
+            }
+          ],
+          "injuryAdjustments": [
+            {
+              "name": "Zach Edey",
+              "status": "OUT",
+              "until": 1796083200000,
+              "cost": 1.1
+            },
+            {
+              "name": "Cameron Boozer",
+              "status": "OUT",
+              "until": 1797811200000,
+              "cost": 1.9
+            },
+            {
+              "name": "Jerami Grant",
+              "status": "OUT",
+              "until": 1797033600000,
+              "cost": 0.8
+            }
+          ],
+          "injuryCoverage": true,
+          "injuryPenalty": 3.8,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.6,
+          "remainingGames": 60,
+          "projectedWins": 50.7,
+          "projectedSeed": 5.2,
+          "modeSeed": 5,
+          "seedLow": 2,
+          "seedHigh": 9,
+          "winsLow": 43,
+          "winsHigh": 58,
+          "seedProb": [
+            5.9,
+            10.3,
+            12.9,
+            12.9,
+            14,
+            12,
+            11.2,
+            9.3,
+            6.2,
+            3.5,
+            1.5,
+            0.4,
+            0,
+            0,
+            0
+          ],
+          "direct": 68,
+          "playin": 30.2,
+          "playoffs": 87.2,
+          "semi": 45.4,
+          "conferenceFinal": 21.9,
+          "finals": 10.4,
+          "champion": 6.5
+        },
+        {
+          "id": "10",
+          "name": "Houston Rockets",
+          "short": "Rockets",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+          "color": "",
+          "conference": "West",
+          "wins": 15,
+          "losses": 5,
+          "currentSeed": 3,
+          "form": 4.200000000000001,
+          "rating": 4,
+          "factors": {
+            "performance": {
+              "score": 4.8,
+              "weight": 35
+            },
+            "form": {
+              "score": 4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": 3.3,
+              "weight": 25
+            },
+            "history": {
+              "score": 4.4,
+              "weight": 15
+            },
+            "market": {
+              "score": 2.8,
+              "weight": 15
+            }
+          },
+          "marketTitle": 5.2,
+          "rotationPlayers": [
+            {
+              "id": "4871144",
+              "name": "Alperen Sengun",
+              "mpg": 32.7,
+              "value": 37.3
+            },
+            {
+              "id": "3202",
+              "name": "Kevin Durant",
+              "mpg": 33,
+              "value": 30.4
+            },
+            {
+              "id": "4684740",
+              "name": "Amen Thompson",
+              "mpg": 32.4,
+              "value": 27.5
+            },
+            {
+              "id": "2991230",
+              "name": "Fred VanVleet",
+              "mpg": 29.8,
+              "value": 25.5
+            },
+            {
+              "id": "4432639",
+              "name": "Jabari Smith Jr.",
+              "mpg": 32.7,
+              "value": 24.4
+            },
+            {
+              "id": "4433192",
+              "name": "Tari Eason",
+              "mpg": 24.2,
+              "value": 23.1
+            },
+            {
+              "id": "4711272",
+              "name": "Reed Sheppard",
+              "mpg": 19.6,
+              "value": 22
+            },
+            {
+              "id": "2990992",
+              "name": "Marcus Smart",
+              "mpg": 21.2,
+              "value": 17.2
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": -0.1,
+          "remainingGames": 62,
+          "projectedWins": 54.3,
+          "projectedSeed": 3.9,
+          "modeSeed": 2,
+          "seedLow": 1,
+          "seedHigh": 7,
+          "winsLow": 46,
+          "winsHigh": 62,
+          "seedProb": [
+            16.7,
+            18.3,
+            16,
+            13.7,
+            11.2,
+            9,
+            6.7,
+            4.5,
+            2.6,
+            1,
+            0.4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "direct": 84.9,
+          "playin": 14.7,
+          "playoffs": 94.9,
+          "semi": 55.9,
+          "conferenceFinal": 29.7,
+          "finals": 14.9,
+          "champion": 10
+        },
+        {
+          "id": "13",
+          "name": "Los Angeles Lakers",
+          "short": "Lakers",
+          "abbr": "LAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "color": "",
+          "conference": "West",
+          "wins": 16,
+          "losses": 4,
+          "currentSeed": 2,
+          "form": 4.200000000000001,
+          "rating": 3.7,
+          "factors": {
+            "performance": {
+              "score": 3.3,
+              "weight": 35
+            },
+            "form": {
+              "score": 4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": 6.1,
+              "weight": 25
+            },
+            "history": {
+              "score": 1.6,
+              "weight": 15
+            },
+            "market": {
+              "score": 2.5,
+              "weight": 15
+            }
+          },
+          "marketTitle": 4.6,
+          "rotationPlayers": [
+            {
+              "id": "3945274",
+              "name": "Luka Doncic",
+              "mpg": 36.4,
+              "value": 44.3
+            },
+            {
+              "id": "4433136",
+              "name": "Walker Kessler",
+              "mpg": 31.3,
+              "value": 29.9
+            },
+            {
+              "id": "4066457",
+              "name": "Austin Reaves",
+              "mpg": 35.3,
+              "value": 29.8
+            },
+            {
+              "id": "4277811",
+              "name": "Collin Sexton",
+              "mpg": 18.8,
+              "value": 24.8
+            },
+            {
+              "id": "4433137",
+              "name": "Ziaire Williams",
+              "mpg": 22.8,
+              "value": 21.7
+            },
+            {
+              "id": "4397014",
+              "name": "Quentin Grimes",
+              "mpg": 28.9,
+              "value": 21.5
+            },
+            {
+              "id": "4278580",
+              "name": "Sandro Mamukelashvili",
+              "mpg": 22.1,
+              "value": 20.5
+            },
+            {
+              "id": "3907498",
+              "name": "Matisse Thybulle",
+              "mpg": 24.8,
+              "value": 19.6
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.3,
+          "remainingGames": 62,
+          "projectedWins": 54.2,
+          "projectedSeed": 3.9,
+          "modeSeed": 2,
+          "seedLow": 1,
+          "seedHigh": 7,
+          "winsLow": 46,
+          "winsHigh": 62,
+          "seedProb": [
+            16.4,
+            17.9,
+            16.5,
+            13.5,
+            10.6,
+            8.7,
+            7.3,
+            4.7,
+            2.8,
+            1.3,
+            0.4,
+            0,
+            0.1,
+            0,
+            0
+          ],
+          "direct": 83.4,
+          "playin": 16.1,
+          "playoffs": 94.2,
+          "semi": 54.6,
+          "conferenceFinal": 27.4,
+          "finals": 13.4,
+          "champion": 8.6
+        },
+        {
+          "id": "24",
+          "name": "San Antonio Spurs",
+          "short": "Spurs",
+          "abbr": "SA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+          "color": "",
+          "conference": "West",
+          "wins": 17,
+          "losses": 4,
+          "currentSeed": 1,
+          "form": 4.200000000000001,
+          "rating": 5.8,
+          "factors": {
+            "performance": {
+              "score": 5.8,
+              "weight": 35
+            },
+            "form": {
+              "score": 4.2,
+              "weight": 10
+            },
+            "roster": {
+              "score": 7.3,
+              "weight": 25
+            },
+            "history": {
+              "score": 4.4,
+              "weight": 15
+            },
+            "market": {
+              "score": 6,
+              "weight": 15
+            }
+          },
+          "marketTitle": 22,
+          "rotationPlayers": [
+            {
+              "id": "5104157",
+              "name": "Victor Wembanyama",
+              "mpg": 30.7,
+              "value": 52
+            },
+            {
+              "id": "4845367",
+              "name": "Stephon Castle",
+              "mpg": 30.6,
+              "value": 29.1
+            },
+            {
+              "id": "5037871",
+              "name": "Dylan Harper",
+              "mpg": 31.3,
+              "value": 28
+            },
+            {
+              "id": "4066259",
+              "name": "De'Aaron Fox",
+              "mpg": 29,
+              "value": 24.4
+            },
+            {
+              "id": "4592479",
+              "name": "Julian Champagnie",
+              "mpg": 27.4,
+              "value": 21.6
+            },
+            {
+              "id": "4395630",
+              "name": "Devin Vassell",
+              "mpg": 30.8,
+              "value": 19.3
+            },
+            {
+              "id": "4395723",
+              "name": "Keldon Johnson",
+              "mpg": 24.3,
+              "value": 18.4
+            }
+          ],
+          "injuryAdjustments": [],
+          "injuryCoverage": true,
+          "injuryPenalty": 0,
+          "uncertainty": 2.4,
+          "scheduleDifficulty": 0.1,
+          "remainingGames": 60,
+          "projectedWins": 58.7,
+          "projectedSeed": 2.4,
+          "modeSeed": 1,
+          "seedLow": 1,
+          "seedHigh": 5,
+          "winsLow": 52,
+          "winsHigh": 66,
+          "seedProb": [
+            43.9,
+            22.5,
+            13.2,
+            7.8,
+            5.6,
+            3.6,
+            1.7,
+            1.1,
+            0.5,
+            0.1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "direct": 96.6,
+          "playin": 3.4,
+          "playoffs": 99,
+          "semi": 75.7,
+          "conferenceFinal": 50.5,
+          "finals": 31.3,
+          "champion": 22.7
+        }
+      ],
+      "matchups": {
+        "East": [
+          {
+            "teams": [
+              "2",
+              "14"
+            ],
+            "prob": 8
+          },
+          {
+            "teams": [
+              "2",
+              "8"
+            ],
+            "prob": 6.7
+          },
+          {
+            "teams": [
+              "8",
+              "14"
+            ],
+            "prob": 6
+          },
+          {
+            "teams": [
+              "2",
+              "18"
+            ],
+            "prob": 5.3
+          },
+          {
+            "teams": [
+              "2",
+              "20"
+            ],
+            "prob": 5.1
+          }
+        ],
+        "West": [
+          {
+            "teams": [
+              "10",
+              "24"
+            ],
+            "prob": 11
+          },
+          {
+            "teams": [
+              "13",
+              "24"
+            ],
+            "prob": 10.4
+          },
+          {
+            "teams": [
+              "29",
+              "24"
+            ],
+            "prob": 7.6
+          },
+          {
+            "teams": [
+              "16",
+              "24"
+            ],
+            "prob": 6.1
+          },
+          {
+            "teams": [
+              "25",
+              "24"
+            ],
+            "prob": 4.9
+          }
+        ],
+        "NBA": [
+          {
+            "teams": [
+              "2",
+              "24"
+            ],
+            "prob": 6.8
+          },
+          {
+            "teams": [
+              "14",
+              "24"
+            ],
+            "prob": 5.3
+          },
+          {
+            "teams": [
+              "8",
+              "24"
+            ],
+            "prob": 4.4
+          },
+          {
+            "teams": [
+              "18",
+              "24"
+            ],
+            "prob": 3.6
+          },
+          {
+            "teams": [
+              "20",
+              "24"
+            ],
+            "prob": 3.2
+          }
+        ]
+      },
+      "notes": "Multi-factor heuristic: current margin and wins, recent form, observed rotation talent, previous two seasons, normalized championship-market prices. Injury and rest adjustments per known game, estimated longer-term availability for playoffs. Missing components reweighted. Random tiebreaks and unknown schedule pairings. Not calibrated.",
+      "standingsAsOf": "2026-11-30T08:30:24.002Z",
+      "sourceStatus": [
+        {
+          "path": "/api/data?type=standings",
+          "available": true
+        },
+        {
+          "path": "/api/schedule",
+          "available": true
+        },
+        {
+          "path": "/api/power",
+          "available": true
+        },
+        {
+          "path": "/api/data?type=injuries",
+          "available": true
+        },
+        {
+          "path": "/api/markets?type=title",
+          "available": true
+        },
+        {
+          "path": "/api/history?type=standings&year=2026",
+          "available": true
+        },
+        {
+          "path": "/api/history?type=standings&year=2025",
+          "available": true
+        }
+      ]
     }
   ]
 }
