@@ -42774,9 +42774,1167 @@
         "totalLow": 206.74858030288107,
         "totalHigh": 256.1251733874513
       }
+    },
+    {
+      "id": "2026:401910068",
+      "season": 2026,
+      "tip": "2026-12-02T00:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Indiana Pacers",
+      "homeCode": "CLE",
+      "awayCode": "IND",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.9498822443537082,
+        0.2361694803321643,
+        0.4887628571428583,
+        -0.09821428571428571
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 11.4,
+          "total": 231.91,
+          "homeWinProb": 0.8289,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 7.1,
+          "total": 231.91,
+          "homeWinProb": 0.723,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 10.64,
+          "total": 231.91,
+          "homeWinProb": 0.8123,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 5.45,
+          "total": 231.91,
+          "homeWinProb": 0.6752,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 3.53,
+          "total": 231.91,
+          "homeWinProb": 0.6156,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 3.04,
+          "total": 231.28,
+          "homeWinProb": 0.6001,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 9.41,
+          "total": 231.91,
+          "homeWinProb": 0.7834,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 11.64,
+          "total": 231.91,
+          "homeWinProb": 0.8339,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 6.97,
+          "total": 231.91,
+          "homeWinProb": 0.7194,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 102,
+          "last10": -2.7,
+          "last5": -6.4,
+          "ewma": -5.719358845185629,
+          "avgPoints": 117.9,
+          "avgAgainst": 120.6,
+          "restDays": 2.1458333333333335
+        },
+        "formA": {
+          "games": 102,
+          "last10": -4.6,
+          "last5": -7.2,
+          "ewma": -6.742313246631976,
+          "avgPoints": 111.4,
+          "avgAgainst": 116,
+          "restDays": 2.9583333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -0.8125,
+        "outH": 2,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 119.74650766867457,
+        "awayPts": 112.09423171225647,
+        "margin": 7.6522759564180935,
+        "total": 231.84073938093104,
+        "homeWinProb": 0.7040880821317148,
+        "marginLow": -10.637295131226047,
+        "marginHigh": 25.941847044062236,
+        "totalLow": 207.33269833442387,
+        "totalHigh": 256.3487804274382
+      }
+    },
+    {
+      "id": "2026:401910069",
+      "season": 2026,
+      "tip": "2026-12-02T00:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Philadelphia 76ers",
+      "away": "Memphis Grizzlies",
+      "homeCode": "PHI",
+      "awayCode": "MEM",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.1845067577724547,
+        0.10651814990197864,
+        -0.1321491376306625,
+        -0.07567803135888442
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 2.21,
+          "total": 228.59,
+          "homeWinProb": 0.5732,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 2.06,
+          "total": 228.59,
+          "homeWinProb": 0.5681,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 1.7,
+          "total": 228.59,
+          "homeWinProb": 0.5565,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 3.53,
+          "total": 228.59,
+          "homeWinProb": 0.6158,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": -3.82,
+          "total": 228.59,
+          "homeWinProb": 0.3752,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": -2.79,
+          "total": 230.41,
+          "homeWinProb": 0.4081,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 7.44,
+          "total": 228.59,
+          "homeWinProb": 0.7325,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 3.97,
+          "total": 228.59,
+          "homeWinProb": 0.6297,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 3.39,
+          "total": 228.59,
+          "homeWinProb": 0.6111,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 103,
+          "last10": -0.8,
+          "last5": -4.2,
+          "ewma": -4.921953620265036,
+          "avgPoints": 116.9,
+          "avgAgainst": 117.7,
+          "restDays": 2.9375
+        },
+        "formA": {
+          "games": 104,
+          "last10": 10.9,
+          "last5": 2.4,
+          "ewma": 5.0606249248378266,
+          "avgPoints": 119.3,
+          "avgAgainst": 108.4,
+          "restDays": 2.125
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.8125,
+        "outH": 3,
+        "outA": 6,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 115.37309155256328,
+        "awayPts": 113.41699468030252,
+        "margin": 1.9560968722607486,
+        "total": 228.7900862328658,
+        "homeWinProb": 0.5545097988818509,
+        "marginLow": -16.333474215383394,
+        "marginHigh": 20.24566795990489,
+        "totalLow": 204.28204518635863,
+        "totalHigh": 253.29812727937298
+      }
+    },
+    {
+      "id": "2026:401910070",
+      "season": 2026,
+      "tip": "2026-12-02T00:30:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Miami Heat",
+      "away": "Atlanta Hawks",
+      "homeCode": "MIA",
+      "awayCode": "ATL",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.11445362561249439,
+        0.45543848149387034,
+        0.2052173534798527,
+        0.31274009890109816
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 1.37,
+          "total": 237.11,
+          "homeWinProb": 0.5456,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 1.66,
+          "total": 237.11,
+          "homeWinProb": 0.5549,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 0.94,
+          "total": 237.11,
+          "homeWinProb": 0.5313,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 1.46,
+          "total": 237.11,
+          "homeWinProb": 0.5485,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 3.96,
+          "total": 237.11,
+          "homeWinProb": 0.6292,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 0.06,
+          "total": 237.42,
+          "homeWinProb": 0.5021,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 1.24,
+          "total": 237.11,
+          "homeWinProb": 0.5411,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 3.41,
+          "total": 237.11,
+          "homeWinProb": 0.6118,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 1.11,
+          "total": 237.11,
+          "homeWinProb": 0.537,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 102,
+          "last10": 8,
+          "last5": 3.6,
+          "ewma": 5.3593383505452605,
+          "avgPoints": 122.3,
+          "avgAgainst": 114.3,
+          "restDays": 2.1666666666666665
+        },
+        "formA": {
+          "games": 101,
+          "last10": 5.3,
+          "last5": 10.8,
+          "ewma": 9.958730787537885,
+          "avgPoints": 116.1,
+          "avgAgainst": 110.8,
+          "restDays": 2.0625
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.10416666666666652,
+        "outH": 0,
+        "outA": 5,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 119.41815993435569,
+        "awayPts": 117.72592068772587,
+        "margin": 1.6922392466298062,
+        "total": 237.14408062208156,
+        "homeWinProb": 0.5471940793995432,
+        "marginLow": -16.597331841014334,
+        "marginHigh": 19.98181033427395,
+        "totalLow": 212.6360395755744,
+        "totalHigh": 261.65212166858873
+      }
+    },
+    {
+      "id": "2026:401910071",
+      "season": 2026,
+      "tip": "2026-12-02T01:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Chicago Bulls",
+      "away": "New York Knicks",
+      "homeCode": "CHI",
+      "awayCode": "NY",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.6588488792441526,
+        -0.020955793598018316,
+        0.23250685897435883,
+        1.0096899908424908
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -7.91,
+          "total": 226.57,
+          "homeWinProb": 0.255,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": -3.59,
+          "total": 226.57,
+          "homeWinProb": 0.3823,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -8.35,
+          "total": 226.57,
+          "homeWinProb": 0.2432,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -1.85,
+          "total": 226.57,
+          "homeWinProb": 0.4387,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 4.34,
+          "total": 226.57,
+          "homeWinProb": 0.6411,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 5.85,
+          "total": 226.65,
+          "homeWinProb": 0.6871,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -3.92,
+          "total": 226.57,
+          "homeWinProb": 0.3719,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -8.11,
+          "total": 226.57,
+          "homeWinProb": 0.2495,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -2.67,
+          "total": 226.57,
+          "homeWinProb": 0.412,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 102,
+          "last10": 4,
+          "last5": 1.4,
+          "ewma": 3.611714485809887,
+          "avgPoints": 118.9,
+          "avgAgainst": 114.9,
+          "restDays": 3
+        },
+        "formA": {
+          "games": 103,
+          "last10": 0.6,
+          "last5": 0,
+          "ewma": -2.71441203726629,
+          "avgPoints": 108,
+          "avgAgainst": 107.4,
+          "restDays": 2.0833333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.9166666666666665,
+        "outH": 2,
+        "outA": 1,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 111.85363124960621,
+        "awayPts": 114.7251637496406,
+        "margin": -2.871532500034379,
+        "total": 226.5787949992468,
+        "homeWinProb": 0.4202678986299047,
+        "marginLow": -21.16110358767852,
+        "marginHigh": 15.418038587609763,
+        "totalLow": 202.07075395273964,
+        "totalHigh": 251.08683604575398
+      }
+    },
+    {
+      "id": "2026:401910072",
+      "season": 2026,
+      "tip": "2026-12-02T01:30:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Houston Rockets",
+      "away": "Toronto Raptors",
+      "homeCode": "HOU",
+      "awayCode": "TOR",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.6638139914333449,
+        -0.28581513048223767,
+        0.23811420787545906,
+        -0.12341554029304039
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 7.97,
+          "total": 219.67,
+          "homeWinProb": 0.7466,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 5.33,
+          "total": 219.67,
+          "homeWinProb": 0.6717,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 7.29,
+          "total": 219.67,
+          "homeWinProb": 0.7283,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 8.66,
+          "total": 219.67,
+          "homeWinProb": 0.7647,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 8.76,
+          "total": 219.67,
+          "homeWinProb": 0.7674,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 7.5,
+          "total": 221.84,
+          "homeWinProb": 0.7341,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 6.83,
+          "total": 219.67,
+          "homeWinProb": 0.7154,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 8.75,
+          "total": 219.67,
+          "homeWinProb": 0.7671,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 7.33,
+          "total": 219.67,
+          "homeWinProb": 0.7293,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 102,
+          "last10": 10.2,
+          "last5": 13.6,
+          "ewma": 15.311535713527777,
+          "avgPoints": 121.3,
+          "avgAgainst": 111.1,
+          "restDays": 3
+        },
+        "formA": {
+          "games": 101,
+          "last10": -1.4,
+          "last5": 6.2,
+          "ewma": 5.873137367651413,
+          "avgPoints": 107.4,
+          "avgAgainst": 108.8,
+          "restDays": 2.1041666666666665
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.8958333333333335,
+        "outH": 1,
+        "outA": 2,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 113.75525980035597,
+        "awayPts": 106.15330455421478,
+        "margin": 7.601955246141197,
+        "total": 219.90856435457076,
+        "homeWinProb": 0.7028686200773119,
+        "marginLow": -10.687615841502943,
+        "marginHigh": 25.89152633378534,
+        "totalLow": 195.40052330806358,
+        "totalHigh": 244.41660540107793
+      }
+    },
+    {
+      "id": "2026:401910073",
+      "season": 2026,
+      "tip": "2026-12-02T02:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Phoenix Suns",
+      "away": "LA Clippers",
+      "homeCode": "PHX",
+      "awayCode": "LAC",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.4708382894248449,
+        -0.2725456938932507,
+        0.09220026739926775,
+        -0.09934809340659408
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 5.65,
+          "total": 219.92,
+          "homeWinProb": 0.6811,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 4,
+          "total": 219.92,
+          "homeWinProb": 0.6306,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 5.28,
+          "total": 219.92,
+          "homeWinProb": 0.6701,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 7.56,
+          "total": 219.92,
+          "homeWinProb": 0.7356,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 9.95,
+          "total": 219.92,
+          "homeWinProb": 0.7965,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 6.06,
+          "total": 220.34,
+          "homeWinProb": 0.6932,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 4.68,
+          "total": 219.92,
+          "homeWinProb": 0.6517,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 6.2,
+          "total": 219.92,
+          "homeWinProb": 0.6972,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 6.09,
+          "total": 219.92,
+          "homeWinProb": 0.6941,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 101,
+          "last10": 4.4,
+          "last5": -1.8,
+          "ewma": -0.9589137032137577,
+          "avgPoints": 115.4,
+          "avgAgainst": 111,
+          "restDays": 2.1666666666666665
+        },
+        "formA": {
+          "games": 101,
+          "last10": -9.4,
+          "last5": -8.6,
+          "ewma": -7.671415737013745,
+          "avgPoints": 106.3,
+          "avgAgainst": 115.7,
+          "restDays": 2.0208333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.14583333333333304,
+        "outH": 1,
+        "outA": 2,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 113.07138178774576,
+        "awayPts": 106.89479195830015,
+        "margin": 6.176589829445615,
+        "total": 219.9661737460459,
+        "homeWinProb": 0.6674175919018408,
+        "marginLow": -12.112981258198527,
+        "marginHigh": 24.466160917089756,
+        "totalLow": 195.45813269953874,
+        "totalHigh": 244.47421479255308
+      }
+    },
+    {
+      "id": "2026:401910075",
+      "season": 2026,
+      "tip": "2026-12-02T03:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Golden State Warriors",
+      "away": "Utah Jazz",
+      "homeCode": "GS",
+      "awayCode": "UTAH",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.833874103630779,
+        0.032003735053859825,
+        0.007860069686409637,
+        -0.498944033101045
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 10.01,
+          "total": 226.65,
+          "homeWinProb": 0.7978,
+          "why": "Blended points for and against",
+          "weight": 0.14
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 6.47,
+          "total": 226.65,
+          "homeWinProb": 0.7052,
+          "why": "Smoothed net points per game",
+          "weight": 0.144
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 9.16,
+          "total": 226.65,
+          "homeWinProb": 0.7775,
+          "why": "Pythagorean expectation",
+          "weight": 0.142
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 9.4,
+          "total": 226.65,
+          "homeWinProb": 0.7834,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.146
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 0.39,
+          "total": 226.65,
+          "homeWinProb": 0.5131,
+          "why": "Past ten real results",
+          "weight": 0.146
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 0.76,
+          "total": 223.37,
+          "homeWinProb": 0.5254,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.142
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 8.96,
+          "total": 226.65,
+          "homeWinProb": 0.7724,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.139
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 103,
+          "last10": -6.5,
+          "last5": -5.6,
+          "ewma": -6.1334223320839145,
+          "avgPoints": 103.3,
+          "avgAgainst": 109.8,
+          "restDays": 2.0625
+        },
+        "formA": {
+          "games": 103,
+          "last10": -2.6,
+          "last5": -6.6,
+          "ewma": -2.8592984324833988,
+          "avgPoints": 109.7,
+          "avgAgainst": 112.3,
+          "restDays": 2.2083333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -0.14583333333333348,
+        "outH": 4,
+        "outA": 2,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": false,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 116.3056877345843,
+        "awayPts": 109.87970687975758,
+        "margin": 6.425980854826708,
+        "total": 226.18539461434187,
+        "homeWinProb": 0.6737415111620959,
+        "marginLow": -11.863590232817433,
+        "marginHigh": 24.71555194247085,
+        "totalLow": 201.6773535678347,
+        "totalHigh": 250.69343566084905
+      }
+    },
+    {
+      "id": "2026:401910074",
+      "season": 2026,
+      "tip": "2026-12-02T04:00:00.000Z",
+      "lockedAt": "2026-11-30T23:38:15.540Z",
+      "home": "Portland Trail Blazers",
+      "away": "Minnesota Timberwolves",
+      "homeCode": "POR",
+      "awayCode": "MIN",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.03790444497775406,
+        -0.1157685748624226,
+        -0.06533089721254319,
+        0.1795700740418127
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -0.45,
+          "total": 223.65,
+          "homeWinProb": 0.4849,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 0.58,
+          "total": 223.65,
+          "homeWinProb": 0.5193,
+          "why": "Smoothed net points per game",
+          "weight": 0.112
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -0.76,
+          "total": 223.65,
+          "homeWinProb": 0.4746,
+          "why": "Pythagorean expectation",
+          "weight": 0.111
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 2.12,
+          "total": 223.65,
+          "homeWinProb": 0.5702,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 1.47,
+          "total": 223.65,
+          "homeWinProb": 0.5489,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 2.22,
+          "total": 224.38,
+          "homeWinProb": 0.5733,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.11
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 2.61,
+          "total": 223.65,
+          "homeWinProb": 0.5859,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.111
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 0.09,
+          "total": 223.65,
+          "homeWinProb": 0.5028,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.108
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 1.44,
+          "total": 223.65,
+          "homeWinProb": 0.5478,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.113
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 102,
+          "last10": 7,
+          "last5": 9.2,
+          "ewma": 8.569445805925458,
+          "avgPoints": 113.3,
+          "avgAgainst": 106.3,
+          "restDays": 2.2083333333333335
+        },
+        "formA": {
+          "games": 104,
+          "last10": 8.9,
+          "last5": 11,
+          "ewma": 9.103898125063793,
+          "avgPoints": 113.4,
+          "avgAgainst": 104.5,
+          "restDays": 2.0833333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.125,
+        "outH": 3,
+        "outA": 4,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 112.38782667297592,
+        "awayPts": 111.34242769515156,
+        "margin": 1.0453989778243735,
+        "total": 223.73025436812748,
+        "homeWinProb": 0.5291969138049065,
+        "marginLow": -17.24417210981977,
+        "marginHigh": 19.334970065468514,
+        "totalLow": 199.2222133216203,
+        "totalHigh": 248.23829541463465
+      }
     }
   ],
-  "updatedAt": "2026-11-30T10:32:43.895Z",
+  "updatedAt": "2026-11-30T23:38:15.540Z",
   "model": {
     "status": "validated-learning",
     "sample": 282,
@@ -42812,7 +43970,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-11-30T10:32:43.895Z",
+    "updatedAt": "2026-11-30T23:38:15.540Z",
     "homeGames": {
       "CHA": [
         {
@@ -63748,10 +64906,6 @@
       ],
       "WAS": [
         {
-          "name": "Reece Beekman",
-          "status": "Out"
-        },
-        {
           "name": "Justin Champagnie",
           "status": "Out"
         },
@@ -63778,6 +64932,10 @@
           "status": "Out"
         },
         {
+          "name": "Kevin Huerter",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Ebuka Okorie",
           "status": "Out"
         },
@@ -63786,14 +64944,34 @@
           "status": "Out"
         },
         {
+          "name": "Paul Reed",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Duncan Robinson",
           "status": "Out"
         }
       ],
       "DEN": [
         {
+          "name": "Christian Braun",
+          "status": "Out"
+        },
+        {
+          "name": "DeMar DeRozan",
+          "status": "Out"
+        },
+        {
+          "name": "Aaron Gordon",
+          "status": "Out"
+        },
+        {
           "name": "Spencer Jones",
-          "status": "Day-To-Day"
+          "status": "Out"
+        },
+        {
+          "name": "Jamal Murray",
+          "status": "Out"
         }
       ],
       "BKN": [
@@ -63838,7 +65016,7 @@
       ],
       "HOU": [
         {
-          "name": "Steven Adams",
+          "name": "Isaiah Crawford",
           "status": "Out"
         }
       ],
@@ -63852,10 +65030,6 @@
           "status": "Out"
         },
         {
-          "name": "Daniel Gafford",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Tobi Lawal",
           "status": "Out"
         },
@@ -63865,10 +65039,14 @@
         },
         {
           "name": "Caleb Martin",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "BOS": [
+        {
+          "name": "Paul George",
+          "status": "Out"
+        },
         {
           "name": "Mitchell Robinson",
           "status": "Out"
@@ -63876,17 +65054,37 @@
       ],
       "MIL": [
         {
+          "name": "Kasparas Jakucionis",
+          "status": "Out"
+        },
+        {
+          "name": "Jaime Jaquez Jr.",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Myles Turner",
           "status": "Out"
         }
       ],
       "SAS": [
         {
+          "name": "Dylan Harper",
+          "status": "Out"
+        },
+        {
           "name": "Tobias Harris",
           "status": "Out"
         },
         {
+          "name": "Keldon Johnson",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Jayden Quaintance",
+          "status": "Out"
+        },
+        {
+          "name": "Victor Wembanyama",
           "status": "Out"
         }
       ],
@@ -63906,7 +65104,19 @@
       ],
       "NOP": [
         {
+          "name": "Herbert Jones",
+          "status": "Out"
+        },
+        {
           "name": "Bennedict Mathurin",
+          "status": "Out"
+        },
+        {
+          "name": "Yves Missi",
+          "status": "Out"
+        },
+        {
+          "name": "Trey Murphy III",
           "status": "Out"
         },
         {
@@ -63916,10 +65126,6 @@
         {
           "name": "Julian Reese",
           "status": "Day-To-Day"
-        },
-        {
-          "name": "Zion Williamson",
-          "status": "Out"
         }
       ],
       "CLE": [
@@ -63942,7 +65148,7 @@
           "status": "Out"
         },
         {
-          "name": "Quenton Jackson",
+          "name": "T.J. McConnell",
           "status": "Day-To-Day"
         },
         {
@@ -63957,23 +65163,15 @@
         },
         {
           "name": "Jaylen Brown",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Joel Embiid",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Ariel Hukporti",
           "status": "Out"
         },
         {
-          "name": "LeBron James",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Dean Wade",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "MEM": [
@@ -64000,6 +65198,20 @@
         {
           "name": "Richie Saunders",
           "status": "Out"
+        },
+        {
+          "name": "Isaiah Stewart",
+          "status": "Day-To-Day"
+        }
+      ],
+      "MIA": [
+        {
+          "name": "Giannis Antetokounmpo",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Pelle Larsson",
+          "status": "Day-To-Day"
         }
       ],
       "ATL": [
@@ -64030,6 +65242,10 @@
           "status": "Day-To-Day"
         },
         {
+          "name": "Leonard Miller",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Norman Powell",
           "status": "Out"
         },
@@ -64045,13 +65261,17 @@
         },
         {
           "name": "Josh Hart",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ],
       "TOR": [
         {
           "name": "RJ Barrett",
           "status": "Out"
+        },
+        {
+          "name": "Allen Graves",
+          "status": "Day-To-Day"
         },
         {
           "name": "Kawhi Leonard",
@@ -64075,7 +65295,7 @@
         },
         {
           "name": "Yanic Konan Niederhauser",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ],
       "GSW": [
@@ -64088,12 +65308,24 @@
           "status": "Out"
         },
         {
+          "name": "De'Anthony Melton",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Moses Moody",
           "status": "Out"
         },
         {
+          "name": "Brandin Podziemski",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Kristaps Porzingis",
           "status": "Out"
+        },
+        {
+          "name": "Gui Santos",
+          "status": "Day-To-Day"
         }
       ],
       "UTAH": [
@@ -64107,7 +65339,7 @@
         },
         {
           "name": "Svi Mykhailiuk",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ],
       "POR": [
@@ -64117,7 +65349,7 @@
         },
         {
           "name": "Yang Hansen",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Vit Krejci",
@@ -64125,7 +65357,7 @@
         },
         {
           "name": "Damian Lillard",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Shaedon Sharpe",
@@ -64133,7 +65365,7 @@
         },
         {
           "name": "Robert Williams III",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Chris Youngblood",
@@ -64156,10 +65388,6 @@
         {
           "name": "Anthony Edwards",
           "status": "Out"
-        },
-        {
-          "name": "Rocco Zikarsky",
-          "status": "Day-To-Day"
         }
       ],
       "ORL": [
@@ -64181,7 +65409,7 @@
         },
         {
           "name": "Kevin Porter Jr.",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ]
     },
@@ -64240,7 +65468,7 @@
       "historicalFinals": 1531,
       "rosterTeams": 30,
       "previousRosterTeams": 3,
-      "injuryTeams": 28
+      "injuryTeams": 29
     }
   }
 }
