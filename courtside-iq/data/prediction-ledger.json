@@ -47172,7 +47172,12 @@
         "marginHigh": 20.360230060181713,
         "totalLow": 202.9364140286409,
         "totalHigh": 251.49342039079966
-      }
+      },
+      "actual": {
+        "home": 105,
+        "away": 118
+      },
+      "settledAt": "2026-12-07T08:52:32.555Z"
     },
     {
       "id": "2026:401937099",
@@ -47324,7 +47329,12 @@
         "marginHigh": 28.81141201711191,
         "totalLow": 196.00657960920034,
         "totalHigh": 244.5635859713591
-      }
+      },
+      "actual": {
+        "home": 112,
+        "away": 115
+      },
+      "settledAt": "2026-12-07T08:52:32.555Z"
     },
     {
       "id": "2026:401937100",
@@ -47471,7 +47481,12 @@
         "marginHigh": 27.56794855451055,
         "totalLow": 197.11873966826718,
         "totalHigh": 245.67574603042593
-      }
+      },
+      "actual": {
+        "home": 105,
+        "away": 104
+      },
+      "settledAt": "2026-12-07T08:52:32.555Z"
     },
     {
       "id": "2026:401937101",
@@ -47618,7 +47633,12 @@
         "marginHigh": 19.582593054565656,
         "totalLow": 198.7670111202275,
         "totalHigh": 247.32401748238624
-      }
+      },
+      "actual": {
+        "home": 113,
+        "away": 117
+      },
+      "settledAt": "2026-12-07T08:52:32.555Z"
     },
     {
       "id": "2026:401937102",
@@ -47765,7 +47785,12 @@
         "marginHigh": 29.619937702776156,
         "totalLow": 205.9916322880857,
         "totalHigh": 254.54863865024444
-      }
+      },
+      "actual": {
+        "home": 115,
+        "away": 102
+      },
+      "settledAt": "2026-12-07T08:52:32.555Z"
     },
     {
       "id": "2026:401937103",
@@ -48366,1284 +48391,50 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:34:27.587Z",
+  "updatedAt": "2026-12-07T08:52:32.555Z",
   "model": {
     "status": "validated-learning",
-    "sample": 317,
+    "sample": 322,
     "minimum": 50,
-    "holdout": 80,
-    "marginWeights": null,
-    "totalWeights": [
-      -3.542050684477376,
-      -0.2838252662689426,
-      -2.230717512444065,
-      0.8245967601893975,
-      0.9785835088755367
+    "holdout": 81,
+    "marginWeights": [
+      -1.4657471242062399,
+      -0.39231407235245574,
+      -0.13462692628663056,
+      0.5056070571987533,
+      0.8026831064954515
     ],
-    "marginValidated": false,
+    "totalWeights": [
+      -3.528654080042266,
+      -0.306316695390657,
+      -2.2656764831324607,
+      0.7371153559373422,
+      0.9073115508912515
+    ],
+    "marginValidated": true,
     "totalValidated": true,
-    "marginHoldoutMAE": 10.168988473387987,
-    "marginModelHoldoutMAE": 10.018561814977545,
-    "totalHoldoutMAE": 15.040901318235353,
-    "totalModelHoldoutMAE": 14.244445568504918,
-    "sigmaMargin": 14.019875905309567,
-    "sigmaTotal": 18.96827424085869
+    "marginHoldoutMAE": 10.035472970953052,
+    "marginModelHoldoutMAE": 9.819089915283923,
+    "totalHoldoutMAE": 14.645885582558625,
+    "totalModelHoldoutMAE": 13.796473034465064,
+    "sigmaMargin": 13.851782461037013,
+    "sigmaTotal": 18.85408252701213
   },
   "summary": {
-    "n": 317,
-    "winnerAccuracy": 0.6624605678233438,
-    "decisiveAccuracy": 0.6890756302521008,
-    "decisiveN": 238,
-    "scoreMAE": 9.729364166233934,
-    "marginMAE": 10.903213979103278,
-    "totalMAE": 15.524615225300005,
-    "brier": 0.21695782087081883,
-    "margin80Coverage": 0.804416403785489
+    "n": 322,
+    "winnerAccuracy": 0.6583850931677019,
+    "decisiveAccuracy": 0.6887966804979253,
+    "decisiveN": 241,
+    "scoreMAE": 9.674546145491206,
+    "marginMAE": 10.873655505197572,
+    "totalMAE": 15.418803493343937,
+    "brier": 0.21774260059844147,
+    "margin80Coverage": 0.8074534161490683
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-07T00:34:27.587Z",
+    "updatedAt": "2026-12-07T08:52:32.555Z",
     "homeGames": {
-      "DEN": [
-        {
-          "date": "2025-10-24T02:17Z",
-          "final": true,
-          "for": 131,
-          "against": 137
-        },
-        {
-          "date": "2025-10-26T01:00Z",
-          "final": true,
-          "for": 133,
-          "against": 111
-        },
-        {
-          "date": "2025-10-28T01:30Z",
-          "final": true,
-          "for": 127,
-          "against": 114
-        },
-        {
-          "date": "2025-10-30T01:00Z",
-          "final": true,
-          "for": 122,
-          "against": 88
-        },
-        {
-          "date": "2025-11-01T02:00Z",
-          "final": true,
-          "for": 107,
-          "against": 109
-        },
-        {
-          "date": "2025-11-04T02:00Z",
-          "final": true,
-          "for": 130,
-          "against": 124
-        },
-        {
-          "date": "2025-11-06T02:00Z",
-          "final": true,
-          "for": 122,
-          "against": 112
-        },
-        {
-          "date": "2025-11-08T03:00Z",
-          "final": true,
-          "for": 129,
-          "against": 104
-        },
-        {
-          "date": "2025-11-09T02:00Z",
-          "final": true,
-          "for": 117,
-          "against": 100
-        },
-        {
-          "date": "2025-11-12T04:00Z",
-          "final": true,
-          "for": 122,
-          "against": 108
-        },
-        {
-          "date": "2025-11-13T03:30Z",
-          "final": true,
-          "for": 130,
-          "against": 116
-        },
-        {
-          "date": "2025-11-16T01:00Z",
-          "final": true,
-          "for": 123,
-          "against": 112
-        },
-        {
-          "date": "2025-11-18T02:00Z",
-          "final": true,
-          "for": 127,
-          "against": 130
-        },
-        {
-          "date": "2025-11-20T01:00Z",
-          "final": true,
-          "for": 125,
-          "against": 118
-        },
-        {
-          "date": "2025-11-22T02:30Z",
-          "final": true,
-          "for": 112,
-          "against": 109
-        },
-        {
-          "date": "2025-11-23T03:00Z",
-          "final": true,
-          "for": 123,
-          "against": 128
-        },
-        {
-          "date": "2025-11-25T01:00Z",
-          "final": true,
-          "for": 125,
-          "against": 115
-        },
-        {
-          "date": "2025-11-29T02:30Z",
-          "final": true,
-          "for": 136,
-          "against": 139
-        },
-        {
-          "date": "2025-11-30T02:00Z",
-          "final": true,
-          "for": 130,
-          "against": 112
-        },
-        {
-          "date": "2025-12-02T02:00Z",
-          "final": true,
-          "for": 121,
-          "against": 131
-        },
-        {
-          "date": "2025-12-04T00:00Z",
-          "final": true,
-          "for": 135,
-          "against": 120
-        },
-        {
-          "date": "2025-12-06T00:30Z",
-          "final": true,
-          "for": 134,
-          "against": 133
-        },
-        {
-          "date": "2025-12-07T23:00Z",
-          "final": true,
-          "for": 115,
-          "against": 106
-        },
-        {
-          "date": "2025-12-12T03:00Z",
-          "final": true,
-          "for": 136,
-          "against": 105
-        },
-        {
-          "date": "2025-12-16T02:30Z",
-          "final": true,
-          "for": 128,
-          "against": 125
-        },
-        {
-          "date": "2025-12-19T02:00Z",
-          "final": true,
-          "for": 126,
-          "against": 115
-        },
-        {
-          "date": "2025-12-20T22:00Z",
-          "final": true,
-          "for": 101,
-          "against": 115
-        },
-        {
-          "date": "2025-12-23T02:00Z",
-          "final": true,
-          "for": 135,
-          "against": 112
-        },
-        {
-          "date": "2025-12-24T01:00Z",
-          "final": true,
-          "for": 130,
-          "against": 131
-        },
-        {
-          "date": "2025-12-26T03:30Z",
-          "final": true,
-          "for": 142,
-          "against": 138
-        },
-        {
-          "date": "2025-12-28T00:00Z",
-          "final": true,
-          "for": 126,
-          "against": 127
-        },
-        {
-          "date": "2025-12-30T00:30Z",
-          "final": true,
-          "for": 123,
-          "against": 147
-        },
-        {
-          "date": "2026-01-01T00:30Z",
-          "final": true,
-          "for": 106,
-          "against": 103
-        },
-        {
-          "date": "2026-01-03T00:30Z",
-          "final": true,
-          "for": 108,
-          "against": 113
-        },
-        {
-          "date": "2026-01-04T20:30Z",
-          "final": true,
-          "for": 115,
-          "against": 127
-        },
-        {
-          "date": "2026-01-06T01:30Z",
-          "final": true,
-          "for": 125,
-          "against": 124
-        },
-        {
-          "date": "2026-01-08T00:00Z",
-          "final": true,
-          "for": 114,
-          "against": 110
-        },
-        {
-          "date": "2026-01-10T02:00Z",
-          "final": true,
-          "for": 87,
-          "against": 110
-        },
-        {
-          "date": "2026-01-12T01:00Z",
-          "final": true,
-          "for": 108,
-          "against": 104
-        },
-        {
-          "date": "2026-01-14T01:00Z",
-          "final": true,
-          "for": 122,
-          "against": 116
-        },
-        {
-          "date": "2026-01-15T02:30Z",
-          "final": true,
-          "for": 118,
-          "against": 109
-        },
-        {
-          "date": "2026-01-18T02:00Z",
-          "final": true,
-          "for": 121,
-          "against": 115
-        },
-        {
-          "date": "2026-01-19T01:00Z",
-          "final": true,
-          "for": 87,
-          "against": 110
-        },
-        {
-          "date": "2026-01-21T03:00Z",
-          "final": true,
-          "for": 107,
-          "against": 115
-        },
-        {
-          "date": "2026-01-23T00:00Z",
-          "final": true,
-          "for": 107,
-          "against": 97
-        },
-        {
-          "date": "2026-01-24T02:30Z",
-          "final": true,
-          "for": 102,
-          "against": 100
-        },
-        {
-          "date": "2026-01-25T20:30Z",
-          "final": true,
-          "for": 0,
-          "against": 0
-        },
-        {
-          "date": "2026-01-28T02:00Z",
-          "final": true,
-          "for": 107,
-          "against": 109
-        },
-        {
-          "date": "2026-01-30T02:00Z",
-          "final": true,
-          "for": 107,
-          "against": 103
-        },
-        {
-          "date": "2026-01-31T02:00Z",
-          "final": true,
-          "for": 122,
-          "against": 109
-        },
-        {
-          "date": "2026-02-02T02:30Z",
-          "final": true,
-          "for": 111,
-          "against": 121
-        },
-        {
-          "date": "2026-02-04T00:00Z",
-          "final": true,
-          "for": 121,
-          "against": 124
-        },
-        {
-          "date": "2026-02-05T00:00Z",
-          "final": true,
-          "for": 127,
-          "against": 134
-        },
-        {
-          "date": "2026-02-08T01:00Z",
-          "final": true,
-          "for": 136,
-          "against": 120
-        },
-        {
-          "date": "2026-02-10T02:00Z",
-          "final": true,
-          "for": 117,
-          "against": 119
-        },
-        {
-          "date": "2026-02-12T02:00Z",
-          "final": true,
-          "for": 122,
-          "against": 116
-        },
-        {
-          "date": "2026-02-20T03:30Z",
-          "final": true,
-          "for": 114,
-          "against": 115
-        },
-        {
-          "date": "2026-02-21T03:00Z",
-          "final": true,
-          "for": 157,
-          "against": 103
-        },
-        {
-          "date": "2026-02-22T20:30Z",
-          "final": true,
-          "for": 117,
-          "against": 128
-        },
-        {
-          "date": "2026-02-26T03:00Z",
-          "final": true,
-          "for": 103,
-          "against": 84
-        },
-        {
-          "date": "2026-02-28T02:47Z",
-          "final": true,
-          "for": 121,
-          "against": 127
-        },
-        {
-          "date": "2026-03-01T20:30Z",
-          "final": true,
-          "for": 108,
-          "against": 117
-        },
-        {
-          "date": "2026-03-03T02:00Z",
-          "final": true,
-          "for": 128,
-          "against": 125
-        },
-        {
-          "date": "2026-03-06T03:00Z",
-          "final": true,
-          "for": 120,
-          "against": 113
-        },
-        {
-          "date": "2026-03-07T02:00Z",
-          "final": true,
-          "for": 103,
-          "against": 142
-        },
-        {
-          "date": "2026-03-09T23:30Z",
-          "final": true,
-          "for": 126,
-          "against": 129
-        },
-        {
-          "date": "2026-03-12T02:00Z",
-          "final": true,
-          "for": 129,
-          "against": 93
-        },
-        {
-          "date": "2026-03-13T01:00Z",
-          "final": true,
-          "for": 136,
-          "against": 131
-        },
-        {
-          "date": "2026-03-15T00:30Z",
-          "final": true,
-          "for": 125,
-          "against": 127
-        },
-        {
-          "date": "2026-03-18T02:00Z",
-          "final": true,
-          "for": 124,
-          "against": 96
-        },
-        {
-          "date": "2026-03-19T00:30Z",
-          "final": true,
-          "for": 118,
-          "against": 125
-        },
-        {
-          "date": "2026-03-21T01:00Z",
-          "final": true,
-          "for": 121,
-          "against": 115
-        },
-        {
-          "date": "2026-03-22T21:00Z",
-          "final": true,
-          "for": 128,
-          "against": 112
-        },
-        {
-          "date": "2026-03-25T03:00Z",
-          "final": true,
-          "for": 125,
-          "against": 123
-        },
-        {
-          "date": "2026-03-26T02:00Z",
-          "final": true,
-          "for": 142,
-          "against": 135
-        },
-        {
-          "date": "2026-03-28T01:00Z",
-          "final": true,
-          "for": 135,
-          "against": 129
-        },
-        {
-          "date": "2026-03-30T02:00Z",
-          "final": true,
-          "for": 116,
-          "against": 93
-        },
-        {
-          "date": "2026-04-02T01:00Z",
-          "final": true,
-          "for": 130,
-          "against": 117
-        },
-        {
-          "date": "2026-04-04T19:00Z",
-          "final": true,
-          "for": 136,
-          "against": 134
-        },
-        {
-          "date": "2026-04-07T01:00Z",
-          "final": true,
-          "for": 137,
-          "against": 132
-        },
-        {
-          "date": "2026-04-09T01:00Z",
-          "final": true,
-          "for": 136,
-          "against": 119
-        },
-        {
-          "date": "2026-04-11T01:00Z",
-          "final": true,
-          "for": 127,
-          "against": 107
-        },
-        {
-          "date": "2026-04-13T00:30Z",
-          "final": true,
-          "for": 128,
-          "against": 118
-        },
-        {
-          "date": "2026-10-23T01:30Z",
-          "final": true,
-          "for": 84,
-          "against": 96
-        },
-        {
-          "date": "2026-10-25T01:00Z",
-          "final": true,
-          "for": 141,
-          "against": 135
-        },
-        {
-          "date": "2026-10-27T02:00Z",
-          "final": true,
-          "for": 114,
-          "against": 134
-        },
-        {
-          "date": "2026-10-29T00:00Z",
-          "final": true,
-          "for": 104,
-          "against": 91
-        },
-        {
-          "date": "2026-10-31T02:00Z",
-          "final": true,
-          "for": 127,
-          "against": 120
-        },
-        {
-          "date": "2026-11-03T02:00Z",
-          "final": true,
-          "for": 110,
-          "against": 118
-        },
-        {
-          "date": "2026-11-05T02:00Z",
-          "final": true,
-          "for": 128,
-          "against": 109
-        },
-        {
-          "date": "2026-11-07T22:00Z",
-          "final": true,
-          "for": 114,
-          "against": 102
-        },
-        {
-          "date": "2026-11-10T01:30Z",
-          "final": true,
-          "for": 100,
-          "against": 110
-        },
-        {
-          "date": "2026-11-12T01:00Z",
-          "final": true,
-          "for": 123,
-          "against": 118
-        },
-        {
-          "date": "2026-11-15T00:00Z",
-          "final": true,
-          "for": 116,
-          "against": 108
-        },
-        {
-          "date": "2026-11-17T02:00Z",
-          "final": true,
-          "for": 105,
-          "against": 117
-        },
-        {
-          "date": "2026-11-19T02:30Z",
-          "final": true,
-          "for": 105,
-          "against": 101
-        },
-        {
-          "date": "2026-11-21T03:00Z",
-          "final": true,
-          "for": 133,
-          "against": 124
-        },
-        {
-          "date": "2026-11-23T00:00Z",
-          "final": true,
-          "for": 151,
-          "against": 145
-        },
-        {
-          "date": "2026-11-25T03:00Z",
-          "final": true,
-          "for": 101,
-          "against": 120
-        },
-        {
-          "date": "2026-11-28T02:30Z",
-          "final": true,
-          "for": 120,
-          "against": 107
-        },
-        {
-          "date": "2026-11-29T23:00Z",
-          "final": true,
-          "for": 105,
-          "against": 118
-        },
-        {
-          "date": "2026-12-01T00:00Z",
-          "final": true,
-          "for": 99,
-          "against": 112
-        },
-        {
-          "date": "2026-12-03T00:00Z",
-          "final": true,
-          "for": 103,
-          "against": 119
-        }
-      ],
-      "SAC": [
-        {
-          "date": "2025-10-23T02:00Z",
-          "final": true,
-          "for": 116,
-          "against": 120
-        },
-        {
-          "date": "2025-10-25T02:00Z",
-          "final": true,
-          "for": 105,
-          "against": 104
-        },
-        {
-          "date": "2025-10-27T01:00Z",
-          "final": true,
-          "for": 120,
-          "against": 127
-        },
-        {
-          "date": "2025-10-29T00:00Z",
-          "final": true,
-          "for": 101,
-          "against": 107
-        },
-        {
-          "date": "2025-10-30T00:00Z",
-          "final": true,
-          "for": 113,
-          "against": 126
-        },
-        {
-          "date": "2025-11-01T21:00Z",
-          "final": true,
-          "for": 135,
-          "against": 133
-        },
-        {
-          "date": "2025-11-04T02:00Z",
-          "final": true,
-          "for": 124,
-          "against": 130
-        },
-        {
-          "date": "2025-11-06T03:00Z",
-          "final": true,
-          "for": 121,
-          "against": 116
-        },
-        {
-          "date": "2025-11-08T03:00Z",
-          "final": true,
-          "for": 101,
-          "against": 132
-        },
-        {
-          "date": "2025-11-10T02:00Z",
-          "final": true,
-          "for": 117,
-          "against": 144
-        },
-        {
-          "date": "2025-11-12T04:00Z",
-          "final": true,
-          "for": 108,
-          "against": 122
-        },
-        {
-          "date": "2025-11-13T03:00Z",
-          "final": true,
-          "for": 100,
-          "against": 133
-        },
-        {
-          "date": "2025-11-15T01:00Z",
-          "final": true,
-          "for": 110,
-          "against": 124
-        },
-        {
-          "date": "2025-11-16T21:00Z",
-          "final": true,
-          "for": 110,
-          "against": 123
-        },
-        {
-          "date": "2025-11-20T01:00Z",
-          "final": true,
-          "for": 99,
-          "against": 113
-        },
-        {
-          "date": "2025-11-21T01:00Z",
-          "final": true,
-          "for": 96,
-          "against": 137
-        },
-        {
-          "date": "2025-11-23T03:00Z",
-          "final": true,
-          "for": 128,
-          "against": 123
-        },
-        {
-          "date": "2025-11-25T03:00Z",
-          "final": true,
-          "for": 117,
-          "against": 112
-        },
-        {
-          "date": "2025-11-27T03:00Z",
-          "final": true,
-          "for": 100,
-          "against": 112
-        },
-        {
-          "date": "2025-11-29T02:30Z",
-          "final": true,
-          "for": 119,
-          "against": 128
-        },
-        {
-          "date": "2025-12-01T02:00Z",
-          "final": true,
-          "for": 107,
-          "against": 115
-        },
-        {
-          "date": "2025-12-04T01:00Z",
-          "final": true,
-          "for": 95,
-          "against": 121
-        },
-        {
-          "date": "2025-12-07T01:00Z",
-          "final": true,
-          "for": 127,
-          "against": 111
-        },
-        {
-          "date": "2025-12-09T00:00Z",
-          "final": true,
-          "for": 105,
-          "against": 116
-        },
-        {
-          "date": "2025-12-12T03:00Z",
-          "final": true,
-          "for": 105,
-          "against": 136
-        },
-        {
-          "date": "2025-12-15T00:00Z",
-          "final": true,
-          "for": 103,
-          "against": 117
-        },
-        {
-          "date": "2025-12-19T03:00Z",
-          "final": true,
-          "for": 133,
-          "against": 134
-        },
-        {
-          "date": "2025-12-21T03:00Z",
-          "final": true,
-          "for": 93,
-          "against": 98
-        },
-        {
-          "date": "2025-12-22T03:00Z",
-          "final": true,
-          "for": 125,
-          "against": 124
-        },
-        {
-          "date": "2025-12-24T03:00Z",
-          "final": true,
-          "for": 127,
-          "against": 136
-        },
-        {
-          "date": "2025-12-27T22:00Z",
-          "final": true,
-          "for": 113,
-          "against": 107
-        },
-        {
-          "date": "2025-12-29T02:30Z",
-          "final": true,
-          "for": 101,
-          "against": 125
-        },
-        {
-          "date": "2025-12-31T04:00Z",
-          "final": true,
-          "for": 90,
-          "against": 131
-        },
-        {
-          "date": "2026-01-02T03:00Z",
-          "final": true,
-          "for": 106,
-          "against": 120
-        },
-        {
-          "date": "2026-01-03T02:00Z",
-          "final": true,
-          "for": 102,
-          "against": 129
-        },
-        {
-          "date": "2026-01-05T02:00Z",
-          "final": true,
-          "for": 98,
-          "against": 115
-        },
-        {
-          "date": "2026-01-07T04:00Z",
-          "final": true,
-          "for": 98,
-          "against": 100
-        },
-        {
-          "date": "2026-01-10T03:00Z",
-          "final": true,
-          "for": 103,
-          "against": 137
-        },
-        {
-          "date": "2026-01-12T02:00Z",
-          "final": true,
-          "for": 111,
-          "against": 98
-        },
-        {
-          "date": "2026-01-13T03:00Z",
-          "final": true,
-          "for": 124,
-          "against": 112
-        },
-        {
-          "date": "2026-01-15T03:00Z",
-          "final": true,
-          "for": 112,
-          "against": 101
-        },
-        {
-          "date": "2026-01-17T03:00Z",
-          "final": true,
-          "for": 128,
-          "against": 115
-        },
-        {
-          "date": "2026-01-19T02:00Z",
-          "final": true,
-          "for": 110,
-          "against": 117
-        },
-        {
-          "date": "2026-01-21T03:00Z",
-          "final": true,
-          "for": 117,
-          "against": 130
-        },
-        {
-          "date": "2026-01-22T03:00Z",
-          "final": true,
-          "for": 109,
-          "against": 122
-        },
-        {
-          "date": "2026-01-24T00:30Z",
-          "final": true,
-          "for": 118,
-          "against": 123
-        },
-        {
-          "date": "2026-01-25T20:00Z",
-          "final": true,
-          "for": 116,
-          "against": 139
-        },
-        {
-          "date": "2026-01-28T00:30Z",
-          "final": true,
-          "for": 87,
-          "against": 103
-        },
-        {
-          "date": "2026-01-30T00:00Z",
-          "final": true,
-          "for": 111,
-          "against": 113
-        },
-        {
-          "date": "2026-01-31T00:30Z",
-          "final": true,
-          "for": 93,
-          "against": 112
-        },
-        {
-          "date": "2026-02-01T23:00Z",
-          "final": true,
-          "for": 112,
-          "against": 116
-        },
-        {
-          "date": "2026-02-05T03:00Z",
-          "final": true,
-          "for": 125,
-          "against": 129
-        },
-        {
-          "date": "2026-02-07T03:00Z",
-          "final": true,
-          "for": 111,
-          "against": 114
-        },
-        {
-          "date": "2026-02-08T03:00Z",
-          "final": true,
-          "for": 126,
-          "against": 132
-        },
-        {
-          "date": "2026-02-10T01:00Z",
-          "final": true,
-          "for": 94,
-          "against": 120
-        },
-        {
-          "date": "2026-02-12T02:00Z",
-          "final": true,
-          "for": 93,
-          "against": 121
-        },
-        {
-          "date": "2026-02-20T03:00Z",
-          "final": true,
-          "for": 94,
-          "against": 131
-        },
-        {
-          "date": "2026-02-22T01:00Z",
-          "final": true,
-          "for": 122,
-          "against": 139
-        },
-        {
-          "date": "2026-02-24T01:00Z",
-          "final": true,
-          "for": 123,
-          "against": 114
-        },
-        {
-          "date": "2026-02-26T01:00Z",
-          "final": true,
-          "for": 97,
-          "against": 128
-        },
-        {
-          "date": "2026-02-27T01:30Z",
-          "final": true,
-          "for": 130,
-          "against": 121
-        },
-        {
-          "date": "2026-03-02T02:30Z",
-          "final": true,
-          "for": 104,
-          "against": 128
-        },
-        {
-          "date": "2026-03-04T04:00Z",
-          "final": true,
-          "for": 103,
-          "against": 114
-        },
-        {
-          "date": "2026-03-06T03:00Z",
-          "final": true,
-          "for": 123,
-          "against": 133
-        },
-        {
-          "date": "2026-03-09T01:00Z",
-          "final": true,
-          "for": 126,
-          "against": 110
-        },
-        {
-          "date": "2026-03-11T02:00Z",
-          "final": true,
-          "for": 114,
-          "against": 109
-        },
-        {
-          "date": "2026-03-12T02:00Z",
-          "final": true,
-          "for": 109,
-          "against": 117
-        },
-        {
-          "date": "2026-03-15T02:30Z",
-          "final": true,
-          "for": 118,
-          "against": 109
-        },
-        {
-          "date": "2026-03-16T02:00Z",
-          "final": true,
-          "for": 116,
-          "against": 111
-        },
-        {
-          "date": "2026-03-18T02:00Z",
-          "final": true,
-          "for": 104,
-          "against": 132
-        },
-        {
-          "date": "2026-03-20T02:00Z",
-          "final": true,
-          "for": 118,
-          "against": 139
-        },
-        {
-          "date": "2026-03-22T22:00Z",
-          "final": true,
-          "for": 126,
-          "against": 122
-        },
-        {
-          "date": "2026-03-24T23:00Z",
-          "final": true,
-          "for": 90,
-          "against": 134
-        },
-        {
-          "date": "2026-03-26T23:00Z",
-          "final": true,
-          "for": 117,
-          "against": 121
-        },
-        {
-          "date": "2026-03-28T23:30Z",
-          "final": true,
-          "for": 113,
-          "against": 123
-        },
-        {
-          "date": "2026-03-29T22:00Z",
-          "final": true,
-          "for": 99,
-          "against": 116
-        },
-        {
-          "date": "2026-04-02T00:00Z",
-          "final": true,
-          "for": 123,
-          "against": 115
-        },
-        {
-          "date": "2026-04-04T02:00Z",
-          "final": true,
-          "for": 117,
-          "against": 113
-        },
-        {
-          "date": "2026-04-06T01:00Z",
-          "final": true,
-          "for": 109,
-          "against": 138
-        },
-        {
-          "date": "2026-04-08T02:00Z",
-          "final": true,
-          "for": 105,
-          "against": 110
-        },
-        {
-          "date": "2026-04-11T02:00Z",
-          "final": true,
-          "for": 124,
-          "against": 118
-        },
-        {
-          "date": "2026-04-13T00:30Z",
-          "final": true,
-          "for": 110,
-          "against": 122
-        },
-        {
-          "date": "2026-10-22T02:30Z",
-          "final": true,
-          "for": 96,
-          "against": 121
-        },
-        {
-          "date": "2026-10-24T02:00Z",
-          "final": true,
-          "for": 120,
-          "against": 128
-        },
-        {
-          "date": "2026-10-26T01:00Z",
-          "final": true,
-          "for": 112,
-          "against": 123
-        },
-        {
-          "date": "2026-10-28T00:00Z",
-          "final": true,
-          "for": 103,
-          "against": 130
-        },
-        {
-          "date": "2026-10-30T00:00Z",
-          "final": true,
-          "for": 120,
-          "against": 132
-        },
-        {
-          "date": "2026-11-01T00:00Z",
-          "final": true,
-          "for": 105,
-          "against": 136
-        },
-        {
-          "date": "2026-11-03T01:00Z",
-          "final": true,
-          "for": 115,
-          "against": 100
-        },
-        {
-          "date": "2026-11-05T03:00Z",
-          "final": true,
-          "for": 103,
-          "against": 116
-        },
-        {
-          "date": "2026-11-07T03:00Z",
-          "final": true,
-          "for": 109,
-          "against": 124
-        },
-        {
-          "date": "2026-11-09T02:00Z",
-          "final": true,
-          "for": 108,
-          "against": 114
-        },
-        {
-          "date": "2026-11-11T03:00Z",
-          "final": true,
-          "for": 100,
-          "against": 107
-        },
-        {
-          "date": "2026-11-14T03:00Z",
-          "final": true,
-          "for": 107,
-          "against": 120
-        },
-        {
-          "date": "2026-11-16T02:00Z",
-          "final": true,
-          "for": 103,
-          "against": 125
-        },
-        {
-          "date": "2026-11-19T03:00Z",
-          "final": true,
-          "for": 107,
-          "against": 128
-        },
-        {
-          "date": "2026-11-21T03:00Z",
-          "final": true,
-          "for": 104,
-          "against": 106
-        },
-        {
-          "date": "2026-11-22T03:00Z",
-          "final": true,
-          "for": 97,
-          "against": 96
-        },
-        {
-          "date": "2026-11-24T03:00Z",
-          "final": true,
-          "for": 107,
-          "against": 123
-        },
-        {
-          "date": "2026-11-26T03:00Z",
-          "final": true,
-          "for": 110,
-          "against": 129
-        },
-        {
-          "date": "2026-11-30T02:00Z",
-          "final": true,
-          "for": 98,
-          "against": 116
-        },
-        {
-          "date": "2026-12-01T03:00Z",
-          "final": true,
-          "for": 105,
-          "against": 113
-        },
-        {
-          "date": "2026-12-03T02:00Z",
-          "final": true,
-          "for": 101,
-          "against": 116
-        }
-      ],
       "IND": [
         {
           "date": "2025-10-23T23:30Z",
@@ -57182,154 +55973,6 @@
       ]
     },
     "rosters": {
-      "DEN": {
-        "athletes": [
-          {
-            "id": "4277848",
-            "name": "Marvin Bagley III"
-          },
-          {
-            "id": "4431767",
-            "name": "Christian Braun"
-          },
-          {
-            "id": "4698719",
-            "name": "Trevon Brazile"
-          },
-          {
-            "id": "3978",
-            "name": "DeMar DeRozan"
-          },
-          {
-            "id": "4065813",
-            "name": "Alpha Diallo"
-          },
-          {
-            "id": "3064290",
-            "name": "Aaron Gordon"
-          },
-          {
-            "id": "4433607",
-            "name": "DaRon Holmes II"
-          },
-          {
-            "id": "4565698",
-            "name": "Bryce Hopkins"
-          },
-          {
-            "id": "3138196",
-            "name": "Cameron Johnson"
-          },
-          {
-            "id": "3112335",
-            "name": "Nikola Jokic"
-          },
-          {
-            "id": "4592427",
-            "name": "Spencer Jones"
-          },
-          {
-            "id": "3135046",
-            "name": "Tyus Jones"
-          },
-          {
-            "id": "3936299",
-            "name": "Jamal Murray"
-          },
-          {
-            "id": "4433629",
-            "name": "Ryan Nembhard"
-          },
-          {
-            "id": "4431690",
-            "name": "Zeke Nnaji"
-          },
-          {
-            "id": "4432181",
-            "name": "Julian Strawther"
-          },
-          {
-            "id": "5105592",
-            "name": "Cam Whitmore"
-          }
-        ]
-      },
-      "SAC": {
-        "athletes": [
-          {
-            "id": "4431679",
-            "name": "Precious Achiuwa"
-          },
-          {
-            "id": "5142620",
-            "name": "Darius Acuff Jr."
-          },
-          {
-            "id": "4395650",
-            "name": "Leaky Black"
-          },
-          {
-            "id": "4433174",
-            "name": "Dylan Cardwell"
-          },
-          {
-            "id": "4065732",
-            "name": "De'Andre Hunter"
-          },
-          {
-            "id": "4917149",
-            "name": "Alex Karaban"
-          },
-          {
-            "id": "3064440",
-            "name": "Zach LaVine"
-          },
-          {
-            "id": "5107897",
-            "name": "Jonathan Mogbo"
-          },
-          {
-            "id": "4066262",
-            "name": "Malik Monk"
-          },
-          {
-            "id": "4594327",
-            "name": "Keegan Murray"
-          },
-          {
-            "id": "4709131",
-            "name": "Sean Pedulla"
-          },
-          {
-            "id": "4279318",
-            "name": "Daeqwon Plowden"
-          },
-          {
-            "id": "2488653",
-            "name": "Mason Plumlee"
-          },
-          {
-            "id": "4898371",
-            "name": "Maxime Raynaud"
-          },
-          {
-            "id": "3155942",
-            "name": "Domantas Sabonis"
-          },
-          {
-            "id": "5106058",
-            "name": "Emanuel Sharp"
-          },
-          {
-            "id": "3907387",
-            "name": "Ben Simmons"
-          },
-          {
-            "id": "3137259",
-            "name": "Gabe Vincent"
-          }
-        ]
-      },
       "IND": {
         "athletes": [
           {
@@ -58470,22 +57113,6 @@
       }
     },
     "injuries": {
-      "DEN": [
-        {
-          "name": "Spencer Jones",
-          "status": "Out"
-        }
-      ],
-      "SAC": [
-        {
-          "name": "Zach LaVine",
-          "status": "Out"
-        },
-        {
-          "name": "Ben Simmons",
-          "status": "Out"
-        }
-      ],
       "IND": [
         {
           "name": "Johnny Furphy",
@@ -58646,61 +57273,61 @@
       ]
     },
     "elo": {
-      "LAL": 1628.3175678097111,
-      "GSW": 1460.6140642733164,
-      "ORL": 1508.9463724068303,
-      "MIA": 1574.7074983828977,
-      "CHA": 1461.9983667392785,
-      "BKN": 1333.94089886439,
-      "ATL": 1586.733800635444,
-      "TOR": 1483.5806053888905,
-      "BOS": 1640.0291223138984,
-      "PHI": 1565.3143793769207,
-      "CHI": 1401.2903562478305,
-      "DET": 1631.8603643043748,
-      "MEM": 1449.839400378667,
-      "NOP": 1374.5121875754612,
-      "DAL": 1435.5829806209133,
-      "SAS": 1697.3166831241667,
-      "PHX": 1521.7445528847852,
-      "SAC": 1292.3902707354512,
-      "IND": 1358.967003343477,
-      "OKC": 1582.7312799782603,
-      "DEN": 1590.5364812648065,
-      "MIL": 1445.5815133590859,
-      "CLE": 1515.7083610573873,
-      "NYK": 1595.4053218839776,
-      "UTAH": 1366.1656015744456,
-      "POR": 1540.0413064720299,
-      "WAS": 1339.472432566118,
-      "MIN": 1551.0361482191836,
-      "HOU": 1601.959331828128,
-      "LAC": 1463.6757463898732
+      "LAL": 1613.8301435585656,
+      "GSW": 1462.9280344775887,
+      "ORL": 1492.7467257039127,
+      "MIA": 1573.9231751485854,
+      "CHA": 1461.1109790972735,
+      "BKN": 1332.8348556687686,
+      "ATL": 1585.246412875045,
+      "TOR": 1483.2787186783828,
+      "BOS": 1640.1293232942455,
+      "PHI": 1558.2496720828426,
+      "CHI": 1400.0577349460189,
+      "DET": 1612.3550886636945,
+      "MEM": 1451.3668012251972,
+      "NOP": 1377.8374982119897,
+      "DAL": 1439.406094475161,
+      "SAS": 1698.7483261759871,
+      "IND": 1358.6482531231604,
+      "OKC": 1551.7082938764834,
+      "DEN": 1611.827144007503,
+      "MIL": 1454.2793827143705,
+      "CLE": 1497.4258874979462,
+      "NYK": 1588.8403501979783,
+      "POR": 1516.9864340648842,
+      "WAS": 1346.450937031251,
+      "MIN": 1545.21525116623,
+      "HOU": 1614.2076686496157,
+      "LAC": 1458.7136890952286,
+      "SAC": 1373.0292108773006,
+      "PHX": 1507.8707547529675,
+      "UTAH": 1390.747158661822
     },
     "historicalModel": {
       "method": "chronological-online-ridge",
-      "trained": 1036,
-      "backtest": 887,
+      "trained": 909,
+      "backtest": 760,
       "validated": true,
       "weights": [
-        1.1360780866043545,
-        6.244209730110452,
-        2.0628998901680484,
-        1.1009869914271184,
-        -0.9078164845651189,
-        -0.3906148177001323
+        1.3584527203378551,
+        6.154363243628318,
+        2.0395264928754124,
+        0.9910125019019669,
+        -0.9916459599717301,
+        -0.6866208878031217
       ],
-      "marginMAE": 11.55,
-      "eloBaselineMAE": 11.83,
-      "winAccuracy": 0.667,
-      "brier": 0.2085,
+      "marginMAE": 11.63,
+      "eloBaselineMAE": 11.99,
+      "winAccuracy": 0.671,
+      "brier": 0.2086,
       "description": "Expanding time-order; prior games only, evaluated before learning each result."
     },
     "diagnostics": {
-      "historicalFinals": 1134,
-      "rosterTeams": 14,
+      "historicalFinals": 1014,
+      "rosterTeams": 12,
       "previousRosterTeams": 3,
-      "injuryTeams": 13
+      "injuryTeams": 11
     }
   }
 }
