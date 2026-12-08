@@ -19,7 +19,7 @@ view.innerHTML='<style>.sc-shell{background:radial-gradient(1200px 500px at 85% 
 const $=s=>view.querySelector('#sc-'+s),status=$('status');let data;
 try{data=await fetchRows();}catch(e){if(alive())status.textContent='Αποτυχία ανάκτησης ιστορικού αρχείου: '+e.message;return;}
 if(!alive())return;if(!data._d){data._d=1;const d=(a,b)=>a!=null&&b?a/b:null,car=new Map(),zs=new Map();const sorted=data.rows.slice().sort((a,b)=>a[2]-b[2]);for(const r of sorted){const c=(car.get(r[0])||0)+1;car.set(r[0],c);r[56]=c;}
- for(const r of data.rows){r[49]=d(r[18],r[31]);r[50]=r[19]!=null&&r[20]!=null?r[19]+r[20]:null;r[51]=r[12]!=null&&r[17]!=null&&r[18]!=null?r[12]+r[17]+r[18]:null;r[52]=d(r[12]*36,r[6]);r[53]=d(r[17]*36,r[6]);r[54]=d(r[18]*36,r[6]);r[55]=d(r[12],r[33]);r[57]=r[21]!=null&&r[22]?r[21]/r[22]:null;r[58]=r[47]!=null&&r[27]>0?r[47]/r[27]:null;if(r[10]!=null&&r[6]>=15){const a=zs.get(r[2])||[0,0,0];a[0]+=r[10];a[1]+=r[10]**2;a[2]++;zs.set(r[2],a);}}
+ for(const r of data.rows){r[49]=d(r[18],r[31]);r[50]=r[19]!=null&&r[20]!=null?r[19]+r[20]:null;r[51]=r[12]!=null&&r[17]!=null&&r[18]!=null?r[12]+r[17]+r[18]:null;const p36=v=>v!=null&&r[6]>0?v*36/r[6]:null;r[52]=p36(r[12]);r[53]=p36(r[17]);r[54]=p36(r[18]);r[55]=d(r[12],r[33]);r[57]=r[21]!=null&&r[22]?r[21]/r[22]:null;r[58]=r[47]!=null&&r[27]>0?r[47]/r[27]:null;if(r[10]!=null&&r[6]>=15){const a=zs.get(r[2])||[0,0,0];a[0]+=r[10];a[1]+=r[10]**2;a[2]++;zs.set(r[2],a);}}
  for(const r of data.rows){const a=zs.get(r[2]);if(r[10]!=null&&a&&a[2]>5){const m=a[0]/a[2],sd=Math.sqrt(Math.max(1e-9,a[1]/a[2]-m*m));r[59]=(r[10]-m)/sd;}else r[59]=null;}}
  status.hidden=true;$('body').hidden=false;
 const canvas=$('canvas'),ctx=canvas.getContext('2d');let points=[],selected=null,page=0,ranked=[];
