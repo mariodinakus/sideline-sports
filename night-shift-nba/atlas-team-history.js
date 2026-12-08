@@ -82,10 +82,11 @@ async function render(code){
   <p style="font-size:11px;color:#8a8494;margin-top:12px">Πηγή: Basketball-Reference (snapshot 1/11/2026) · τελικοί από το αρχείο ATLAS. Η τρέχουσα σεζόν είναι μερική.</p></div>`;
 }
 
-function hook(){
- if(typeof V==='undefined'||!V.team||V.team._th)return false;
- const orig=V.team;V.team=async function(q,id){const r=await orig.apply(this,arguments);try{const abbr=(document.querySelector('.phero .logo-big')||{}).src||'';let code=null;const m=abbr.match(/teamlogos\/nba\/500\/([a-z]+)\.png/i);if(m)code=fr(m[1]);if(!code||!FR[code])return r;if(document.getElementById('team-history'))return r;
-  const sec=document.createElement('section');sec.className='sec card';sec.innerHTML='<div class="eyebrow">FRANCHISE HISTORY</div><h2 class="h2" style="margin:4px 0 0">Ιστορία ομάδας</h2><div id="team-history"><div class="empty">Φόρτωση ιστορικού…</div></div>';
-  const anchor=document.getElementById('sf-team-embed')||document.querySelector('.phero');anchor?anchor.after(sec):document.getElementById('view').append(sec);render(code);}catch(e){console.warn('team history',e);}return r;};V.team._th=1;return true;}
-if(!hook())document.addEventListener('DOMContentLoaded',hook);
+function check(){
+ if(!/^#\/team\//.test(location.hash)||document.getElementById('team-history'))return;
+ const img=document.querySelector('.phero .logo-big');if(!img)return;const m=(img.src||'').match(/teamlogos\/nba\/500\/([a-z]+)\.png/i);const code=m&&fr(m[1]);if(!code||!FR[code])return;
+ const sec=document.createElement('section');sec.className='sec card';sec.innerHTML='<div class="eyebrow">FRANCHISE HISTORY</div><h2 class="h2" style="margin:4px 0 0">Ιστορία ομάδας</h2><div id="team-history"><div class="empty">Φόρτωση ιστορικού…</div></div>';
+ const anchor=document.getElementById('sf-team-embed')||img.closest('.phero');anchor.after(sec);render(code);}
+let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;check();});}).observe(document.body,{childList:true,subtree:true});
+window.addEventListener('hashchange',()=>setTimeout(check,50));
 })();
