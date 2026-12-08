@@ -17,8 +17,8 @@ function build(d,advanced,collapse){
   const g=n(r.g),k=key(r),a=adv.get(k)||[],ar=a.find(agg)||(a.length===1?a[0]:null),stats=Object.keys(terms),gs=g>0&&stats.every(s=>n(r[s])!==null)?stats.reduce((v,s)=>v+terms[s]*n(r[s]),0)/g:null;
   const seasonKey=r.season+'|'+r.lg,ref=avg.get(seasonKey)||[0,0];if(gs!==null){ref[0]+=gs*g;ref[1]+=g;avg.set(seasonKey,ref);}
   let w=0,weight=0;const ss=stints.get(k)||[];for(const s of ss){const t=byTeam.get([s.season,s.lg,s.team].join('|')),games=n(s.g);if(t&&t.w!==null&&t.l!==null&&t.w+t.l>0&&games>0){w+=games*t.w/(t.w+t.l);weight+=games;}}
-  return {r,g,gs,seasonKey,bpm:n(ar?.bpm),wp:weight===g&&g>0?w/weight:null,share:div(g,max.get(seasonKey)),ppg:div(n(r.pts),g),mpg:div(n(r.mp),g),fg:div(n(r.fg),n(r.fga)),ts:n(ar?.ts_percent),per:n(ar?.per),ws:n(ar?.ws_48)};
+  return {r,g,gs,seasonKey,bpm:n(ar?.bpm),wp:weight===g&&g>0?w/weight:null,share:div(g,max.get(seasonKey)),ppg:div(n(r.pts),g),mpg:div(n(r.mp),g),fg:div(n(r.fg),n(r.fga)),ts:n(ar?.ts_percent),per:n(ar?.per),ws:n(ar?.ws_48),rpg:div(n(r.trb),g),apg:div(n(r.ast),g),spg:div(n(r.stl),g),bpg:div(n(r.blk),g),tpm:div(n(r.x3p),g),tpp:div(n(r.x3p),n(r.x3pa)),ftp:div(n(r.ft),n(r.fta)),age:n(r.age),usg:n(ar?.usg_percent),vorp:n(ar?.vorp),wst:n(ar?.ws),obpm:n(ar?.obpm),dbpm:n(ar?.dbpm),tpar:n(ar?.x3p_ar)};
  });
- return raw.map(x=>{const r=x.r,b=avg.get(x.seasonKey),mean=b&&b[1]>0?b[0]/b[1]:null;return [r.player_id,r.player,n(r.season),r.pos,r.team,x.g,round(x.mpg),round(x.share),round(x.bpm),round(x.gs),x.gs!==null&&mean>0?round(10*x.gs/mean):null,round(x.wp),round(x.ppg),round(x.fg),round(x.ts),round(x.per),round(x.ws)];});
+ return raw.map(x=>{const r=x.r,b=avg.get(x.seasonKey),mean=b&&b[1]>0?b[0]/b[1]:null;return [r.player_id,r.player,n(r.season),r.pos,r.team,x.g,round(x.mpg),round(x.share),round(x.bpm),round(x.gs),x.gs!==null&&mean>0?round(10*x.gs/mean):null,round(x.wp),round(x.ppg),round(x.fg),round(x.ts),round(x.per),round(x.ws),round(x.rpg),round(x.apg),round(x.spg),round(x.bpg),round(x.tpm),round(x.tpp),round(x.ftp),x.age,round(x.usg),round(x.vorp),round(x.wst),round(x.obpm),round(x.dbpm),round(x.tpar)];});
 }
 module.exports={build};
