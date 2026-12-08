@@ -70,7 +70,7 @@ function draw(){
  const cm=$('color').value,pal=$('pal').value,sz=+$('size').value||0;let ck=null,cl=0,ch=1;
  const qb=(k)=>{const v=rows.map(r=>r[k]).filter(Number.isFinite).sort((a,b)=>a-b);return v.length?[v[Math.floor(v.length*.03)],v[Math.floor(v.length*.97)]]:[0,1]};
  if(cm[0]==='w'){ck=+cm.slice(1);[cl,ch]=ck===11?[.15,.85]:qb(ck);if(ch===cl)ch=cl+1;}
- const decs=[...new Set(rows.map(r=>Math.floor((r[2]-1)/10)*10))].sort();
+ const decs=[...new Set((bRows||rows).map(r=>Math.floor((r[2]-1)/10)*10))].sort();
  color=r=>{if(cm==='decade')return CAT[decs.indexOf(Math.floor((r[2]-1)/10)*10)%CAT.length];if(cm==='pos'){const p=String(r[3]||'').split('-')[0];return POSC[p]||'#868e96';}const v=r[ck];return Number.isFinite(v)?ramp(pal,(v-cl)/(ch-cl)):'#55545c';};
  const lg=$('legend');if(cm==='decade')lg.innerHTML=decs.map((d,i)=>'<span class="sc-chip"><i style="background:'+CAT[i%CAT.length]+'"></i>'+d+'s</span>').join('');else if(cm==='pos')lg.innerHTML=Object.entries(POSC).map(([p,c])=>'<span class="sc-chip"><i style="background:'+c+'"></i>'+p+'</span>').join('');else lg.innerHTML='<span>'+metrics[ck]+' '+fmt(cl,ck)+'</span><i class="sc-gradient" style="background:linear-gradient(90deg,'+PAL[pal].join(',')+')"></i><span>'+fmt(ch,ck)+'</span><span>· γκρι = άγνωστο</span>';
  let sl=0,sh=1;if(sz){[sl,sh]=qb(sz);if(sh===sl)sh=sl+1;}
