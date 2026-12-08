@@ -48705,7 +48705,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T08:30:57.674Z",
+  "updatedAt": "2026-12-08T20:47:42.475Z",
   "model": {
     "status": "validated-learning",
     "sample": 326,
@@ -48747,7 +48747,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-08T08:30:57.674Z",
+    "updatedAt": "2026-12-08T20:47:42.475Z",
     "homeGames": {
       "ATL": [
         {
@@ -68374,6 +68374,10 @@
             "name": "Alex Sarr"
           },
           {
+            "id": "5106708",
+            "name": "John Ukomadu"
+          },
+          {
             "id": "4997537",
             "name": "Tristan Vukcevic"
           },
@@ -70100,6 +70104,10 @@
             "name": "5160992"
           },
           {
+            "id": "5106708",
+            "name": "5106708"
+          },
+          {
             "id": "4997537",
             "name": "4997537"
           },
@@ -70236,7 +70244,7 @@
         },
         {
           "name": "Ty Jerome",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Scotty Pippen Jr.",
@@ -70250,6 +70258,10 @@
       "SAS": [
         {
           "name": "Tobias Harris",
+          "status": "Out"
+        },
+        {
+          "name": "Luke Kornet",
           "status": "Out"
         },
         {
@@ -70394,11 +70406,11 @@
       "NOP": [
         {
           "name": "Bennedict Mathurin",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Karlo Matkovic",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Julian Reese",
@@ -70540,7 +70552,7 @@
         },
         {
           "name": "Gary Payton II",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Kristaps Porzingis",
@@ -70554,6 +70566,12 @@
         },
         {
           "name": "Jamal Murray",
+          "status": "Day-To-Day"
+        }
+      ],
+      "LAL": [
+        {
+          "name": "Austin Reaves",
           "status": "Day-To-Day"
         }
       ],
@@ -70677,7 +70695,7 @@
       "historicalFinals": 1575,
       "rosterTeams": 30,
       "previousRosterTeams": 3,
-      "injuryTeams": 27
+      "injuryTeams": 28
     }
   }
 }
