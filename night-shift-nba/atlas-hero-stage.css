@@ -50,7 +50,7 @@
 .hs-team strong{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--muted)}.hs-team strong.w{color:var(--text)}
 .hs-vs{font-family:var(--display);font-size:34px;color:rgba(255,255,255,.25)}
 .hs-sched{display:grid;gap:5px}
-.hs-sched>a{display:grid;grid-template-columns:52px minmax(0,1fr) 14px minmax(0,1fr) 70px 34px;align-items:center;gap:8px;padding:7px 10px;border-radius:11px;background:rgba(255,255,255,.035);border:1px solid var(--line);font-size:13px;font-weight:700;transition:background .18s}
+.hs-sched>a{display:grid;grid-template-columns:44px minmax(0,1fr) 14px minmax(0,1fr) 70px 34px;align-items:center;gap:8px;padding:7px 10px;border-radius:11px;background:rgba(255,255,255,.035);border:1px solid var(--line);font-size:13px;font-weight:700;transition:background .18s}
 .hs-sched>a:hover{background:rgba(255,255,255,.075)}
 .hs-sched time{color:var(--acc);font-variant-numeric:tabular-nums}.hs-sched time em{font-style:normal;color:var(--bad)}
 .hs-sched span{display:flex;align-items:center;gap:6px;min-width:0}.hs-sched span img{width:22px;height:22px;object-fit:contain}

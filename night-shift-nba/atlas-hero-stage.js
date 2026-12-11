@@ -30,7 +30,7 @@
         U.push({id,date:r.tip,state:'pre',home:h,away:a,p:r.forecast?.homeWinProb})});
       U.sort((a,b)=>new Date(a.date)-new Date(b.date));
       if(U.length){
-        const ath=d=>new Date(d).toLocaleString('el-GR',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Athens'});
+        const ath=d=>new Date(d).toLocaleString('el-GR',{weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/Athens'});
         const ab=x=>E(x.abbr||x.short||'');const lg=x=>x.logo||byId[x.id]?.logo||'';
         const pow=x=>(byAbbr[x.abbr]||byId[x.id]||{}).power||50;
         const best=U.slice().sort((a,b)=>{const sc=g=>(g.p==null?.5:1-Math.abs(g.p-.5)*2)*.55+((pow(g.home)+pow(g.away))/200)*.45;return sc(b)-sc(a)})[0];
@@ -40,7 +40,7 @@
           eyebrow:`${U.length} ${U.length===1?'αγώνας':'αγώνες'} · ώρα Ελλάδας · ${E(day)}`,title:'Απόψε στο NBA',
           sub:`Το ματς που ξεχωρίζει: <b>${ab(best.away)} @ ${ab(best.home)}</b> στις ${E(ath(best.date))}${best.p!=null?` · μοντέλο ${Math.round(best.p*100)}% γηπεδούχος`:''}`,stats:null,
           art:`<div class="hs-duel">${team(best.away)}<span class="hs-vs">VS</span>${team(best.home)}</div>`,
-          side:`<div class="hs-sched">${U.slice(0,8).map(g=>`<a href="#/game/${E(g.id)}"><time>${g.state==='in'?'<em>LIVE</em>':E(new Date(g.date).toLocaleTimeString('el-GR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Athens'}))}</time><span><img src="${E(lg(g.away))}" alt="">${ab(g.away)}</span><i>@</i><span><img src="${E(lg(g.home))}" alt="">${ab(g.home)}</span>${g.p!=null?`<span class="hs-pb" title="Πιθανότητα γηπεδούχου"><b style="width:${Math.round(g.p*100)}%"></b></span><small>${Math.round(g.p*100)}%</small>`:'<small></small>'}</a>`).join('')}${U.length>8?`<a class="hs-more" href="#/games">+${U.length-8} ακόμα →</a>`:''}</div>`})}}
+          side:`<div class="hs-sched">${U.slice(0,8).map(g=>`<a href="#/game/${E(g.id)}"><time>${g.state==='in'?'<em>LIVE</em>':E(new Date(g.date).toLocaleTimeString('el-GR',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/Athens'}))}</time><span><img src="${E(lg(g.away))}" alt="">${ab(g.away)}</span><i>@</i><span><img src="${E(lg(g.home))}" alt="">${ab(g.home)}</span>${g.p!=null?`<span class="hs-pb" title="Πιθανότητα γηπεδούχου"><b style="width:${Math.round(g.p*100)}%"></b></span><small>${Math.round(g.p*100)}%</small>`:'<small></small>'}</a>`).join('')}${U.length>8?`<a class="hs-more" href="#/games">+${U.length-8} ακόμα →</a>`:''}</div>`})}}
 
     // 1 · MVP
     const mvp=P.slice().sort((a,b)=>b.index-a.index);
@@ -58,7 +58,7 @@
     let g=null,label='';
     if(live.length){g=live.slice().sort((a,b)=>diff(a)-diff(b))[0];label='🔴 Live τώρα'}
     else if(post.length){g=post.slice().sort((a,b)=>diff(a)-diff(b))[0];label='Το θρίλερ της νύχτας'}
-    if(g){const t=new Date(g.date);const when=g.state==='pre'?t.toLocaleString('el-GR',{weekday:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Athens'}):g.state==='in'?`${g.period}η περίοδος · ${E(g.clock)}`:'Τελικό · διαφορά '+diff(g);
+    if(g){const t=new Date(g.date);const when=g.state==='pre'?t.toLocaleString('el-GR',{weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/Athens'}):g.state==='in'?`${g.period}η περίοδος · ${E(g.clock)}`:'Τελικό · διαφορά '+diff(g);
       const team=(x)=>`<div class="hs-team"><img src="${E(x.logo)}" alt=""><b>${E(x.short||x.abbr)}</b><small>${E(x.record||'')}</small>${g.state!=='pre'?`<strong class="${x.winner?'w':''}">${E(x.score)}</strong>`:''}</div>`;
       out.push({k:'game',tab:g.state==='in'?'Live':'Χθες βράδυ',ic:g.state==='in'?'🔴':'🔥',color:C(g.home.id),color2:C(g.away.id),href:`#/game/${E(g.id)}`,
         eyebrow:label,title:`${E(g.away.short||g.away.abbr)} <em>@</em> ${E(g.home.short||g.home.abbr)}`,
@@ -101,7 +101,7 @@
       <div class="hs-txt"><span class="hs-eyebrow">${x.eyebrow}</span><h2 class="hs-title"><a href="${x.href}">${x.title}</a></h2><p class="hs-sub">${x.sub}</p>
       ${x.stats?`<div class="hs-stats">${x.stats.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`:''}
       ${x.side?`<div class="hs-side">${x.side}</div>`:''}<a class="hs-cta" href="${x.href}">Δες περισσότερα →</a></div>
-      <a class="hs-art" href="${x.href}" tabindex="-1">${x.art}</a></article>`).join('')}</div>`;
+      <div class="hs-art">${x.art}</div></article>`).join('')}</div>`;
     const tabs=stage.querySelector('.hs-tabs');
     tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(stage,+b.dataset.i,true)}});
     tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=list.length;show(stage,(idx+(e.key==='ArrowRight'?1:n-1))%n,true);stage.querySelector('.hs-tabs button.on')?.focus()}});
