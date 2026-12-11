@@ -95,30 +95,34 @@
     return out;
   };
 
-  const render=(stage,list)=>{
-    stage.innerHTML=`<div class="hs-top"><div class="hs-brand"><span class="eyebrow">NBA ATLAS · ΣΕΖΟΝ 2026–27</span></div><div class="hs-tabs" role="tablist" aria-label="Spotlight">${list.map((x,i)=>`<button type="button" role="tab" data-i="${i}"><span aria-hidden="true">${x.ic}</span>${x.tab}<i class="hs-prog"></i></button>`).join('')}</div></div>
-    <div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
+  const render=(stage,L)=>{list=L;
+    stage.innerHTML=`<div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
       <div class="hs-txt"><span class="hs-eyebrow">${x.eyebrow}</span><h2 class="hs-title"><a href="${x.href}">${x.title}</a></h2><p class="hs-sub">${x.sub}</p>
       ${x.stats?`<div class="hs-stats">${x.stats.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`:''}
       ${x.side?`<div class="hs-side">${x.side}</div>`:''}<a class="hs-cta" href="${x.href}">Δες περισσότερα →</a></div>
-      <div class="hs-art">${x.art}</div></article>`).join('')}</div>`;
-    const tabs=stage.querySelector('.hs-tabs');
+      <div class="hs-art">${x.art}</div></article>`).join('')}</div>
+    <div class="hs-ctrl"><div class="hs-dots" role="tablist" aria-label="Spotlight">${list.map((x,i)=>`<button type="button" role="tab" data-i="${i}" aria-label="${x.tab}" title="${x.tab}"><i class="hs-prog"></i></button>`).join('')}</div><span class="hs-now"></span><div class="hs-arrows"><button type="button" data-d="-1" aria-label="Προηγούμενο">‹</button><button type="button" data-d="1" aria-label="Επόμενο">›</button></div></div>`;
+    const tabs=stage.querySelector('.hs-dots');
+    stage.querySelector('.hs-arrows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=list.length;show(stage,(idx+ +b.dataset.d+n)%n,true)});
+    let sx=null;const sl=stage.querySelector('.hs-slides');sl.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});sl.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50){const n=list.length;show(stage,(idx+(dx<0?1:n-1))%n,true)}},{passive:true});
     tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(stage,+b.dataset.i,true)}});
-    tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=list.length;show(stage,(idx+(e.key==='ArrowRight'?1:n-1))%n,true);stage.querySelector('.hs-tabs button.on')?.focus()}});
+    tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=list.length;show(stage,(idx+(e.key==='ArrowRight'?1:n-1))%n,true);stage.querySelector('.hs-dots button.on')?.focus()}});
     stage.addEventListener('mouseenter',()=>{paused=true;stage.classList.add('paused')});
     stage.addEventListener('mouseleave',()=>{paused=false;stage.classList.remove('paused')});
     show(stage,Math.min(idx,list.length-1),false);
   };
+  let list=[];
   const show=(stage,i,user)=>{
     idx=i;
-    stage.querySelectorAll('.hs-tabs button').forEach(b=>{const on=+b.dataset.i===i;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+    const lab=list[i];const now=stage.querySelector('.hs-now');if(now)now.innerHTML=`${lab.ic} ${lab.tab} <small>${i+1}/${list.length}</small>`;
+    stage.querySelectorAll('.hs-dots button').forEach(b=>{const on=+b.dataset.i===i;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
     stage.querySelectorAll('.hs-slide').forEach(s=>s.classList.toggle('on',+s.dataset.i===i));
     const cur=stage.querySelector('.hs-slide.on');if(cur)document.getElementById('hero')?.style.setProperty('--tc',cur.style.getPropertyValue('--sc'));
     clearInterval(timer);
     if(reduce||user===true&&false)return;
     const n=stage.querySelectorAll('.hs-slide').length;if(n<2)return;
     stage.style.setProperty('--rot',ROTATE+'ms');
-    const prog=stage.querySelector('.hs-tabs button.on .hs-prog');if(prog){prog.style.animation='none';void prog.offsetWidth;prog.style.animation=''}
+    const prog=stage.querySelector('.hs-dots button.on .hs-prog');if(prog){prog.style.animation='none';void prog.offsetWidth;prog.style.animation=''}
     timer=setInterval(()=>{if(!paused&&document.visibilityState==='visible'&&document.body.contains(stage))show(stage,(idx+1)%n,false)},ROTATE);
   };
 

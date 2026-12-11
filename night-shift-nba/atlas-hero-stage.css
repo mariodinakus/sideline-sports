@@ -81,3 +81,21 @@
  .hero.hstage-on .hero-teams{padding:12px 16px 16px}
 }
 @media(prefers-reduced-motion:reduce){.hs-slide,.hs-slide.on{transition:none}.hs-logo{animation:none}.hs-tabs button.on .hs-prog{animation:none}}
+
+/* v4 — λιγότερα tabs: η σκηνή αλλάζει μόνη της με τελίτσες και βελάκια */
+.hs-stage{padding:26px 30px 8px}
+.hs-slide{padding-top:0;min-height:380px}
+.hs-ctrl{display:flex;align-items:center;gap:14px;padding:12px 0 14px}
+.hs-dots{display:flex;gap:6px;align-items:center}
+.hs-dots button{position:relative;width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.22);overflow:hidden;transition:width .3s ease,background .2s}
+.hs-dots button:hover{background:rgba(255,255,255,.45)}
+.hs-dots button.on{width:38px;background:rgba(255,255,255,.18)}
+.hs-dots .hs-prog{left:0;right:0;bottom:0;top:0;height:auto;border-radius:8px}
+.hs-dots button.on .hs-prog{background:var(--hot2)}
+.hs-now{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}.hs-now small{color:var(--dim);margin-left:4px;font-weight:600}
+.hs-arrows{margin-left:auto;display:flex;gap:6px}
+.hs-arrows button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--text);font-size:20px;line-height:1;display:grid;place-items:center;transition:background .18s,border-color .18s}
+.hs-arrows button:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25)}
+.hero.hstage-on .hero-teams{display:none}
+.hero.hstage-on{margin-bottom:6px}
+@media(max-width:900px){.hs-stage{padding:16px 16px 4px}.hs-arrows button{width:30px;height:30px}}
