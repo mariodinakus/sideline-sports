@@ -84,10 +84,43 @@ function periods(d,a,h){
  const rows=x.map((p,i)=>{const av=N(p.points),hv=N(y[i]?.points);if(av===null||hv===null)return '';const diff=av-hv;return '<div class="ac-period"><span>'+E(p.period>4?'OT'+(p.period-4):'Q'+p.period)+'</span><b>'+av+' : '+hv+'</b><small>'+E(diff===0?'Even':(diff>0?a.abbr:h.abbr)+' +'+Math.abs(diff))+'</small></div>'}).join('');
  return rows?'<div class="ac-periods">'+rows+'</div>':'';
 }
-function impact(d){
- const list=[];(d.players||[]).forEach(t=>{(t.groups||[]).slice(0,1).forEach(g=>{const ix=k=>g.labels?.indexOf(k)??-1;(g.athletes||[]).forEach(r=>{const p=N(r.stats?.[ix('PTS')]),reb=N(r.stats?.[ix('REB')]),ast=N(r.stats?.[ix('AST')]);if(p===null||reb===null||ast===null||!r.athlete?.id)return;list.push({p,reb,ast,a:r.athlete,t:t.team?.abbr,score:p+reb+ast})})})});
- return list.length?'<div class="ac-impact">'+list.sort((a,b)=>b.score-a.score).slice(0,4).map(x=>'<a href="#/player/'+E(x.a.id)+'"><img src="https://a.espncdn.com/i/headshots/nba/players/full/'+E(x.a.id)+'.png" alt="" loading="lazy"><div><b>'+E(x.a.name)+'</b><small>'+E(x.t)+' · '+x.p+' PTS · '+x.reb+' REB · '+x.ast+' AST</small></div><strong>'+x.score+' <small>PRA</small></strong></a>').join('')+'</div>':'';
+function boxRows(d){
+ const out=[];(d.players||[]).forEach(t=>{(t.groups||[]).slice(0,1).forEach(g=>{const L=g.labels||[],ix=k=>L.indexOf(k);const get=(r,k)=>{const i=ix(k);return i<0?null:r.stats?.[i]};
+  (g.athletes||[]).forEach(r=>{if(!r.athlete?.id)return;const num=k=>N(get(r,k));const pr=k=>{const m=String(get(r,k)||'').match(/^(\d+)-(\d+)$/);return m?[+m[1],+m[2]]:null};
+   const p=num('PTS'),reb=num('REB'),ast=num('AST');if(p===null||reb===null||ast===null)return;
+   const fg=pr('FG'),ft=pr('FT'),tp=pr('3PT'),min=num('MIN'),pm=N(String(get(r,'+/-')??'').replace('+','')),to=num('TO'),stl=num('STL'),blk=num('BLK');
+   const tsa=fg&&ft?2*(fg[1]+.44*ft[1]):null,ts=tsa?p/tsa*100:null;
+   out.push({a:r.athlete,team:t.team,t:t.team?.abbr,p,reb,ast,min,pm,to,stl,blk,fg,tp,ft,ts,starter:r.starter,pra:p+reb+ast})})})});
+ return out;
 }
+function impact(d){
+ const list=boxRows(d);if(!list.length)return '';
+ const teams=[...new Set(list.map(x=>x.t))];
+ const card=x=>'<a href="#/player/'+E(x.a.id)+'"><img src="https://a.espncdn.com/i/headshots/nba/players/full/'+E(x.a.id)+'.png" alt="" loading="lazy"><div><b>'+E(x.a.name)+'</b><small>'+x.p+' ΠΟΝ · '+x.reb+' ΡΙΜ · '+x.ast+' ΑΣ'+(x.fg?' · '+x.fg[0]+'/'+x.fg[1]+' σουτ':'')+(x.pm!==null?' · <span class="'+(x.pm>0?'good':x.pm<0?'bad':'')+'">'+(x.pm>0?'+':'')+x.pm+'</span>':'')+'</small></div><strong>'+x.pra+' <small>PRA</small></strong></a>';
+ return '<div class="ac-impact-teams">'+teams.map(t=>'<div><div class="ac-it-h">'+E(t)+'</div><div class="ac-impact">'+list.filter(x=>x.t===t).sort((a,b)=>b.pra-a.pra).slice(0,6).map(card).join('')+'</div></div>').join('')+'</div>';
+}
+function eyeTest(d){
+ const L=boxRows(d).filter(x=>(x.min??0)>=12);if(L.length<6)return '';
+ const items=[];
+ // άδειοι πόντοι: πολλοί πόντοι, κακή ευστοχία ή αρνητικό +/-
+ const empty=L.filter(x=>x.p>=18&&((x.ts!==null&&x.ts<50)||(x.pm!==null&&x.pm<=-10))).sort((a,b)=>(a.ts??99)-(b.ts??99))[0];
+ if(empty)items.push({ic:'🎈',k:'Άδειοι πόντοι',x:empty,txt:'Οι '+empty.p+' πόντοι φαίνονται ωραία, αλλά '+(empty.ts!==null&&empty.ts<50?'με '+empty.fg[0]+'/'+empty.fg[1]+' σουτ (TS '+empty.ts.toFixed(0)+'%)':'')+(empty.pm!==null&&empty.pm<0?(empty.ts!==null&&empty.ts<50?' και ':'')+'η ομάδα του ήταν '+empty.pm+' όσο έπαιζε':'')+'.'});
+ // αθόρυβος ήρωας: λίγοι πόντοι, κορυφαίο +/- ή πολλά stocks/ασίστ
+ const quiet=L.filter(x=>x.p<=12&&((x.pm??-99)>=8||(x.stl??0)+(x.blk??0)>=4||(x.ast??0)>=8)).sort((a,b)=>((b.pm??0)+3*((b.stl??0)+(b.blk??0))+b.ast)-((a.pm??0)+3*((a.stl??0)+(a.blk??0))+a.ast))[0];
+ if(quiet)items.push({ic:'🕶️',k:'Ο αθόρυβος ήρωας',x:quiet,txt:'Μόνο '+quiet.p+' πόντοι, αλλά '+[quiet.pm!==null&&quiet.pm>0?'+'+quiet.pm+' όσο ήταν στο παρκέ':'',(quiet.stl??0)+(quiet.blk??0)>=3?(quiet.stl??0)+' κλεψίματα και '+(quiet.blk??0)+' τάπες':'',quiet.ast>=6?quiet.ast+' ασίστ':'',quiet.reb>=9?quiet.reb+' ριμπάουντ':''].filter(Boolean).join(', ')+'.'});
+ // σούπερ αποδοτικός
+ const eff=L.filter(x=>x.p>=15&&x.ts!==null&&x.ts>=68).sort((a,b)=>b.ts-a.ts)[0];
+ if(eff&&eff!==quiet)items.push({ic:'🎯',k:'Χειρουργική ακρίβεια',x:eff,txt:eff.p+' πόντοι με '+eff.fg[0]+'/'+eff.fg[1]+' σουτ'+(eff.tp&&eff.tp[0]>=3?' ('+eff.tp[0]+'/'+eff.tp[1]+' τρίποντα)':'')+', TS '+eff.ts.toFixed(0)+'%.'});
+ // λάθη που κόστισαν
+ const care=L.filter(x=>(x.to??0)>=5).sort((a,b)=>b.to-a.to)[0];
+ if(care)items.push({ic:'🧯',k:'Τα λάθη κόστισαν',x:care,txt:care.to+' λάθη'+(care.pm!==null&&care.pm<0?' και '+care.pm+' στο +/-':'')+'.'});
+ // ο καλύτερος +/- του ματς
+ const best=L.filter(x=>x.pm!==null).sort((a,b)=>b.pm-a.pm)[0];
+ if(best&&!items.some(i=>i.x===best))items.push({ic:'📈',k:'Κορυφαίο +/-',x:best,txt:'+'+best.pm+' σε '+(best.min??'—')+' λεπτά, με '+best.p+' πόντους.'});
+ if(!items.length)return '';
+ return '<div class="ac-eye"><div class="ac-eye-h"><b>Eye test vs Box score</b><small>Τι κρύβουν τα νούμερα πέρα από τους πόντους</small></div><div class="ac-eye-grid">'+items.slice(0,4).map(i=>'<a class="ac-eye-c" href="#/player/'+E(i.x.a.id)+'"><span class="ac-eye-k">'+i.ic+' '+E(i.k)+'</span><span class="ac-eye-p"><img src="https://a.espncdn.com/i/headshots/nba/players/full/'+E(i.x.a.id)+'.png" alt="" loading="lazy"><b>'+E(i.x.a.name)+'<small>'+E(i.x.t)+'</small></b></span><p>'+i.txt+'</p></a>').join('')+'</div></div>';
+}
+
 function game(c){
  const anchor=document.getElementById('game-insight');if(!anchor||document.getElementById('ac-game'))return;
  const old=document.getElementById('ac-existing-compare');
@@ -104,7 +137,7 @@ function game(c){
   (best?'<div class="ac-observation"><b>'+E(best.x>best.y?a.abbr:h.abbr)+'</b> υπερέχει σε '+E(best.k[1])+' · '+F(Math.abs(best.x-best.y),1)+(best.k[3]?' π.μ.':'')+'</div>':'')+
   sc+'<div class="ac-tabs ac-game-tabs">'+groups.map((g,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(mode===i)+'">'+E(g[0])+'</button>').join('')+'</div><div class="ac-comphead"><b>'+E(a.abbr)+'</b><span>TEAM COMPARISON</span><b>'+E(h.abbr)+'</b></div>'+
   (rows||'<p class="ac-note">No team box-score data yet.</p>')+
-  (mode===0&&impact(d)?'<details class="ac-more"><summary>Οι κορυφαίοι · PRA</summary>'+impact(d)+'</details>':'')+
+  eyeTest(d)+(mode===0&&impact(d)?'<details class="ac-more" open><summary>Οι κορυφαίοι κάθε ομάδας · PRA</summary>'+impact(d)+'</details>':'')+
   '<p class="ac-note">ESPN team box score (unofficial). Ratings use estimated shared possessions; FT rate = FTM/FGA. Missing fields stay blank. PRA = points + rebounds + assists; not an impact model. '+(stamp?'Updated '+E(stamp.toLocaleTimeString('el-GR')):'')+'</p>';
   el.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{mode=+b.dataset.i;paint()});
   const wp=(d.winProbability||[]).filter(p=>N(p.homeWinPercentage)!==null&&p.homeWinPercentage>=0&&p.homeWinPercentage<=1);

@@ -58,3 +58,22 @@
 .ac-tug>b{position:absolute;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:var(--bg)}
 @media(max-width:650px){.ac-keys>div{grid-template-columns:1fr}.ac-sc-team b{font-size:32px}.ac-sc-team img{width:34px;height:34px}.ac-compare.ac-v2{grid-template-columns:56px minmax(0,1fr) 56px}}
 .ac-sc-lbl{display:block;text-align:center;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+
+/* Κορυφαίοι ανά ομάδα + Eye test */
+.ac-impact-teams{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ac-it-h{font-family:var(--cond);font-weight:800;font-size:18px;margin:0 0 6px 2px;color:var(--muted)}
+.ac-impact-teams .ac-impact{grid-template-columns:1fr!important;gap:6px}
+.ac-impact-teams .ac-impact small .good{color:var(--good)}.ac-impact-teams .ac-impact small .bad{color:var(--bad)}
+.ac-eye{margin:18px 0 6px;padding:16px;border-radius:16px;background:linear-gradient(135deg,rgba(169,139,255,.10),rgba(124,196,255,.05) 60%),var(--bg2);border:1px solid rgba(169,139,255,.3)}
+.ac-eye-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.ac-eye-h b{font-family:var(--cond);font-weight:800;font-size:21px;text-transform:uppercase;letter-spacing:.02em}
+.ac-eye-h small{color:var(--muted);font-size:12px}
+.ac-eye-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.ac-eye-c{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:var(--card);border:1px solid var(--line2);transition:transform .15s,border-color .15s}
+.ac-eye-c:hover{transform:translateY(-2px);border-color:rgba(169,139,255,.55)}
+.ac-eye-k{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.ac-eye-p{display:flex;align-items:center;gap:10px}
+.ac-eye-p img{width:44px;height:34px;object-fit:cover;object-position:top}
+.ac-eye-p b{font-size:14px;line-height:1.2}.ac-eye-p b small{display:block;color:var(--muted);font-size:11px;font-weight:600}
+.ac-eye-c p{margin:0;font-size:12.5px;color:#c9ced8;line-height:1.45}
+@media(max-width:650px){.ac-impact-teams{grid-template-columns:1fr}}
