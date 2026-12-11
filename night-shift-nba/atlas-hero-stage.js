@@ -60,7 +60,7 @@
     else if(post.length){g=post.slice().sort((a,b)=>diff(a)-diff(b))[0];label='Το θρίλερ της νύχτας'}
     if(g){const t=new Date(g.date);const when=g.state==='pre'?t.toLocaleString('el-GR',{weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/Athens'}):g.state==='in'?`${g.period}η περίοδος · ${E(g.clock)}`:'Τελικό · διαφορά '+diff(g);
       const team=(x)=>`<div class="hs-team"><img src="${E(x.logo)}" alt=""><b>${E(x.short||x.abbr)}</b><small>${E(x.record||'')}</small>${g.state!=='pre'?`<strong class="${x.winner?'w':''}">${E(x.score)}</strong>`:''}</div>`;
-      out.push({k:'game',tab:g.state==='in'?'Live':'Χθες βράδυ',ic:g.state==='in'?'🔴':'🔥',color:C(g.home.id),color2:C(g.away.id),href:`#/game/${E(g.id)}`,
+      out.push({k:'game',hl:window.AtlasHighlights?window.AtlasHighlights.yt(g.away.name,g.home.name,g.date):null,tab:g.state==='in'?'Live':'Χθες βράδυ',ic:g.state==='in'?'🔴':'🔥',color:C(g.home.id),color2:C(g.away.id),href:`#/game/${E(g.id)}`,
         eyebrow:label,title:`${E(g.away.short||g.away.abbr)} <em>@</em> ${E(g.home.short||g.home.abbr)}`,
         sub:`${when} · ${E(g.venue||'')}`,stats:null,
         art:`<div class="hs-duel">${team(g.away)}<span class="hs-vs">${g.state==='pre'?'VS':'–'}</span>${team(g.home)}</div>`,
@@ -77,7 +77,7 @@
       if(u){const rW=rank(u.W.id),rL=rank(u.L.id);const fw=u.tw.recent||'',fl=u.tl.recent||'';
         const team=(x,t)=>`<div class="hs-team"><img src="${E(x.logo)}" alt=""><b>${E(x.short||x.abbr)}</b><small>${E(x.record||'')}${rank(x.id)?` · #${rank(x.id)} Power`:''}</small><strong class="${x.winner?'w':''}">${E(x.score)}</strong></div>`;
         const why=[u.pw!=null?`το μοντέλο του έδινε μόλις <b>${Math.round(u.pw*100)}%</b>`:'',rW&&rL?`ήταν <b>#${rW}</b> στο Power απέναντι στο <b>#${rL}</b>`:'',fw?`ερχόταν με <b>${E(fw)}</b> στα τελευταία 10${fl?` (ο αντίπαλος ${E(fl)})`:''}`:''].filter(Boolean).join(' · ');
-        out.push({k:'upset',tab:'Έκπληξη',ic:'😱',color:C(u.W.id),color2:C(u.L.id),href:`#/game/${E(u.g.id)}`,
+        out.push({k:'upset',hl:window.AtlasHighlights?window.AtlasHighlights.yt(u.g.away.name,u.g.home.name,u.g.date):null,tab:'Έκπληξη',ic:'😱',color:C(u.W.id),color2:C(u.L.id),href:`#/game/${E(u.g.id)}`,
           eyebrow:'Η μεγάλη έκπληξη της νύχτας',title:`${E(u.W.short||u.W.abbr)} <em>νίκησε</em> ${E(u.L.short||u.L.abbr)}`,
           sub:`${E(u.W.name)}: ${why}.`,
           stats:[[u.pw!=null?Math.round(u.pw*100)+'%':'—','Πιθανότητα πριν το τζάμπολ'],[`${E(u.W.score)}–${E(u.L.score)}`,'Τελικό'],[rW?'#'+rW:'—','Θέση στο Power']],
@@ -116,7 +116,7 @@
     stage.innerHTML=`<div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
       <div class="hs-txt"><span class="hs-eyebrow">${x.eyebrow}</span><h2 class="hs-title"><a href="${x.href}">${x.title}</a></h2><p class="hs-sub">${x.sub}</p>
       ${x.stats?`<div class="hs-stats">${x.stats.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`:''}
-      ${x.side?`<div class="hs-side">${x.side}</div>`:''}<a class="hs-cta" href="${x.href}">Δες περισσότερα →</a></div>
+      ${x.side?`<div class="hs-side">${x.side}</div>`:''}<div class="hs-ctas"><a class="hs-cta" href="${x.href}">Δες περισσότερα →</a>${x.hl?`<a class="hs-cta hs-hl" href="${x.hl}" target="_blank" rel="noopener">▶ Highlights</a>`:''}</div></div>
       <div class="hs-art">${x.art}</div></article>`).join('')}</div>
     <div class="hs-ctrl"><div class="hs-dots" role="tablist" aria-label="Spotlight">${list.map((x,i)=>`<button type="button" role="tab" data-i="${i}" aria-label="${x.tab}" title="${x.tab}"><i class="hs-prog"></i></button>`).join('')}</div><span class="hs-now"></span><div class="hs-arrows"><button type="button" data-d="-1" aria-label="Προηγούμενο">‹</button><button type="button" data-d="1" aria-label="Επόμενο">›</button></div></div>`;
     const tabs=stage.querySelector('.hs-dots');
