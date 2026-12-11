@@ -49,10 +49,10 @@ function gameMetrics(x,y,p,opp){
 }
 const groups=[
  ['Βασικά',[['pts','Πόντοι',1,'',0],['fg','FG%',1,'%'],['three','3P%',1,'%'],['ft','FT%',1,'%'],['reb','Ριμπάουντ',1,'',0],['ast','Ασίστ',1,'',0],['to','Λάθη',-1,'',0],['stl','Κλεψίματα',1,'',0],['blk','Τάπες',1,'',0],['paint','Πόντοι ρακέτας',1,'',0],['bench','Πόντοι πάγκου',1,'',0]]],
- ['Efficiency',[['ortg','Offensive rating',1],['drtg','Defensive rating',-1],['net','Net rating',1],['ts','True shooting %',1,'%'],['efg','Effective FG %',1,'%'],['poss','Estimated possessions',0]]],
- ['Four factors',[['efg','eFG%',1,'%'],['tov','Turnover %',-1,'%'],['orb','Off. rebound %',1,'%'],['ftr','FT made / FGA',1,'',3]]],
- ['Shooting & control',[['fg','FG%',1,'%'],['three','3P%',1,'%'],['ft','FT%',1,'%'],['fga','FGA',0],['tpa','3PA',0],['fta','FTA',0],['astTo','AST / TO',1,'',2],['drb','Def. rebound %',1,'%'],['reb','Rebounds',1],['ast','Assists',1],['to','Turnovers',-1],['stl','Steals',1],['blk','Blocks',1],['fouls','Fouls',-1]]],
- ['Game flow',[['paint','Points in paint',1],['fast','Fast break points',1],['offto','Points off turnovers',1],['second','Second chance points',1],['bench','Bench points',1],['lead','Largest lead',1]]]
+ ['Efficiency',[['ortg','Επιθετικό rating',1],['drtg','Αμυντικό rating',-1],['net','Net rating',1],['ts','True shooting %',1,'%'],['efg','Effective FG %',1,'%'],['poss','Κατοχές (εκτίμηση)',0]]],
+ ['Four factors',[['efg','eFG%',1,'%'],['tov','Λάθη %',-1,'%'],['orb','Επιθ. ριμπάουντ %',1,'%'],['ftr','Βολές / σουτ',1,'',3]]],
+ ['Σουτ & έλεγχος',[['fg','FG%',1,'%'],['three','3P%',1,'%'],['ft','FT%',1,'%'],['fga','FGA',0],['tpa','3PA',0],['fta','FTA',0],['astTo','AST / TO',1,'',2],['drb','Αμυντ. ριμπάουντ %',1,'%'],['reb','Ριμπάουντ',1],['ast','Ασίστ',1],['to','Λάθη',-1],['stl','Κλεψίματα',1],['blk','Τάπες',1],['fouls','Φάουλ',-1]]],
+ ['Ροή αγώνα',[['paint','Πόντοι στη ρακέτα',1],['fast','Πόντοι αιφνιδιασμού',1],['offto','Πόντοι από λάθη',1],['second','Πόντοι 2ης ευκαιρίας',1],['bench','Πόντοι πάγκου',1],['lead','Μεγαλύτερη διαφορά',1]]]
 ];
 function cmpData(k,a,b){const [key,label,dir,suffix='',digits=1]=k,x=a[key]??null,y=b[key]??null;if(x===null||y===null)return null;const same=x===y;const aw=!same&&dir!==0&&(dir>0?x>y:x<y),hw=!same&&dir!==0&&!aw;const rel=Math.abs(x-y)/Math.max(Math.abs(x),Math.abs(y),1);return{key,label,dir,suffix,digits,x,y,aw,hw,rel}}
 function compare(k,a,b,T){
@@ -68,7 +68,7 @@ function scorecard(rows,T){
  const r=rows.filter(Boolean),wa=r.filter(x=>x.aw).length,wh=r.filter(x=>x.hw).length,n=wa+wh;if(!n)return '';
  const lead=wa===wh?null:wa>wh?'a':'h',big=Math.max(wa,wh),name=lead==='a'?T.an:T.hn;
  const verdict=!lead?'Μοιρασμένο ματς: '+wa+'–'+wh+' στους δείκτες':(big/n>=.65?'Οι '+E(name)+' κυριάρχησαν':big/n>=.58?'Οι '+E(name)+' ήταν καλύτεροι':'Οι '+E(name)+' είχαν το μικρό πάνω χέρι')+': καλύτεροι σε <b>'+big+'</b> από '+n+' δείκτες';
- const edges=r.filter(x=>x.aw||x.hw).sort((p,q)=>q.rel-p.rel).slice(0,3);
+ const skip=new Set(['lead','poss','fga','tpa','fta','pts','net','ortg','drtg']);const edges=r.filter(x=>(x.aw||x.hw)&&!skip.has(x.key)).sort((p,q)=>q.rel-p.rel).slice(0,3);
  const fmt=(v,x)=>F(v,x.digits,x.suffix);
  return '<div class="ac-score" style="--ac:'+T.ac+';--hc:'+T.hc+'"><small class="ac-sc-lbl">Σε όλους τους δείκτες του ματς</small><div class="ac-score-top"><div class="ac-sc-team a'+(lead==='a'?' lead':'')+'"><img src="'+E(T.al)+'" alt=""><b>'+wa+'</b></div><div class="ac-sc-mid"><div class="ac-sc-bar"><i class="a" style="width:'+(wa/n*100)+'%"></i><i class="h" style="width:'+(wh/n*100)+'%"></i></div><p>'+verdict+'</p></div><div class="ac-sc-team h'+(lead==='h'?' lead':'')+'"><b>'+wh+'</b><img src="'+E(T.hl)+'" alt=""></div></div>'+
  (edges.length?'<div class="ac-keys"><small>Πού έκρινε το ματς</small><div>'+edges.map(x=>{const A=x.aw;return '<div class="ac-key" style="--tc:'+(A?T.ac:T.hc)+'"><img src="'+E(A?T.al:T.hl)+'" alt=""><span><b>'+E(A?T.aa:T.ha)+' καλύτερη '+(x.dir<0?'(λιγότερα) ':'')+'στο '+E(x.label)+'</b><small>'+fmt(A?x.x:x.y,x)+' έναντι '+fmt(A?x.y:x.x,x)+'</small></span></div>'}).join('')+'</div></div>':'')+'</div>';
@@ -107,7 +107,7 @@ function eyeTest(d){
  if(empty)items.push({ic:'🎈',k:'Άδειοι πόντοι',x:empty,txt:'Οι '+empty.p+' πόντοι φαίνονται ωραία, αλλά '+(empty.ts!==null&&empty.ts<50?'με '+empty.fg[0]+'/'+empty.fg[1]+' σουτ (TS '+empty.ts.toFixed(0)+'%)':'')+(empty.pm!==null&&empty.pm<0?(empty.ts!==null&&empty.ts<50?' και ':'')+'η ομάδα του ήταν '+empty.pm+' όσο έπαιζε':'')+'.'});
  // αθόρυβος ήρωας: λίγοι πόντοι, κορυφαίο +/- ή πολλά stocks/ασίστ
  const quiet=L.filter(x=>x.p<=12&&((x.pm??-99)>=8||(x.stl??0)+(x.blk??0)>=4||(x.ast??0)>=8)).sort((a,b)=>((b.pm??0)+3*((b.stl??0)+(b.blk??0))+b.ast)-((a.pm??0)+3*((a.stl??0)+(a.blk??0))+a.ast))[0];
- if(quiet)items.push({ic:'🕶️',k:'Ο αθόρυβος ήρωας',x:quiet,txt:'Μόνο '+quiet.p+' πόντοι, αλλά '+[quiet.pm!==null&&quiet.pm>0?'+'+quiet.pm+' όσο ήταν στο παρκέ':'',(quiet.stl??0)+(quiet.blk??0)>=3?(quiet.stl??0)+' κλεψίματα και '+(quiet.blk??0)+' τάπες':'',quiet.ast>=6?quiet.ast+' ασίστ':'',quiet.reb>=9?quiet.reb+' ριμπάουντ':''].filter(Boolean).join(', ')+'.'});
+ if(quiet)items.push({ic:'🕶️',k:'Ο αθόρυβος ήρωας',x:quiet,txt:'Μόνο '+quiet.p+' πόντοι, αλλά '+[quiet.pm!==null&&quiet.pm>0?'+'+quiet.pm+' όσο ήταν στο παρκέ':'',(quiet.stl??0)+(quiet.blk??0)>=3?[quiet.stl?quiet.stl+(quiet.stl===1?' κλέψιμο':' κλεψίματα'):'',quiet.blk?quiet.blk+(quiet.blk===1?' τάπα':' τάπες'):''].filter(Boolean).join(' και '):'',quiet.ast>=6?quiet.ast+' ασίστ':'',quiet.reb>=9?quiet.reb+' ριμπάουντ':''].filter(Boolean).join(', ')+'.'});
  // σούπερ αποδοτικός
  const eff=L.filter(x=>x.p>=15&&x.ts!==null&&x.ts>=68).sort((a,b)=>b.ts-a.ts)[0];
  if(eff&&eff!==quiet)items.push({ic:'🎯',k:'Χειρουργική ακρίβεια',x:eff,txt:eff.p+' πόντοι με '+eff.fg[0]+'/'+eff.fg[1]+' σουτ'+(eff.tp&&eff.tp[0]>=3?' ('+eff.tp[0]+'/'+eff.tp[1]+' τρίποντα)':'')+', TS '+eff.ts.toFixed(0)+'%.'});
@@ -148,7 +148,7 @@ function game(c){
  async function refresh(){if(!on())return;if(document.hidden){timer=setTimeout(refresh,30000);return}try{const r=await fetch('/api/data?type=game&id='+encodeURIComponent(c.id),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const j=await r.json();if(!j.data)throw Error('Missing data');if(!on())return;last=j.data;active=last.header?.competitions?.[0]?.status?.type?.state||active;stamp=new Date(j.updatedAt||Date.now());failed=false}catch{failed=true}if(!on())return;paint();if(active==='in'||active==='pre')timer=setTimeout(refresh,30000)}
  paint();if(active==='in'||active==='pre')timer=setTimeout(refresh,30000);
 }
-const seasonFields=[['net','Net rating',1],['ortg','Offensive rating',1],['drtg','Defensive rating',-1],['pace','Pace',0],['efg','eFG%',1,100,'%'],['tovPct','Turnover %',-1,100,'%'],['orbPct','OREB%',1,100,'%'],['drbPct','DREB%',1,100,'%'],['ftr','FTM / FGA',1,1,'',3],['oefg','Opponent eFG%',-1,100,'%'],['otovPct','Opponent TOV%',1,100,'%'],['oftr','Opponent FTM / FGA',-1,1,'',3],['tpPct','3P%',1,100,'%'],['tpaPg','3PA / game',0],['opp3Pct','Opponent 3P%',-1,100,'%'],['opp3paPg','Opponent 3PA / game',0],['ppg','Points / game',1],['oppg','Opponent points / game',-1],['margin','Margin / game',1],['closePct','Close-game win %',1,100,'%']];
+const seasonFields=[['net','Net rating',1],['ortg','Επιθετικό rating',1],['drtg','Αμυντικό rating',-1],['pace','Pace',0],['efg','eFG%',1,100,'%'],['tovPct','Λάθη %',-1,100,'%'],['orbPct','OREB%',1,100,'%'],['drbPct','DREB%',1,100,'%'],['ftr','FTM / FGA',1,1,'',3],['oefg','Opponent eFG%',-1,100,'%'],['otovPct','Opponent TOV%',1,100,'%'],['oftr','Opponent FTM / FGA',-1,1,'',3],['tpPct','3P%',1,100,'%'],['tpaPg','3PA / game',0],['opp3Pct','Opponent 3P%',-1,100,'%'],['opp3paPg','Opponent 3PA / game',0],['ppg','Points / game',1],['oppg','Opponent points / game',-1],['margin','Margin / game',1],['closePct','Close-game win %',1,100,'%']];
 const seValue=(x,k)=>k==='net'?calc((a,b)=>a-b,N(x.ortg),N(x.drtg)):k==='closePct'?ratio(N(x.closeW),sum(N(x.closeW),N(x.closeL))):N(x[k]);
 async function team(id,promise,valid){
  const anchor=document.getElementById('team-schedule')?.closest('section');if(!anchor)return;
