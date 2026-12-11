@@ -73,7 +73,7 @@
       sub:`${E(f.conference||'')} · Power <b>${N(f.power)}</b>`,
       stats:[[N(f.titleShare)+'%','Πιθανότητα τίτλου'],[`${f.wins}-${f.losses}`,'Ρεκόρ'],[(f.margin>0?'+':'')+N(f.margin),'Διαφορά πόντων']],
       art:`<img class="hs-logo" src="${E(f.logo)}" alt="">`,
-      side:fav.slice(1,5).map((x,i)=>`<a href="#/team/${x.id}"><i>#${i+2}</i><img class="sm" src="${E(x.logo)}" alt=""><span>${E(x.name)}<small><span class="hs-bar"><b style="width:${Math.min(100,(+x.titleShare||0)/(+f.titleShare||1)*100)}%"></b></span>${N(x.titleShare)}%</small></span></a>`).join('')})}
+      side:fav.slice(1,4).map((x,i)=>`<a href="#/team/${x.id}"><i>#${i+2}</i><img class="sm" src="${E(x.logo)}" alt=""><span>${E(x.name)}<small><span class="hs-bar"><b style="width:${Math.min(100,(+x.titleShare||0)/(+f.titleShare||1)*100)}%"></b></span>${N(x.titleShare)}%</small></span></a>`).join('')})}
 
     // 4 · Φόρμα
     const form=T.filter(x=>x.recent).slice().sort((a,b)=>(+b.recentWinPct||0)-(+a.recentWinPct||0)||(+b.margin||0)-(+a.margin||0));
@@ -82,7 +82,7 @@
       sub:`Σεζόν ${h.wins}-${h.losses} · ${N(h.pointsFor)} πόντοι υπέρ / ${N(h.pointsAgainst)} κατά`,
       stats:[[E(h.recent),'Τελευταία 10'],[N((+h.recentWinPct||0)*100,0)+'%','Νίκες στη φόρμα'],[(h.margin>0?'+':'')+N(h.margin),'Διαφορά']],
       art:`<img class="hs-logo" src="${E(h.logo)}" alt="">`,
-      side:form.slice(1,4).map(x=>`<a href="#/team/${x.id}"><img class="sm" src="${E(x.logo)}" alt=""><span>${E(x.name)}<small>${E(x.recent)} στα 10</small></span></a>`).join('')+(c&&c!==h?`<a class="cold" href="#/team/${c.id}"><img class="sm" src="${E(c.logo)}" alt=""><span>🧊 ${E(c.name)}<small>${E(c.recent)} · η πιο κρύα</small></span></a>`:'')})}
+      side:form.slice(1,3).map(x=>`<a href="#/team/${x.id}"><img class="sm" src="${E(x.logo)}" alt=""><span>${E(x.name)}<small>${E(x.recent)} στα 10</small></span></a>`).join('')+(c&&c!==h?`<a class="cold" href="#/team/${c.id}"><img class="sm" src="${E(c.logo)}" alt=""><span>🧊 ${E(c.name)}<small>${E(c.recent)} · η πιο κρύα</small></span></a>`:'')})}
 
     // 5 · Ηγέτες κατηγοριών
     const cats=[['ppg','Πόντοι'],['rpg','Ριμπάουντ'],['apg','Ασίστ'],['spg','Κλεψίματα']];

@@ -99,3 +99,8 @@
 .hero.hstage-on .hero-teams{display:none}
 .hero.hstage-on{margin-bottom:6px}
 @media(max-width:900px){.hs-stage{padding:16px 16px 4px}.hs-arrows button{width:30px;height:30px}}
+.hs-txt{justify-content:center;gap:12px;padding-bottom:6px}
+.hs-art{align-self:stretch}
+.hs-title{font-size:clamp(38px,5vw,70px)}
+.hs-side>a{padding:6px 10px}
+.hs-slide{min-height:0}
