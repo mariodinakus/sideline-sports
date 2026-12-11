@@ -53,6 +53,26 @@ function chronologicalMargin(hf,af,eh,ea,model){
  const xs=chronologicalFeatures(null,null,hf,af,eh,ea);
  return clamp(xs.reduce((sum,x,i)=>sum+x*(model.weights?.[i]||0),0),-38,38);
 }
+
+// Continuous calibration: learns, walk-forward from every settled game, how much the raw ensemble
+// over/under-states margins and totals (e.g. a home edge that has shrunk this season).
+// Recent games weigh more (half-life in games); slope is shrunk toward 1 and intercept toward 0.
+export function trainCalibration(rows=[],{minimum=60,halfLife=250,lamSlope=200,lamIntercept=2}={}){
+ const done=(rows||[]).filter(r=>r.actual&&finite(r.actual.home)&&finite(r.actual.away)&&r.forecast&&
+   finite(r.forecast.rawMargin??r.forecast.margin)&&finite(r.forecast.rawTotal??r.forecast.total))
+   .sort((a,b)=>String(a.tip).localeCompare(String(b.tip))).slice(-1200);
+ if(done.length<minimum)return {status:'identity',n:done.length,margin:{a:0,b:1,sigma:null},total:{a:0,b:1,sigma:null}};
+ const fit=(xf,yf)=>{let Sw=0,Sx=0,Sy=0,Sxx=0,Sxy=0;const n=done.length;
+  done.forEach((r,i)=>{const w=Math.pow(.5,(n-1-i)/halfLife),x=xf(r),y=yf(r);Sw+=w;Sx+=w*x;Sy+=w*y;Sxx+=w*x*x;Sxy+=w*x*y});
+  const A00=Sw+lamIntercept,A01=Sx,A11=Sxx+lamSlope,B0=Sy,B1=Sxy+lamSlope,det=A00*A11-A01*A01;
+  if(Math.abs(det)<1e-9)return {a:0,b:1,sigma:null};
+  const a=(B0*A11-A01*B1)/det,b=(A00*B1-A01*B0)/det;let se=0,ws=0;
+  done.forEach((r,i)=>{const w=Math.pow(.5,(n-1-i)/halfLife);se+=w*(yf(r)-a-b*xf(r))**2;ws+=w});
+  return {a:+clamp(a,-6,6).toFixed(4),b:+clamp(b,.6,1.4).toFixed(4),sigma:+Math.sqrt(se/ws).toFixed(3)}};
+ return {status:'calibrated',n:done.length,halfLife,
+  margin:fit(r=>r.forecast.rawMargin??r.forecast.margin,r=>r.actual.home-r.actual.away),
+  total:fit(r=>r.forecast.rawTotal??r.forecast.total,r=>r.actual.home+r.actual.away)};
+}
 export function predictEnsemble(home,away,leagueAvg,model={},context={},historical=[]){
  const baseline=forecastGame(home,away,leagueAvg,model);if(!baseline)return null;
  const gTime=Date.parse(context.tip)||Date.now(),hf=form(context.homeGames||[],gTime),af=form(context.awayGames||[],gTime);
@@ -84,14 +104,17 @@ export function predictEnsemble(home,away,leagueAvg,model={},context={},historic
    !!((context.historicalModel?.validated&&finite(eh)&&finite(ea))||model.marginValidated))
  ].filter(Boolean);
  const weights=learnedWeights(votes,historical);
- const m=votes.reduce((s,v)=>s+v.margin*weights[v.id],0),total=votes.reduce((s,v)=>s+v.total*weights[v.id],0);
- const p=normalCdf(m/(finite(model.sigmaMargin)?model.sigmaMargin:12));
+ const rawMargin=votes.reduce((s,v)=>s+v.margin*weights[v.id],0),rawTotal=votes.reduce((s,v)=>s+v.total*weights[v.id],0);
+ const cal=model.calibration&&model.calibration.status==='calibrated'?model.calibration:null;
+ const m=cal?cal.margin.a+cal.margin.b*rawMargin:rawMargin,total=cal?cal.total.a+cal.total.b*rawTotal:rawTotal;
+ const sig=cal&&finite(cal.margin.sigma)?clamp(cal.margin.sigma,10,16):(finite(model.sigmaMargin)?model.sigmaMargin:12);
+ const p=normalCdf(m/sig);
  const confidence={roster:!!(context.homeRoster&&context.awayRoster),
   previousRoster:hrs!==null&&ars!==null,injuries:oh!==null&&oa!==null,
   rest:deltaRest!==null,form:hf.games>=5&&af.games>=5,elo:finite(eh)&&finite(ea),
   note:'Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable.'};
- return {...baseline,homePts:(total+m)/2,awayPts:(total-m)/2,margin:m,total,homeWinProb:p,
-  marginLow:m-1.28155*(model.sigmaMargin||12),marginHigh:m+1.28155*(model.sigmaMargin||12),
+ return {...baseline,homePts:(total+m)/2,awayPts:(total-m)/2,margin:m,total,rawMargin,rawTotal,calibration:cal?{margin:cal.margin,total:cal.total,n:cal.n}:null,homeWinProb:p,
+  marginLow:m-1.28155*sig,marginHigh:m+1.28155*sig,
   totalLow:total-1.28155*(model.sigmaTotal||18),totalHigh:total+1.28155*(model.sigmaTotal||18),
   model:'multi-model-ensemble',modelVotes:votes.map(v=>({...v,weight:+weights[v.id].toFixed(3)})),
   conditions:{formH:hf,formA:af,rosterH:hrs,rosterA:ars,restGapDays:deltaRest,

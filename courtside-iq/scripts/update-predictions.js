@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {mapNbaLive,mapNbaStandings} from '../lib/live-mappers.js';
 import {blendRating,leagueAverage} from '../lib/lab-math.js';
 import {forecastGame,choosePick,scoreLedger,trainForecastModel} from '../lib/forecast-engine.js';
-import {predictEnsemble,elosFromSchedules,teamKey,trainHistoricalOnline} from '../lib/ensemble-engine.js';
+import {predictEnsemble,elosFromSchedules,teamKey,trainHistoricalOnline,trainCalibration} from '../lib/ensemble-engine.js';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const filename=path.join(root,'data','prediction-ledger.json');
@@ -203,6 +203,7 @@ async function main() {
   }
  }
  const model=trainForecastModel(ledger.records);
+ model.calibration=trainCalibration(ledger.records);
  const context=await contextSnapshot(games,scoreboards,ledger.contextCache);
  if(context.updatedAt!==ledger.contextCache?.updatedAt){ledger.contextCache=context;changed=true;}
  for(const g of games){
@@ -221,7 +222,7 @@ async function main() {
    const record={id,season:year,tip:new Date(tip).toISOString(),lockedAt:now.toISOString(),
      home:g.home,away:g.away,homeCode:g.homeCode,awayCode:g.awayCode,
      model:p.model,features:p.features,pick:choosePick(p.homeWinProb),modelVotes:p.modelVotes||[],conditions:p.conditions||null,
-     forecast:{homePts:p.homePts,awayPts:p.awayPts,margin:p.margin,total:p.total,
+     forecast:{homePts:p.homePts,awayPts:p.awayPts,margin:p.margin,total:p.total,rawMargin:p.rawMargin,rawTotal:p.rawTotal,
        homeWinProb:p.homeWinProb,marginLow:p.marginLow,marginHigh:p.marginHigh,
        totalLow:p.totalLow,totalHigh:p.totalHigh}};
    ledger.records.push(record);byId.set(id,record);changed=true;created++;
@@ -229,6 +230,7 @@ async function main() {
  if(!changed){console.log('No new predictions/results; ledger unchanged.');return}
  ledger.records=ledger.records.sort((a,b)=>String(a.tip).localeCompare(String(b.tip))).slice(-1500);
  ledger.model=trainForecastModel(ledger.records);
+ ledger.model.calibration=trainCalibration(ledger.records);
  ledger.summary=scoreLedger(ledger.records);
  ledger.updatedAt=now.toISOString();
  await fs.mkdir(path.dirname(filename),{recursive:true});
