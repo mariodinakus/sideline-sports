@@ -1,0 +1,36 @@
+/* NBA ATLAS — interface polish (Dec 2026): calmer nav, no truncated names, tighter hero, consistent cards */
+
+/* NAV: το menu δεν κόβεται πια — κρύβει μόνο ό,τι δεν χωράει, με απαλό fade στο άκρο */
+.nav-in{gap:16px;padding:0 20px}
+.links{min-width:0;gap:0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:28px}
+.links a{padding:7px 11px;font-size:13px;letter-spacing:.005em}
+.links a.on{background:var(--text);color:#111}
+.nav-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search{width:clamp(150px,16vw,230px);transition:width .2s,border-color .2s,background .2s}
+.search:focus-within{width:clamp(200px,24vw,300px);border-color:var(--line2);background:var(--card2)}
+.install-trigger{height:34px;border-radius:999px}
+@media(max-width:1180px){.install-trigger .install-label{display:none}.install-trigger{min-width:34px;padding:0}}
+
+/* HERO: μικρότερος, πιο ισορροπημένος τίτλος */
+.h1{font-size:clamp(40px,6.4vw,88px);line-height:.95}
+.hero{border-radius:24px;min-height:420px}
+.hero-txt{padding:clamp(24px,4vw,44px);gap:24px}
+.hero-art .bignum{font-size:clamp(110px,15vw,180px)}
+.hero-tag{border-radius:12px;padding:10px 14px}
+
+/* ΚΑΡΤΕΣ ΣΤΟ HERO: ολόκληρο το όνομα ομάδας, σε 2 γραμμές αν χρειαστεί */
+.ht-card{gap:8px;padding:14px 16px 16px;border-radius:14px}
+.ht-row{align-items:center}
+.ht-n b{white-space:normal;overflow:visible;text-overflow:clip;font-size:17px;line-height:1.1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ht-big{font-size:30px}
+
+/* ΚΑΡΤΕΣ / ΤΙΤΛΟΙ: ενιαία γωνία, απαλό hover */
+:root{--r:16px}
+section,.card,.panel{scroll-margin-top:96px}
+.view{padding-bottom:72px}
+a.card,.card a,.ht-card{transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.eyebrow{font-size:11px;letter-spacing:.14em}
+
+/* Πλωτά κουμπιά κάτω δεξιά: μικρότερα και πιο διακριτικά ώστε να μην πατάνε το περιεχόμενο */
+#cmdk-btn,.cmdk-fab,.fab,.floating-actions button{opacity:.8}
+@media (hover:hover){#cmdk-btn:hover,.cmdk-fab:hover,.fab:hover{opacity:1}}
