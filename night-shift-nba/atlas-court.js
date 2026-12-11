@@ -102,7 +102,7 @@ function game(c){
   el.innerHTML='<div class="sec-h ac-head"><div><div class="eyebrow">MATCH DNA</div><h3 class="h3">Σύγκριση ομάδων</h3></div><small class="muted">'+(active==='in'?'LIVE · ενημέρωση 30″':active==='post'?'Τελικό':'Πριν τον αγώνα')+(failed?' · παλιότερα δεδομένα':'')+'</small></div>'+
   '<div class="ix-mhead ac-match-head"><a href="#/team/'+E(a.id)+'"><img src="'+E(a.logo)+'" alt=""><b>'+E(a.abbr)+'</b></a><span class="lbl">VS</span><a href="#/team/'+E(h.id)+'"><img src="'+E(h.logo)+'" alt=""><b>'+E(h.abbr)+'</b></a></div>'+
   (best?'<div class="ac-observation"><b>'+E(best.x>best.y?a.abbr:h.abbr)+'</b> υπερέχει σε '+E(best.k[1])+' · '+F(Math.abs(best.x-best.y),1)+(best.k[3]?' π.μ.':'')+'</div>':'')+
-  '<div class="ac-tabs ac-game-tabs">'+groups.map((g,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(mode===i)+'">'+E(g[0])+'</button>').join('')+'</div><div class="ac-comphead"><b>'+E(a.abbr)+'</b><span>TEAM COMPARISON</span><b>'+E(h.abbr)+'</b></div>'+
+  sc+'<div class="ac-tabs ac-game-tabs">'+groups.map((g,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(mode===i)+'">'+E(g[0])+'</button>').join('')+'</div><div class="ac-comphead"><b>'+E(a.abbr)+'</b><span>TEAM COMPARISON</span><b>'+E(h.abbr)+'</b></div>'+
   (rows||'<p class="ac-note">No team box-score data yet.</p>')+
   (mode===0&&impact(d)?'<details class="ac-more"><summary>Οι κορυφαίοι · PRA</summary>'+impact(d)+'</details>':'')+
   '<p class="ac-note">ESPN team box score (unofficial). Ratings use estimated shared possessions; FT rate = FTM/FGA. Missing fields stay blank. PRA = points + rebounds + assists; not an impact model. '+(stamp?'Updated '+E(stamp.toLocaleTimeString('el-GR')):'')+'</p>';
