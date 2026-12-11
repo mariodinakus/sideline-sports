@@ -66,6 +66,23 @@
         art:`<div class="hs-duel">${team(g.away)}<span class="hs-vs">${g.state==='pre'?'VS':'–'}</span>${team(g.home)}</div>`,
         side:`<p class="hs-note">${games.length} αγώνες σήμερα · ${live.length} live · ${post.length} τελικά</p>`})}
 
+    // 2b · Μεγάλη έκπληξη: ο νικητής που το μοντέλο έδινε λιγότερες πιθανότητες / ήταν πιο χαμηλά
+    {const FR=(f?.records||f?.data?.records||[]);const FP={};FR.forEach(r=>{FP[String(r.id).split(':').pop()]=r});
+      const tm={};T.forEach(t=>{tm[t.id]=t});
+      const byPow=T.slice().sort((a,b)=>(+b.power||0)-(+a.power||0));const rank=id=>{const i=byPow.findIndex(t=>String(t.id)===String(id));return i<0?null:i+1};
+      const cands=post.map(g=>{const hw=!!g.home.winner,W=hw?g.home:g.away,L=hw?g.away:g.home;const pr=FP[g.id]?.forecast?.homeWinProb;const pw=pr==null?null:(hw?pr:1-pr);
+        const tw=tm[W.id]||{},tl=tm[L.id]||{};const gap=(+tl.power||0)-(+tw.power||0);
+        const score=pw!=null?(0.5-pw)*2+gap/100:gap/40;return{g,W,L,pw,tw,tl,gap,score}}).filter(x=>(x.pw!=null&&x.pw<0.45)||(x.pw==null&&x.gap>5)).sort((a,b)=>b.score-a.score);
+      const u=cands[0];
+      if(u){const rW=rank(u.W.id),rL=rank(u.L.id);const fw=u.tw.recent||'',fl=u.tl.recent||'';
+        const team=(x,t)=>`<div class="hs-team"><img src="${E(x.logo)}" alt=""><b>${E(x.short||x.abbr)}</b><small>${E(x.record||'')}${rank(x.id)?` · #${rank(x.id)} Power`:''}</small><strong class="${x.winner?'w':''}">${E(x.score)}</strong></div>`;
+        const why=[u.pw!=null?`το μοντέλο του έδινε μόλις <b>${Math.round(u.pw*100)}%</b>`:'',rW&&rL?`ήταν <b>#${rW}</b> στο Power απέναντι στο <b>#${rL}</b>`:'',fw?`ερχόταν με <b>${E(fw)}</b> στα τελευταία 10${fl?` (ο αντίπαλος ${E(fl)})`:''}`:''].filter(Boolean).join(' · ');
+        out.push({k:'upset',tab:'Έκπληξη',ic:'😱',color:C(u.W.id),color2:C(u.L.id),href:`#/game/${E(u.g.id)}`,
+          eyebrow:'Η μεγάλη έκπληξη της νύχτας',title:`${E(u.W.short||u.W.abbr)} <em>νίκησε</em> ${E(u.L.short||u.L.abbr)}`,
+          sub:`${E(u.W.name)}: ${why}.`,
+          stats:[[u.pw!=null?Math.round(u.pw*100)+'%':'—','Πιθανότητα πριν το τζάμπολ'],[`${E(u.W.score)}–${E(u.L.score)}`,'Τελικό'],[rW?'#'+rW:'—','Θέση στο Power']],
+          art:`<div class="hs-duel">${team(u.W)}<span class="hs-vs">–</span>${team(u.L)}</div>`,side:cands.length>1?`<p class="hs-note">Άλλες εκπλήξεις: ${cands.slice(1,3).map(c=>`<a href="#/game/${E(c.g.id)}">${E(c.W.abbr)} ${E(c.W.score)}–${E(c.L.score)} ${E(c.L.abbr)}${c.pw!=null?` (${Math.round(c.pw*100)}%)`:''}</a>`).join(' · ')}</p>`:''})}}
+
     // 3 · Τίτλος
     const fav=T.slice().sort((a,b)=>(+b.titleShare||0)-(+a.titleShare||0));
     if(fav[0]&&fav[0].titleShare!=null){const f=fav[0];out.push({k:'title',tab:'Τίτλος',ic:'🏆',color:C(f.id),href:`#/team/${f.id}`,

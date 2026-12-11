@@ -104,3 +104,4 @@
 .hs-title{font-size:clamp(38px,5vw,70px)}
 .hs-side>a{padding:6px 10px}
 .hs-slide{min-height:0}
+.hs-note a{color:var(--text);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}

@@ -1,7 +1,7 @@
 /* NBA ATLAS — compact header: the row of links becomes one "Μενού" button with a grouped panel of every page. */
 (()=>{
   const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const MAIN_ICON={home:'🏠',games:'🏀',standings:'📊',power:'⚡',players:'🧠',legends:'🏆',teams:'🏟️',pregame:'⏱️',season:'🔮',profile:'👤',odds:'🎲',lab:'🧪',goat:'🐐',stats:'📈',leaders:'📈'};
+  const MAIN_ICON={tv:'📺',home:'🏠',games:'🏀',standings:'📊',power:'⚡',players:'🧠',legends:'🏆',teams:'🏟️',pregame:'⏱️',season:'🔮',profile:'👤',odds:'🎲',lab:'🧪',goat:'🐐',stats:'📈',leaders:'📈'};
   let panel,btn;
   const route=()=>((location.hash||'#/home').slice(2).split(/[/?]/)[0]||'home');
   const build=()=>{
@@ -23,7 +23,7 @@
     document.documentElement.classList.add('am-compact');
     btn=document.createElement('button');btn.id='am-btn';btn.type='button';btn.className='am-btn';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','am-panel');
     btn.innerHTML='<span class="am-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="am-label">Μενού</span>';
-    tools.prepend(btn);
+    const inner=document.querySelector('.nav-in');if(inner)inner.prepend(btn);else tools.prepend(btn);
     panel=document.createElement('div');panel.id='am-panel';panel.className='am-panel';panel.hidden=true;panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Όλες οι σελίδες');
     document.body.append(panel);
     const scrim=document.createElement('div');scrim.className='am-scrim';document.body.append(scrim);
