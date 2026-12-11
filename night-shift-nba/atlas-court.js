@@ -54,11 +54,24 @@ const groups=[
  ['Shooting & control',[['fg','FG%',1,'%'],['three','3P%',1,'%'],['ft','FT%',1,'%'],['fga','FGA',0],['tpa','3PA',0],['fta','FTA',0],['astTo','AST / TO',1,'',2],['drb','Def. rebound %',1,'%'],['reb','Rebounds',1],['ast','Assists',1],['to','Turnovers',-1],['stl','Steals',1],['blk','Blocks',1],['fouls','Fouls',-1]]],
  ['Game flow',[['paint','Points in paint',1],['fast','Fast break points',1],['offto','Points off turnovers',1],['second','Second chance points',1],['bench','Bench points',1],['lead','Largest lead',1]]]
 ];
-function compare(k,a,b){
+function cmpData(k,a,b){const [key,label,dir,suffix='',digits=1]=k,x=a[key]??null,y=b[key]??null;if(x===null||y===null)return null;const same=x===y;const aw=!same&&dir!==0&&(dir>0?x>y:x<y),hw=!same&&dir!==0&&!aw;const rel=Math.abs(x-y)/Math.max(Math.abs(x),Math.abs(y),1);return{key,label,dir,suffix,digits,x,y,aw,hw,rel}}
+function compare(k,a,b,T){
  const [key,label,dir,suffix='',digits=1]=k,x=a[key]??null,y=b[key]??null;
  if(x===null&&y===null)return '';
- const same=x===y,aw=x!==null&&y!==null&&!same&&dir!==0&&(dir>0?x>y:x<y),hw=x!==null&&y!==null&&!same&&dir!==0&&!aw,scale=Math.max(Math.abs(x||0),Math.abs(y||0),1);
- return '<div class="ac-compare"><strong class="'+(aw?'ac-win':'')+'">'+F(x,digits,suffix)+'</strong><span>'+E(label)+'</span><strong class="'+(hw?'ac-win':'')+'">'+F(y,digits,suffix)+'</strong><div class="ac-left"><i style="width:'+Math.round(Math.abs(x||0)/scale*100)+'%"></i></div><div class="ac-right"><i style="width:'+Math.round(Math.abs(y||0)/scale*100)+'%"></i></div></div>';
+ const c=cmpData(k,a,b)||{aw:false,hw:false};const tot=Math.abs(x||0)+Math.abs(y||0)||1;
+ const share=dir<0?Math.abs(y||0)/tot:Math.abs(x||0)/tot; /* μερίδιο «υπεροχής» του away */
+ const pa=Math.round(50+ (share-.5)*100),diff=x!==null&&y!==null?Math.abs(x-y):null;
+ const tag=(c.aw||c.hw)&&diff!==null?'<em class="ac-edge" style="--tc:'+(c.aw?T.ac:T.hc)+'">▲ '+E(c.aw?T.aa:T.ha)+' '+(diff<10&&digits>0?F(diff,digits,suffix):F(diff,digits===0?0:(diff>=10?0:1),suffix))+'</em>':'<em class="ac-edge ac-even">'+(dir===0?'':'ισοπαλία')+'</em>';
+ return '<div class="ac-compare ac-v2'+(c.aw?' aw':c.hw?' hw':'')+'" style="--ac:'+T.ac+';--hc:'+T.hc+'"><strong class="'+(c.aw?'ac-win':'')+'">'+F(x,digits,suffix)+'</strong><span>'+E(label)+tag+'</span><strong class="'+(c.hw?'ac-win':'')+'">'+F(y,digits,suffix)+'</strong><div class="ac-tug">'+(dir===0?'<i class="n" style="left:0;width:100%"></i>':'<i class="a" style="width:'+pa+'%"></i><i class="h" style="width:'+(100-pa)+'%"></i>')+'<b style="left:50%"></b></div></div>';
+}
+function scorecard(rows,T){
+ const r=rows.filter(Boolean),wa=r.filter(x=>x.aw).length,wh=r.filter(x=>x.hw).length,n=wa+wh;if(!n)return '';
+ const lead=wa===wh?null:wa>wh?'a':'h',big=Math.max(wa,wh),name=lead==='a'?T.an:T.hn;
+ const verdict=!lead?'Μοιρασμένο ματς: '+wa+'–'+wh+' στις κατηγορίες':(big/n>=.7?'Οι '+E(name)+' κυριάρχησαν':big/n>=.58?'Οι '+E(name)+' ήταν καλύτεροι':'Οι '+E(name)+' είχαν το μικρό πάνω χέρι')+': καλύτεροι σε <b>'+big+'</b> από '+n+' κατηγορίες';
+ const edges=r.filter(x=>x.aw||x.hw).sort((p,q)=>q.rel-p.rel).slice(0,3);
+ const fmt=(v,x)=>F(v,x.digits,x.suffix);
+ return '<div class="ac-score" style="--ac:'+T.ac+';--hc:'+T.hc+'"><div class="ac-score-top"><div class="ac-sc-team a'+(lead==='a'?' lead':'')+'"><img src="'+E(T.al)+'" alt=""><b>'+wa+'</b></div><div class="ac-sc-mid"><div class="ac-sc-bar"><i class="a" style="width:'+(wa/n*100)+'%"></i><i class="h" style="width:'+(wh/n*100)+'%"></i></div><p>'+verdict+'</p></div><div class="ac-sc-team h'+(lead==='h'?' lead':'')+'"><b>'+wh+'</b><img src="'+E(T.hl)+'" alt=""></div></div>'+
+ (edges.length?'<div class="ac-keys"><small>Πού έκρινε το ματς</small><div>'+edges.map(x=>{const A=x.aw;return '<div class="ac-key" style="--tc:'+(A?T.ac:T.hc)+'"><img src="'+E(A?T.al:T.hl)+'" alt=""><span><b>'+E(A?T.aa:T.ha)+' καλύτερη '+(x.dir<0?'(λιγότερα) ':'')+'στο '+E(x.label)+'</b><small>'+fmt(A?x.x:x.y,x)+' έναντι '+fmt(A?x.y:x.x,x)+'</small></span></div>'}).join('')+'</div></div>':'')+'</div>';
 }
 function probability(d,h,a){
  const p=(d.winProbability||[]).map(x=>N(x.homeWinPercentage)).filter(x=>x!==null&&x>=0&&x<=1);if(!p.length)return '';
@@ -84,7 +97,8 @@ function game(c){
  const on=()=>el.isConnected&&c.token();
  function paint(){if(!on())return;
   const a=c.a,h=c.h,d=last,pa=score(d,a.id),ph=score(d,h.id),x=gameMetrics(box(d,a.id),box(d,h.id),pa,ph),y=gameMetrics(box(d,h.id),box(d,a.id),ph,pa);
-  const rows=groups[mode][1].map(k=>compare(k,x,y)).join(''),best=groups[1][1].filter(k=>['ortg','ts','efg'].includes(k[0])).map(k=>({k,x:x[k[0]],y:y[k[0]]})).filter(k=>k.x!==null&&k.y!==null&&k.x!==k.y).sort((a,b)=>Math.abs(b.x-b.y)-Math.abs(a.x-a.y))[0];
+  const tc=id=>{const t=(d.header?.competitions?.[0]?.competitors||[]).find(q=>String(q.team?.id)===String(id))?.team;const col=t?.color&&t.color!=='000000'&&t.color!=='ffffff'?'#'+t.color:null;return col},T={aa:a.abbr,ha:h.abbr,an:a.name||a.abbr,hn:h.name||h.abbr,al:a.logo,hl:h.logo,ac:'color-mix(in srgb,'+(tc(a.id)||'#7cc4ff')+' 70%,#fff 30%)',hc:'color-mix(in srgb,'+(tc(h.id)||'#ff8a3d')+' 70%,#fff 30%)'};
+  const rows=groups[mode][1].map(k=>compare(k,x,y,T)).join(''),sc=scorecard(groups[mode][1].map(k=>cmpData(k,x,y)),T),best=groups[1][1].filter(k=>['ortg','ts','efg'].includes(k[0])).map(k=>({k,x:x[k[0]],y:y[k[0]]})).filter(k=>k.x!==null&&k.y!==null&&k.x!==k.y).sort((a,b)=>Math.abs(b.x-b.y)-Math.abs(a.x-a.y))[0];
   el.innerHTML='<div class="sec-h ac-head"><div><div class="eyebrow">MATCH DNA</div><h3 class="h3">Σύγκριση ομάδων</h3></div><small class="muted">'+(active==='in'?'LIVE · ενημέρωση 30″':active==='post'?'Τελικό':'Πριν τον αγώνα')+(failed?' · παλιότερα δεδομένα':'')+'</small></div>'+
   '<div class="ix-mhead ac-match-head"><a href="#/team/'+E(a.id)+'"><img src="'+E(a.logo)+'" alt=""><b>'+E(a.abbr)+'</b></a><span class="lbl">VS</span><a href="#/team/'+E(h.id)+'"><img src="'+E(h.logo)+'" alt=""><b>'+E(h.abbr)+'</b></a></div>'+
   (best?'<div class="ac-observation"><b>'+E(best.x>best.y?a.abbr:h.abbr)+'</b> υπερέχει σε '+E(best.k[1])+' · '+F(Math.abs(best.x-best.y),1)+(best.k[3]?' π.μ.':'')+'</div>':'')+

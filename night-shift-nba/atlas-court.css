@@ -26,3 +26,34 @@
 .ac-form{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;align-items:end}.ac-form a{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;font-size:13px}.ac-form i{display:block;width:60%;border-radius:4px}.ac-form small{font-size:10px;color:var(--muted)}.ac-team-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:18px;font-size:13px}.ac-team-meta span{color:var(--muted)}
 .ac-tabs button:focus-visible,.ac-more summary:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
 @media(max-width:650px){.ac-core.stats-row{grid-template-columns:repeat(2,minmax(0,1fr))}.ac-core .st{padding:10px 12px}.ac-career-line{gap:4px 12px}.ac-grid.ac-extra{grid-template-columns:repeat(3,minmax(0,1fr))}.ac-extra .ac-tile{padding:9px}.ac-impact{grid-template-columns:1fr}.ac-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ac-form{grid-template-columns:repeat(5,minmax(0,1fr))}.ac-game-panel{padding:16px}.ac-match-head img{width:44px;height:44px}.ac-compare{gap:4px 6px}.ac-head{margin-bottom:12px}}
+/* Team comparison v2: σκορκάρτα, «πού έκρινε», tug-of-war μπάρες στο χρώμα της ομάδας */
+.ac-score{margin:6px 0 18px;padding:16px;border-radius:16px;background:linear-gradient(90deg,color-mix(in srgb,var(--ac) 10%,transparent),transparent 40%,transparent 60%,color-mix(in srgb,var(--hc) 10%,transparent)),var(--bg2);border:1px solid var(--line2)}
+.ac-score-top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px}
+.ac-sc-team{display:flex;align-items:center;gap:10px;opacity:.75}.ac-sc-team.lead{opacity:1}
+.ac-sc-team img{width:44px;height:44px;object-fit:contain}
+.ac-sc-team b{font-family:var(--display);font-size:42px;line-height:1}
+.ac-sc-team.a b{color:var(--ac)}.ac-sc-team.h b{color:var(--hc)}
+.ac-sc-bar{display:flex;gap:3px;height:10px;border-radius:10px;overflow:hidden;background:rgba(255,255,255,.06)}
+.ac-sc-bar .a{background:var(--ac)}.ac-sc-bar .h{background:var(--hc)}
+.ac-sc-mid p{margin:9px 0 0;text-align:center;font-size:13.5px;color:#cfd4dc}.ac-sc-mid p b{color:var(--text)}
+.ac-keys{margin-top:14px}.ac-keys>small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.ac-keys>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ac-key{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--tc) 9%,var(--card));border:1px solid color-mix(in srgb,var(--tc) 35%,transparent)}
+.ac-key img{width:30px;height:30px;object-fit:contain;flex:none}
+.ac-key b{display:block;font-size:13px;line-height:1.25}.ac-key small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.ac-compare.ac-v2{grid-template-columns:72px minmax(0,1fr) 72px;padding:10px 4px;gap:6px 12px;border-radius:10px;transition:background .15s}
+.ac-compare.ac-v2:hover{background:rgba(255,255,255,.03)}
+.ac-compare.ac-v2>span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12.5px;color:#c3c9d3;font-weight:600}
+.ac-edge{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.03em;color:var(--tc);background:color-mix(in srgb,var(--tc) 13%,transparent);padding:1px 7px;border-radius:6px}
+.ac-edge.ac-even{background:none;color:var(--dim);font-weight:600}
+.ac-compare.ac-v2 strong{font-size:16px;color:var(--muted);font-weight:700}
+.ac-compare.ac-v2.aw>strong:first-child{color:var(--ac);font-weight:900}
+.ac-compare.ac-v2.hw>strong:nth-child(3){color:var(--hc);font-weight:900}
+.ac-compare.ac-v2 .ac-win{background:none}
+.ac-tug{grid-column:1/-1;position:relative;display:flex;gap:2px;height:6px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.05)}
+.ac-tug i{display:block;height:100%;transition:width .4s ease}
+.ac-tug .a{background:color-mix(in srgb,var(--ac) 30%,transparent)}.ac-tug .h{background:color-mix(in srgb,var(--hc) 30%,transparent)}
+.ac-v2.aw .ac-tug .a{background:var(--ac)}.ac-v2.hw .ac-tug .h{background:var(--hc)}
+.ac-tug .n{background:rgba(255,255,255,.12)}
+.ac-tug>b{position:absolute;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:var(--bg)}
+@media(max-width:650px){.ac-keys>div{grid-template-columns:1fr}.ac-sc-team b{font-size:32px}.ac-sc-team img{width:34px;height:34px}.ac-compare.ac-v2{grid-template-columns:56px minmax(0,1fr) 56px}}
