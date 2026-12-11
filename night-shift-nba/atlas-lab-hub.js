@@ -74,4 +74,5 @@ function check(){
 }
 let p=false;new MutationObserver(()=>{if(p)return;p=true;requestAnimationFrame(()=>{p=false;check();});}).observe(document.body,{childList:true,subtree:true});
 window.addEventListener('hashchange',()=>setTimeout(check,30));
+window.AtlasLabCatalog={SHORTCUTS,GROUPS};
 })();

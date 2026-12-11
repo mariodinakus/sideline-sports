@@ -61,3 +61,20 @@ a.card,.card a,.ht-card{transition:transform .18s ease,border-color .18s ease,ba
 #view>.htabs+*{margin-top:28px}
 @media(max-width:760px){.htabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;border-radius:18px;width:auto;gap:8px;padding:6px}.htabs::-webkit-scrollbar{display:none}.htabs button{padding:8px 13px;font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){.htabs button{transition:none}.htabs button:hover{transform:none}}
+
+/* Εργαλεία: υπο-νησίδες και πλέγμα εργαλείων */
+.ht-sub{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.ht-sub button{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:12px;font-size:13px;font-weight:700;color:var(--muted);background:var(--card);border:1px solid var(--line2);transition:color .16s,background .16s,border-color .16s}
+.ht-sub button small{font-size:10.5px;color:var(--dim);background:rgba(255,255,255,.06);border-radius:6px;padding:1px 6px}
+.ht-sub button:hover{color:var(--text);border-color:rgba(255,255,255,.22)}
+.ht-sub button.on{color:var(--text);background:rgba(255,138,61,.12);border-color:rgba(255,138,61,.55)}
+.ht-sub button.on small{color:var(--hot2)}
+.ht-tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.ht-tools[hidden]{display:none}
+.ht-tool{position:relative;display:flex;flex-direction:column;gap:4px;padding:15px 16px;border-radius:14px;min-height:112px;background:linear-gradient(160deg,color-mix(in srgb,var(--tg) 14%,var(--card)),var(--card) 70%);border:1px solid color-mix(in srgb,var(--tg) 28%,var(--line2));transition:transform .16s,border-color .16s,box-shadow .16s}
+.ht-tool:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--tg) 65%,transparent);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.ht-tool i{font-style:normal;font-size:22px;line-height:1;margin-bottom:4px}
+.ht-tool b{font-size:14.5px;font-weight:800}
+.ht-tool small{font-size:12px;color:var(--muted);line-height:1.4}
+@media(max-width:760px){.ht-sub{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.ht-sub button{flex:none}.ht-tools{grid-template-columns:1fr 1fr}}
+#htools~#hteaser{display:none!important}
