@@ -109,6 +109,37 @@
       sub:'Μέσοι όροι ανά αγώνα, μόνο παίκτες που πληρούν το όριο συμμετοχής.',stats:null,
       art:`<div class="hs-leaders">${L.map(({x,k,l})=>`<a href="#/player/${x.id}"><img src="${E(x.headshot||HS(x.id))}" alt=""><strong>${N(x[k])}</strong><small>${l}</small><b>${E(x.name)}</b></a>`).join('')}</div>`,
       side:''})}
+    // 6 · Ρεκόρ σε κίνδυνο: ρυθμός των ηγετών έναντι των ιστορικών ρεκόρ
+    {const RECS=[
+      {k:'ppg',l:'Πόντοι / αγ.',v:50.4,who:'Wilt Chamberlain',yr:'1961–62',modern:{v:37.1,who:'Michael Jordan',yr:'1986–87'}},
+      {k:'rpg',l:'Ριμπάουντ / αγ.',v:27.2,who:'Wilt Chamberlain',yr:'1960–61',modern:{v:18.7,who:'Dennis Rodman',yr:'1991–92'}},
+      {k:'apg',l:'Ασίστ / αγ.',v:14.5,who:'John Stockton',yr:'1989–90'},
+      {k:'spg',l:'Κλεψίματα / αγ.',v:3.67,who:'Alvin Robertson',yr:'1985–86'},
+      {k:'bpg',l:'Τάπες / αγ.',v:5.56,who:'Mark Eaton',yr:'1984–85'},
+      {k:'fg3m',l:'Τρίποντα σεζόν',v:402,who:'Stephen Curry',yr:'2015–16',total:true}];
+      const tg=t=>(+t?.wins||0)+(+t?.losses||0);const tById={};T.forEach(t=>{tById[String(t.id)]=t});
+      const verdict=(need,cur)=>need<=cur?['on','Σε ρυθμό ρεκόρ']:need<=cur*1.06?['open','Ανοιχτό']:need<=cur*1.2?['hard','Δύσκολο']:['no','Απίθανο'];
+      const rows=[];
+      for(const R of RECS){const cand=P.filter(p=>Number.isFinite(+p[R.k])&&+p.games>=10).sort((a,b)=>(R.total?b[R.k]*b.games:b[R.k])-(R.total?a[R.k]*a.games:a[R.k]))[0];if(!cand)continue;
+        const team=tById[String(cand.teamId)];const played=tg(team)||cand.games;const share=Math.min(1,cand.games/Math.max(1,played));
+        const G=Math.min(82,Math.round(cand.games+(82-played)*share));const left=Math.max(1,G-cand.games);
+        const target=R.modern&&cand[R.k]<R.v*.8?R.modern:R;const cur=+cand[R.k];
+        let pace,need,v;
+        if(R.total){pace=cur*G;need=(target.v-cur*cand.games)/left;v=verdict(need,cur)}
+        else{pace=cur;need=(target.v*G-cur*cand.games)/left;v=verdict(need,cur)}
+        rows.push({R,target,p:cand,cur,pace,need,v,ratio:(R.total?pace:cur)/target.v,left})}
+      const best=T.slice().sort((a,b)=>(+b.winPct||0)-(+a.winPct||0))[0];
+      if(best&&tg(best)){const pace=(+best.winPct||0)*82,left=82-tg(best),need=(73-(+best.wins||0))/Math.max(1,left),v=need<=(+best.winPct||0)?['on','Σε ρυθμό ρεκόρ']:need<=(+best.winPct||0)*1.06?['open','Ανοιχτό']:need<=(+best.winPct||0)*1.15?['hard','Δύσκολο']:['no','Απίθανο'];
+        rows.push({R:{l:'Νίκες ομάδας',total:true,team:true},target:{v:73,who:'Golden State Warriors',yr:'2015–16'},t:best,cur:+best.winPct,pace,need:need*100,needPct:true,v,ratio:pace/73,left})}
+      if(rows.length){
+        const top=rows.slice().sort((a,b)=>b.ratio-a.ratio)[0];
+        const fmt=(x,R)=>R.total?Math.round(x):(+x).toFixed(R.k==='spg'||R.k==='bpg'?2:1);
+        out.push({k:'records',tab:'Ρεκόρ',ic:'⏳',color:top.p?C(top.p.teamId):C(top.t.id),href:top.p?`#/player/${top.p.id}`:`#/team/${top.t.id}`,
+          eyebrow:'Θα σπάσει κάποιο μεγάλο ρεκόρ;',title:'Ρεκόρ σε κίνδυνο',
+          sub:`Ρυθμός των φετινών ηγετών σε σχέση με τα ιστορικά ρεκόρ, και τι χρειάζονται στα ματς που απομένουν. Νωρίς στη σεζόν οι μέσοι όροι συνήθως πέφτουν.`,stats:null,
+          art:top.p?`<img class="hs-photo" src="${E(top.p.headshot||HS(top.p.id))}" alt="${E(top.p.name)}" loading="lazy">`:`<img class="hs-logo" src="${E(top.t.logo)}" alt="">`,
+          side:`<div class="hs-rec">${rows.map(r=>`<a href="${r.p?`#/player/${r.p.id}`:`#/team/${r.t.id}`}"><span class="hs-rec-l"><b>${E(r.R.l)}</b><small>${r.p?E(r.p.name):E(r.t.name)}</small></span><span class="hs-rec-n"><b>${r.R.team?Math.round(r.pace)+' νίκες':r.R.total?Math.round(r.pace):fmt(r.cur,r.R)}</b><small>${r.R.team||r.R.total?'ρυθμός':'τώρα'}</small></span><span class="hs-rec-bar"><i style="width:${Math.min(100,r.ratio*100).toFixed(0)}%"></i></span><span class="hs-rec-r"><b>${r.R.team?r.target.v:fmt(r.target.v,r.R)}</b><small>${E(r.target.who.split(' ').slice(-1)[0])} ${E(r.target.yr)}</small></span><em class="v-${r.v[0]}" title="${r.R.team?`Χρειάζεται ${r.need.toFixed(0)}% νίκες στα ${r.left} που μένουν`:`Χρειάζεται ${fmt(Math.max(0,r.need),{k:r.R.k})} ανά αγώνα στα ~${r.left} που μένουν`}">${r.v[1]}</em></a>`).join('')}</div>`})}}
+
     return out;
   };
 
