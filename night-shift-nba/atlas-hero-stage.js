@@ -97,7 +97,7 @@
 
   const render=(stage,list)=>{
     stage.innerHTML=`<div class="hs-top"><div class="hs-brand"><span class="eyebrow">NBA ATLAS · ΣΕΖΟΝ 2026–27</span></div><div class="hs-tabs" role="tablist" aria-label="Spotlight">${list.map((x,i)=>`<button type="button" role="tab" data-i="${i}"><span aria-hidden="true">${x.ic}</span>${x.tab}<i class="hs-prog"></i></button>`).join('')}</div></div>
-    <div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
+    <div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
       <div class="hs-txt"><span class="hs-eyebrow">${x.eyebrow}</span><h2 class="hs-title"><a href="${x.href}">${x.title}</a></h2><p class="hs-sub">${x.sub}</p>
       ${x.stats?`<div class="hs-stats">${x.stats.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`:''}
       ${x.side?`<div class="hs-side">${x.side}</div>`:''}<a class="hs-cta" href="${x.href}">Δες περισσότερα →</a></div>
