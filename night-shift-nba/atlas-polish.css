@@ -34,3 +34,18 @@ a.card,.card a,.ht-card{transition:transform .18s ease,border-color .18s ease,ba
 /* Πλωτά κουμπιά κάτω δεξιά: μικρότερα και πιο διακριτικά ώστε να μην πατάνε το περιεχόμενο */
 #cmdk-btn,.cmdk-fab,.fab,.floating-actions button{opacity:.8}
 @media (hover:hover){#cmdk-btn:hover,.cmdk-fab:hover,.fab:hover{opacity:1}}
+
+/* Τίτλοι ενοτήτων: πιο ήπιοι, ίδια απόσταση παντού */
+.h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:.015em}
+.sec{margin-top:44px}
+.sec-h{margin-bottom:16px}
+.ix-home-h{margin-bottom:16px}
+.ix-home-h h2,.ix-home-h .h2{font-size:clamp(26px,3.2vw,36px)}
+
+/* Κάρτες Discover: ίδιο ύψος ανά σειρά, καθαρό περίγραμμα, ήπιο hover */
+.ix-home [class*="card"]{border-color:var(--line2);transition:transform .18s ease,border-color .18s ease}
+.ix-home a[class*="card"]:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.22)}
+.ix-home [class*="grid"]{align-items:stretch}
+
+/* Αγαπημένα: λίγο μεγαλύτερες κάρτες, να διαβάζονται οι στατιστικές */
+.twins>*{min-width:200px}
