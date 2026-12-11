@@ -25,7 +25,7 @@
     let box=document.getElementById('htools');if(box)return box;
     box=document.createElement('section');box.className='sec htools';box.id='htools';box.dataset.htab='tools';
     const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const groups=[['scatter','✨','Έτοιμα scatter',cat.SHORTCUTS.map(([ic,t,p,h,c])=>({ic,t,p,h,c}))],...cat.GROUPS.map(([g,d,items],i)=>[ 'g'+i,items[0][1],g,items.map(([k,ic,t,p])=>({ic,t,p,h:'#/'+k}))])];
+    const groups=[['scatter','✨','Έτοιμα scatter',cat.SHORTCUTS.map(([ic,t,p,h,c])=>({ic,t,p,h,c}))],...cat.GROUPS.map(([g,d,items],i)=>[ 'g'+i,['⏱️','🔮','🧠','🎨','🏛️'][i]||items[0][1],g,items.map(([k,ic,t,p])=>({ic,t,p,h:'#/'+k}))])];
     const total=groups.reduce((n,g)=>n+g[3].length,0);
     box.innerHTML=`<div class="sec-h"><div><div class="eyebrow">Εργαλεία · ${total} εργαλεία & γραφήματα</div><h2 class="h2">Βάλε τα νούμερα να δουλέψουν</h2></div><a class="more" href="#/lab">Όλο το Atlas Lab →</a></div>
       <div class="ht-sub" role="tablist">${groups.map(([k,ic,l,it])=>`<button type="button" data-s="${k}"><span aria-hidden="true">${ic}</span>${E(l)}<small>${it.length}</small></button>`).join('')}</div>
@@ -75,7 +75,7 @@
         if(bar.scrollWidth>bar.clientWidth)bar.scrollTo({left:b.offsetLeft-bar.clientWidth/2+b.offsetWidth/2,behavior:'smooth'});
       });
     }
-    toolsBox();
+    if(toolsBox()){const old=document.getElementById('hteaser');if(old){old.dataset.htab='dup';old.classList.add('htab-dup')}}
     if(hero.nextElementSibling!==bar)hero.after(bar);
     const head=document.querySelector('header.nav');
     if(head)document.documentElement.style.setProperty('--htabs-top',(head.getBoundingClientRect().height+8)+'px');
