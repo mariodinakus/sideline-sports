@@ -76,8 +76,8 @@
       const u=cands[0];
       if(u){const rW=rank(u.W.id),rL=rank(u.L.id);const fw=u.tw.recent||'',fl=u.tl.recent||'';
         const team=(x,t)=>`<div class="hs-team"><img src="${E(x.logo)}" alt=""><b>${E(x.short||x.abbr)}</b><small>${E(x.record||'')}${rank(x.id)?` · #${rank(x.id)} Power`:''}</small><strong class="${x.winner?'w':''}">${E(x.score)}</strong></div>`;
-        const why=[u.pw!=null?`το μοντέλο του έδινε μόλις <b>${Math.round(u.pw*100)}%</b>`:'',rW&&rL?`ήταν <b>#${rW}</b> στο Power απέναντι στο <b>#${rL}</b>`:'',fw?`ερχόταν με <b>${E(fw)}</b> στα τελευταία 10${fl?` (ο αντίπαλος ${E(fl)})`:''}`:''].filter(Boolean).join(' · ');
-        out.push({k:'upset',hl:window.AtlasHighlights?window.AtlasHighlights.yt(u.g.away.name,u.g.home.name,u.g.date):null,tab:'Έκπληξη',ic:'😱',color:C(u.W.id),color2:C(u.L.id),href:`#/game/${E(u.g.id)}`,
+        const why=[rW&&rL?`ήταν <b>#${rW}</b> στο Power απέναντι στο <b>#${rL}</b>`:'',fw?`ερχόταν με <b>${E(fw)}</b> στα τελευταία 10${fl?` (ο αντίπαλος ${E(fl)})`:''}`:''].filter(Boolean).join(' · ');
+        out.push({k:'upset',gid:u.g.id,wid:u.W.id,lid:u.L.id,hl:window.AtlasHighlights?window.AtlasHighlights.yt(u.g.away.name,u.g.home.name,u.g.date):null,tab:'Έκπληξη',ic:'😱',color:C(u.W.id),color2:C(u.L.id),href:`#/game/${E(u.g.id)}`,
           eyebrow:'Η μεγάλη έκπληξη της νύχτας',title:`${E(u.W.short||u.W.abbr)} <em>νίκησε</em> ${E(u.L.short||u.L.abbr)}`,
           sub:`${E(u.W.name)}: ${why}.`,
           stats:[[u.pw!=null?Math.round(u.pw*100)+'%':'—','Πιθανότητα πριν το τζάμπολ'],[`${E(u.W.score)}–${E(u.L.score)}`,'Τελικό'],[rW?'#'+rW:'—','Θέση στο Power']],
@@ -112,11 +112,53 @@
     return out;
   };
 
+
+  /* «Γιατί ήρθε η έκπληξη»: λόγοι από το box score του ματς */
+  const explain=async(slide,P)=>{
+    const ul=slide.querySelector('.hs-why');if(!ul)return;
+    const d=await get('data?type=game&id='+slide.dataset.gid);
+    const W=slide.dataset.w,L=slide.dataset.l;
+    const stats=id=>{const t=(d?.teamStats||[]).find(x=>String(x.team?.id)===String(id));const m={};(t?.statistics||[]).forEach(x=>{m[x.name]=x.value});return m};
+    const w=stats(W),l=stats(L);if(!Object.keys(w).length){ul.remove();return}
+    const comp=d?.header?.competitions?.[0]||{};const tm=id=>(comp.competitors||[]).find(c=>String(c.team?.id)===String(id))?.team||{};
+    const wn=tm(W).shortDisplayName||tm(W).abbreviation||'',ln=tm(L).shortDisplayName||tm(L).abbreviation||'';
+    const n=v=>{const x=parseFloat(v);return Number.isFinite(x)?x:null};
+    const pr=v=>{const m=String(v||'').match(/(\d+)-(\d+)/);return m?[+m[1],+m[2]]:null};
+    const R=[];
+    const add=(score,icon,html)=>R.push({score,icon,html});
+    // σουτ
+    const t3w=n(w.threePointFieldGoalPct),t3l=n(l.threePointFieldGoalPct);if(t3w!=null&&t3l!=null&&t3w-t3l>=6){const a=pr(w['threePointFieldGoalsMade-threePointFieldGoalsAttempted']);add((t3w-t3l)/2,'🎯',`Οι ${E(wn)} σούταραν <b>${t3w}%</b> τρίποντα${a?` (${a[0]}/${a[1]})`:''}, έναντι ${t3l}% των ${E(ln)}`)}
+    const fgw=n(w.fieldGoalPct),fgl=n(l.fieldGoalPct);if(fgw!=null&&fgl!=null&&fgw-fgl>=5&&!(t3w-t3l>=6))add((fgw-fgl)/2,'🏹',`Καλύτερο σουτ: <b>${fgw}%</b> εντός πεδιάς έναντι ${fgl}%`);
+    // βολές
+    const ftw=pr(w['freeThrowsMade-freeThrowsAttempted']),ftl=pr(l['freeThrowsMade-freeThrowsAttempted']);
+    if(ftw&&ftl){const missL=ftl[1]-ftl[0],missW=ftw[1]-ftw[0];if(missL-missW>=5)add((missL-missW)*.9,'🧊',`Βολές: ${E(wn)} ${ftw[0]}/${ftw[1]}, ενώ οι ${E(ln)} έχασαν <b>${missL}</b> (${ftl[0]}/${ftl[1]})`);else if(ftw[0]-ftl[0]>=7)add((ftw[0]-ftl[0])*.7,'🧊',`Περισσότερες βολές: <b>${ftw[0]}</b> εύστοχες έναντι ${ftl[0]}`)}
+    // ρακέτα, ριμπάουντ, λάθη, αιφνιδιασμοί
+    const dpa=(n(w.pointsInPaint)??0)-(n(l.pointsInPaint)??0);if(dpa>=8)add(dpa*.55,'💪',`Κυριάρχησαν στη ρακέτα: <b>${n(w.pointsInPaint)}–${n(l.pointsInPaint)}</b> πόντοι`);
+    const dr=(n(w.totalRebounds)??0)-(n(l.totalRebounds)??0);if(dr>=6)add(dr*.7,'🙌',`Κέρδισαν τα ριμπάουντ <b>${n(w.totalRebounds)}–${n(l.totalRebounds)}</b>${(n(w.offensiveRebounds)??0)-(n(l.offensiveRebounds)??0)>=4?` (${n(w.offensiveRebounds)} επιθετικά)`:''}`);
+    const dt=(n(l.totalTurnovers??l.turnovers)??0)-(n(w.totalTurnovers??w.turnovers)??0);if(dt>=4)add(dt*.9,'🧤',`Οι ${E(ln)} έκαναν <b>${n(l.totalTurnovers??l.turnovers)}</b> λάθη (έναντι ${n(w.totalTurnovers??w.turnovers)})`);
+    const dpt=(n(w.turnoverPoints)??0)-(n(l.turnoverPoints)??0);if(dpt>=7&&!(dt>=4))add(dpt*.5,'🧤',`<b>${n(w.turnoverPoints)}</b> πόντοι από λάθη του αντιπάλου (έναντι ${n(l.turnoverPoints)})`);
+    const dfb=(n(w.fastBreakPoints)??0)-(n(l.fastBreakPoints)??0);if(dfb>=7)add(dfb*.45,'⚡',`Έτρεξαν στον αιφνιδιασμό: <b>${n(w.fastBreakPoints)}–${n(l.fastBreakPoints)}</b>`);
+    // σκόρερ πάνω από τον μέσο όρο του
+    const ppg={};(P||[]).forEach(p=>{ppg[String(p.id)]=p.ppg});
+    const lw=(d?.leaders||[]).find(t=>String(t.team?.id)===String(W));const top=(lw?.leaders||[]).find(x=>x.name==='points')?.leaders?.[0];
+    if(top){const pts=n(top.displayValue)??n(top.value),avg=ppg[String(top.athlete?.id)];const name=top.athlete?.displayName||'';
+      if(pts!=null&&avg!=null&&pts-avg>=6)add((pts-avg)*.8,'🔥',`Ο <b>${E(name)}</b> έβαλε <b>${pts}</b> πόντους (μ.ό. σεζόν ${avg.toFixed(1)})`);
+      else if(pts!=null&&pts>=28)add(pts/5,'🔥',`Ο <b>${E(name)}</b> έβαλε <b>${pts}</b> πόντους`)}
+    // απουσίες του ηττημένου (με βάση τη λίστα τραυματιών που δίνει το ESPN για το ματς)
+    const gd=new Date(comp.date||0);const out=((d?.injuries||[]).find(t=>String(t.team?.id)===String(L))?.list||[]).filter(i=>/out/i.test(i.status)&&(!i.returnDate||new Date(i.returnDate)>gd));
+    if(out.length){const names=out.slice(0,3).map(i=>E(i.name)).join(', ');add(3+out.length*1.5,'🩹',`Οι ${E(ln)} έπαιξαν χωρίς ${names}${out.length>3?` και άλλους ${out.length-3}`:''}`)}
+    // θρίλερ
+    const lc=n(w.leadChanges);const sw=n(comp.competitors?.find(c=>String(c.team?.id)===W)?.score),sl=n(comp.competitors?.find(c=>String(c.team?.id)===L)?.score);
+    if(sw!=null&&sl!=null&&sw-sl<=5)add(2.5,'⏱️',`Κρίθηκε στις λεπτομέρειες: διαφορά ${sw-sl}${lc!=null&&lc>=8?`, ${lc} αλλαγές προβαδίσματος`:''}`);
+    const top3=R.sort((a,b)=>b.score-a.score).slice(0,4);
+    if(!top3.length){ul.remove();return}
+    ul.innerHTML='<li class="hs-why-h">Γιατί ήρθε η έκπληξη</li>'+top3.map(r=>`<li><i aria-hidden="true">${r.icon}</i><span>${r.html}</span></li>`).join('');
+  };
   const render=(stage,L)=>{list=L;
-    stage.innerHTML=`<div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}" style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
+    stage.innerHTML=`<div class="hs-slides">${list.map((x,i)=>`<article class="hs-slide hs-s-${x.k}" data-i="${i}"${x.gid?` data-gid="${x.gid}" data-w="${x.wid}" data-l="${x.lid}"`:''} style="--sc:${x.color};--sc2:${x.color2||x.color}" role="tabpanel">
       <div class="hs-txt"><span class="hs-eyebrow">${x.eyebrow}</span><h2 class="hs-title"><a href="${x.href}">${x.title}</a></h2><p class="hs-sub">${x.sub}</p>
       ${x.stats?`<div class="hs-stats">${x.stats.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`:''}
-      ${x.side?`<div class="hs-side">${x.side}</div>`:''}<div class="hs-ctas"><a class="hs-cta" href="${x.href}">Δες περισσότερα →</a>${x.hl?`<a class="hs-cta hs-hl" href="${x.hl}" target="_blank" rel="noopener">▶ Highlights</a>`:''}</div></div>
+      ${x.k==='upset'?'<ul class="hs-why" aria-label="Γιατί ήρθε η έκπληξη"><li class="ix-skel" style="height:18px;width:70%"></li></ul>':''}${x.side?`<div class="hs-side">${x.side}</div>`:''}<div class="hs-ctas"><a class="hs-cta" href="${x.href}">Δες περισσότερα →</a>${x.hl?`<a class="hs-cta hs-hl" href="${x.hl}" target="_blank" rel="noopener">▶ Highlights</a>`:''}</div></div>
       <div class="hs-art">${x.art}</div></article>`).join('')}</div>
     <div class="hs-ctrl"><div class="hs-dots" role="tablist" aria-label="Spotlight">${list.map((x,i)=>`<button type="button" role="tab" data-i="${i}" aria-label="${x.tab}" title="${x.tab}"><i class="hs-prog"></i></button>`).join('')}</div><span class="hs-now"></span><div class="hs-arrows"><button type="button" data-d="-1" aria-label="Προηγούμενο">‹</button><button type="button" data-d="1" aria-label="Επόμενο">›</button></div></div>`;
     const tabs=stage.querySelector('.hs-dots');
@@ -127,6 +169,7 @@
     stage.addEventListener('mouseenter',()=>{paused=true;stage.classList.add('paused')});
     stage.addEventListener('mouseleave',()=>{paused=false;stage.classList.remove('paused')});
     show(stage,Math.min(idx,list.length-1),false);
+    const up=stage.querySelector('.hs-s-upset');if(up)explain(up,data?.p?.players).catch(()=>up.querySelector('.hs-why')?.remove());
   };
   let list=[];
   const show=(stage,i,user)=>{
