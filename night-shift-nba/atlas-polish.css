@@ -161,3 +161,12 @@ a.card,.card a,.ht-card{transition:transform .18s ease,border-color .18s ease,ba
 .hl-clip .hl-play{width:40px;height:40px;font-size:14px}
 .hl-clip b{font-size:13px;font-weight:700;line-height:1.35}
 @media(max-width:700px){.hl-main{grid-template-columns:1fr}.hl-grid{grid-template-columns:1fr 1fr}}
+
+/* Σελίδα παίκτη: φωτογραφία μεγαλύτερη, πάνω πάνω και «κολλημένη» καθώς κατεβαίνεις */
+@media(min-width:901px){
+.phero{grid-template-columns:440px 1fr}
+.phero .bg{background:radial-gradient(560px 420px at 20% 28%,var(--tc,#ff5a1f),transparent 70%)}
+.phero .art{align-items:flex-start;padding-top:26px}
+.phero .art img.hs{position:sticky;top:130px;width:116%;max-width:none;margin:0 -8%;filter:drop-shadow(0 24px 36px rgba(0,0,0,.55));-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.phero .art img.logo-big{position:sticky;top:160px;margin:40px auto 0}
+}
