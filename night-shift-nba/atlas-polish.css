@@ -182,3 +182,14 @@ a.card,.card a,.ht-card{transition:transform .18s ease,border-color .18s ease,ba
 .role-hero{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:-4px}
 .role-hero .role-chip{font-size:13px;padding:5px 12px}
 .role-hero small{color:var(--muted);font-size:12.5px}
+
+/* Σεζόν προς σεζόν: κορυφαίες σεζόν */
+tr.top-season td{font-weight:800!important;color:var(--text)}
+tr.top-season.t0 td{background:rgba(255,138,61,.09)}
+tr.top-season.t1 td,tr.top-season.t2 td{background:rgba(255,138,61,.045)}
+tr.top-season td:first-child{box-shadow:inset 3px 0 0 var(--hot2)}
+.ts-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;font-size:10px;font-weight:800;letter-spacing:.04em;color:#111;background:var(--hot2);vertical-align:1px}
+.ts-tag.dim{color:var(--hot2);background:rgba(255,138,61,.15)}
+td.cb{text-decoration:underline;text-decoration-color:var(--hot2);text-decoration-thickness:2px;text-underline-offset:4px;font-weight:800!important;color:var(--text)!important}
+.ts-legend{float:right;font-size:11px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted)}.ts-legend b{color:var(--text)}
+@media(max-width:700px){.ts-legend{float:none;display:block;margin-top:4px}}
