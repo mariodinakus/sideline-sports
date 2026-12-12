@@ -18,7 +18,8 @@
     b.title=lang==='en'?'Ελληνικά':'English';b.setAttribute('aria-label',b.title);
     b.innerHTML=lang==='en'?'<span>ΕΛ</span>':'<span>EN</span>';
     b.addEventListener('click',()=>{try{localStorage.setItem(KEY,lang==='en'?'el':'en')}catch(e){}
-      const u=new URL(location.href);u.searchParams.delete('lang');location.replace(u.toString())});
+      const u=new URL(location.href);
+      if(u.searchParams.has('lang')){u.searchParams.delete('lang');location.replace(u.toString())}else location.reload()});
     tools.prepend(b);
   };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addToggle);else addToggle();
