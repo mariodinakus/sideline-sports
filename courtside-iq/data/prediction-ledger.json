@@ -55007,9 +55007,1943 @@
         "totalLow": 205.02610370368154,
         "totalHigh": 253.9284892134262
       }
+    },
+    {
+      "id": "2026:401910117",
+      "season": 2026,
+      "tip": "2026-12-17T00:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "homeCode": "BOS",
+      "awayCode": "WSH",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        1.7111219756557503,
+        -0.36895113786403727,
+        0.1987959316770187,
+        -1.0751400621118015
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 20.53,
+          "total": 220.78,
+          "homeWinProb": 0.9565,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 12.49,
+          "total": 220.78,
+          "homeWinProb": 0.851,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 19.61,
+          "total": 220.78,
+          "homeWinProb": 0.9489,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 9.46,
+          "total": 220.78,
+          "homeWinProb": 0.7847,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 11.52,
+          "total": 220.78,
+          "homeWinProb": 0.8314,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 16.58,
+          "total": 220.16,
+          "homeWinProb": 0.9165,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 13.27,
+          "total": 220.78,
+          "homeWinProb": 0.8656,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 22.03,
+          "total": 220.78,
+          "homeWinProb": 0.9668,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 11.55,
+          "total": 220.78,
+          "homeWinProb": 0.8321,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 109,
+          "last10": 10.2,
+          "last5": 15.8,
+          "ewma": 15.465741712959828,
+          "avgPoints": 112.3,
+          "avgAgainst": 102.1,
+          "restDays": 1.9791666666666667
+        },
+        "formA": {
+          "games": 108,
+          "last10": -6.5,
+          "last5": -7.4,
+          "ewma": -11.109166298645716,
+          "avgPoints": 105.9,
+          "avgAgainst": 112.4,
+          "restDays": 1.9791666666666667
+        },
+        "rosterH": null,
+        "rosterA": {
+          "current": 18,
+          "retained": 18,
+          "share": 1,
+          "source": "Roster-overlap proxy; not minutes-weighted"
+        },
+        "restGapDays": 0,
+        "outH": 0,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 114.1796206513423,
+        "awayPts": 102.37793576403996,
+        "margin": 11.801684887302343,
+        "total": 216.55755641538227,
+        "rawMargin": 15.128761032320167,
+        "rawTotal": 220.71022685050553,
+        "homeWinProb": 0.7973074559665425,
+        "marginLow": -6.375820312697655,
+        "marginHigh": 29.979190087302342,
+        "totalLow": 192.10636366050994,
+        "totalHigh": 241.0087491702546
+      }
+    },
+    {
+      "id": "2026:401910118",
+      "season": 2026,
+      "tip": "2026-12-17T00:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Charlotte Hornets",
+      "away": "LA Clippers",
+      "homeCode": "CHA",
+      "awayCode": "LAC",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.34458701385223023,
+        -0.5389589683242139,
+        -0.1852631493506485,
+        -0.2727667792207801
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 4.14,
+          "total": 216.53,
+          "homeWinProb": 0.6348,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 3.19,
+          "total": 216.53,
+          "homeWinProb": 0.6047,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 3.72,
+          "total": 216.53,
+          "homeWinProb": 0.6217,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 4.43,
+          "total": 216.53,
+          "homeWinProb": 0.644,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 4.5,
+          "total": 216.53,
+          "homeWinProb": 0.6461,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 5.9,
+          "total": 215.44,
+          "homeWinProb": 0.6885,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 3.5,
+          "total": 216.53,
+          "homeWinProb": 0.6146,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 4.82,
+          "total": 216.53,
+          "homeWinProb": 0.6559,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 2.67,
+          "total": 216.53,
+          "homeWinProb": 0.5882,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 106,
+          "last10": -1.8,
+          "last5": -1.2,
+          "ewma": 1.4453107393734583,
+          "avgPoints": 106.3,
+          "avgAgainst": 108.1,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 106,
+          "last10": -5.5,
+          "last5": -2.4,
+          "ewma": -4.967138845124994,
+          "avgPoints": 105.7,
+          "avgAgainst": 111.2,
+          "restDays": 3
+        },
+        "rosterH": {
+          "current": 18,
+          "retained": 18,
+          "share": 1,
+          "source": "Roster-overlap proxy; not minutes-weighted"
+        },
+        "rosterA": null,
+        "restGapDays": -1,
+        "outH": 1,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 107.62051318883445,
+        "awayPts": 104.83208373498275,
+        "margin": 2.7884294538517076,
+        "total": 212.4525969238172,
+        "rawMargin": 4.0952741508773505,
+        "rawTotal": 216.4073343016952,
+        "homeWinProb": 0.5779256937114874,
+        "marginLow": -15.389075746148292,
+        "marginHigh": 20.965934653851708,
+        "totalLow": 188.00140416894487,
+        "totalHigh": 236.90378967868952
+      }
+    },
+    {
+      "id": "2026:401910119",
+      "season": 2026,
+      "tip": "2026-12-17T00:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns",
+      "homeCode": "DET",
+      "awayCode": "PHX",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.7918339098633483,
+        -0.4224926021341639,
+        0.08834698412698369,
+        -0.3813393650793649
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 9.5,
+          "total": 219.44,
+          "homeWinProb": 0.7858,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 6.18,
+          "total": 219.44,
+          "homeWinProb": 0.6968,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 9.21,
+          "total": 219.44,
+          "homeWinProb": 0.7786,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 5.82,
+          "total": 219.44,
+          "homeWinProb": 0.686,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 5.85,
+          "total": 219.44,
+          "homeWinProb": 0.687,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 3.23,
+          "total": 218.59,
+          "homeWinProb": 0.6062,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 6.5,
+          "total": 219.44,
+          "homeWinProb": 0.706,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 9.03,
+          "total": 219.44,
+          "homeWinProb": 0.7741,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 6.01,
+          "total": 219.44,
+          "homeWinProb": 0.6918,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": 2.4,
+          "last5": -1,
+          "ewma": -0.3761696244771492,
+          "avgPoints": 105.1,
+          "avgAgainst": 102.7,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 107,
+          "last10": -3.8,
+          "last5": -1.8,
+          "ewma": -1.757967190384901,
+          "avgPoints": 110.8,
+          "avgAgainst": 114.6,
+          "restDays": 1.9166666666666667
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.08333333333333326,
+        "outH": 5,
+        "outA": 4,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 110.11612272765113,
+        "awayPts": 105.13838074505036,
+        "margin": 4.977741982600767,
+        "total": 215.2545034727015,
+        "rawMargin": 6.775299280941079,
+        "rawTotal": 219.34434326278983,
+        "homeWinProb": 0.6371834926753093,
+        "marginLow": -13.199763217399232,
+        "marginHigh": 23.155247182600768,
+        "totalLow": 190.80331071782916,
+        "totalHigh": 239.7056962275738
+      }
+    },
+    {
+      "id": "2026:401910120",
+      "season": 2026,
+      "tip": "2026-12-17T00:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Indiana Pacers",
+      "away": "Golden State Warriors",
+      "homeCode": "IND",
+      "awayCode": "GS",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.08056198700779049,
+        -0.008883234598494027,
+        -0.07406126984127022,
+        0.20933031746031666
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -0.97,
+          "total": 229.78,
+          "homeWinProb": 0.4679,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 0.28,
+          "total": 229.78,
+          "homeWinProb": 0.5092,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -1.51,
+          "total": 229.78,
+          "homeWinProb": 0.4501,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -0.82,
+          "total": 229.78,
+          "homeWinProb": 0.4729,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 4.23,
+          "total": 229.78,
+          "homeWinProb": 0.6377,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 5.41,
+          "total": 229.62,
+          "homeWinProb": 0.6739,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -0.88,
+          "total": 229.78,
+          "homeWinProb": 0.4709,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -0.61,
+          "total": 229.78,
+          "homeWinProb": 0.4798,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 0.23,
+          "total": 229.78,
+          "homeWinProb": 0.5077,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": 3,
+          "last5": 13.2,
+          "ewma": 8.61938380660659,
+          "avgPoints": 116,
+          "avgAgainst": 113,
+          "restDays": 3.0833333333333335
+        },
+        "formA": {
+          "games": 108,
+          "last10": -0.2,
+          "last5": 5.2,
+          "ewma": 3.1291556470919946,
+          "avgPoints": 113.1,
+          "avgAgainst": 113.3,
+          "restDays": 1.9583333333333333
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 1.1250000000000002,
+        "outH": 3,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 112.57172598359807,
+        "awayPts": 112.62121631714575,
+        "margin": -0.04949033354768839,
+        "total": 225.19294230074382,
+        "rawMargin": 0.6212629042138715,
+        "rawTotal": 229.76199402593693,
+        "homeWinProb": 0.49860801788317055,
+        "marginLow": -18.226995533547687,
+        "marginHigh": 18.12801486645231,
+        "totalLow": 200.7417495458715,
+        "totalHigh": 249.64413505561615
+      }
+    },
+    {
+      "id": "2026:401910121",
+      "season": 2026,
+      "tip": "2026-12-17T00:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "homeCode": "ORL",
+      "awayCode": "CLE",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.2909938421350553,
+        -0.01740800694086374,
+        -0.3351086118326115,
+        -0.36897888888888886
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 3.49,
+          "total": 229.56,
+          "homeWinProb": 0.6145,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 2.77,
+          "total": 229.56,
+          "homeWinProb": 0.5911,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 3.01,
+          "total": 229.56,
+          "homeWinProb": 0.5989,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 5.43,
+          "total": 229.56,
+          "homeWinProb": 0.6747,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 11.79,
+          "total": 229.56,
+          "homeWinProb": 0.837,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 18.43,
+          "total": 227.13,
+          "homeWinProb": 0.9377,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 3.81,
+          "total": 229.56,
+          "homeWinProb": 0.6245,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 0.87,
+          "total": 229.56,
+          "homeWinProb": 0.5287,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 5.18,
+          "total": 229.56,
+          "homeWinProb": 0.667,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 106,
+          "last10": 6.2,
+          "last5": 13.2,
+          "ewma": 13.923830274464466,
+          "avgPoints": 109.3,
+          "avgAgainst": 103.1,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 107,
+          "last10": -11,
+          "last5": -15.6,
+          "ewma": -16.130895872472404,
+          "avgPoints": 110.1,
+          "avgAgainst": 121.1,
+          "restDays": 3.9583333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -1.9583333333333335,
+        "outH": 5,
+        "outA": 1,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 114.60233841498358,
+        "awayPts": 110.13701527756304,
+        "margin": 4.465323137420543,
+        "total": 224.73935369254662,
+        "rawMargin": 6.148026854474898,
+        "rawTotal": 229.2865342689168,
+        "homeWinProb": 0.6235485268142209,
+        "marginLow": -13.712182062579455,
+        "marginHigh": 22.642828337420543,
+        "totalLow": 200.2881609376743,
+        "totalHigh": 249.19054644741894
+      }
+    },
+    {
+      "id": "2026:401910122",
+      "season": 2026,
+      "tip": "2026-12-17T00:30:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Brooklyn Nets",
+      "away": "Dallas Mavericks",
+      "homeCode": "BKN",
+      "awayCode": "DAL",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.2277469700433746,
+        -0.17672153391706957,
+        -0.34188843722943674,
+        0.0640383766233766
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -2.73,
+          "total": 225.58,
+          "homeWinProb": 0.4099,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": -0.68,
+          "total": 225.58,
+          "homeWinProb": 0.4773,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -3,
+          "total": 225.58,
+          "homeWinProb": 0.4012,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -2.06,
+          "total": 225.58,
+          "homeWinProb": 0.4319,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": -2.04,
+          "total": 225.58,
+          "homeWinProb": 0.4326,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": -1.38,
+          "total": 225.49,
+          "homeWinProb": 0.4543,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -0.56,
+          "total": 225.58,
+          "homeWinProb": 0.4815,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -2.22,
+          "total": 225.58,
+          "homeWinProb": 0.4266,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -1.64,
+          "total": 225.58,
+          "homeWinProb": 0.4455,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": -1.7,
+          "last5": 6.4,
+          "ewma": 1.3873436500469416,
+          "avgPoints": 111,
+          "avgAgainst": 112.7,
+          "restDays": 2.0208333333333335
+        },
+        "formA": {
+          "games": 107,
+          "last10": 6.7,
+          "last5": 2,
+          "ewma": 8.701120838542051,
+          "avgPoints": 114.2,
+          "avgAgainst": 107.5,
+          "restDays": 1.9791666666666667
+        },
+        "rosterH": {
+          "current": 18,
+          "retained": 18,
+          "share": 1,
+          "source": "Roster-overlap proxy; not minutes-weighted"
+        },
+        "rosterA": null,
+        "restGapDays": 0.04166666666666674,
+        "outH": 2,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 109.5823461741001,
+        "awayPts": 111.6113113700683,
+        "margin": -2.0289651959682113,
+        "total": 221.1936575441684,
+        "rawMargin": -1.8018915362568386,
+        "rawTotal": 225.5698716395895,
+        "homeWinProb": 0.44312688223388635,
+        "marginLow": -20.20647039596821,
+        "marginHigh": 16.148540004031787,
+        "totalLow": 196.74246478929606,
+        "totalHigh": 245.6448502990407
+      }
+    },
+    {
+      "id": "2026:401910123",
+      "season": 2026,
+      "tip": "2026-12-17T00:30:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Toronto Raptors",
+      "away": "San Antonio Spurs",
+      "homeCode": "TOR",
+      "awayCode": "SA",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.39531136527133626,
+        -0.21819031689453822,
+        -0.3421645169082126,
+        0.21813449620427963
+      ],
+      "pick": "AWAY",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -4.74,
+          "total": 224.55,
+          "homeWinProb": 0.3463,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": -1.89,
+          "total": 224.55,
+          "homeWinProb": 0.4373,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -4.67,
+          "total": 224.55,
+          "homeWinProb": 0.3485,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -5.66,
+          "total": 224.55,
+          "homeWinProb": 0.3187,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 0.34,
+          "total": 224.55,
+          "homeWinProb": 0.5113,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": -0.79,
+          "total": 225.23,
+          "homeWinProb": 0.4737,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -4.37,
+          "total": 224.55,
+          "homeWinProb": 0.3579,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -3.56,
+          "total": 224.55,
+          "homeWinProb": 0.3832,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -3.98,
+          "total": 224.55,
+          "homeWinProb": 0.3701,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": 1.9,
+          "last5": -2.2,
+          "ewma": -1.6441421002155576,
+          "avgPoints": 113.7,
+          "avgAgainst": 111.8,
+          "restDays": 2.0208333333333335
+        },
+        "formA": {
+          "games": 110,
+          "last10": 5.9,
+          "last5": 6.2,
+          "ewma": 4.5662018317842765,
+          "avgPoints": 113.7,
+          "avgAgainst": 107.8,
+          "restDays": 3.0208333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -1,
+        "outH": 2,
+        "outA": 5,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 108.54412956866528,
+        "awayPts": 111.74957565317351,
+        "margin": -3.2054460845082127,
+        "total": 220.2937052218388,
+        "rawMargin": -3.242068900120226,
+        "rawTotal": 224.62652538976815,
+        "homeWinProb": 0.4106045338704495,
+        "marginLow": -21.382951284508213,
+        "marginHigh": 14.972059115491787,
+        "totalLow": 195.84251246696647,
+        "totalHigh": 244.74489797671112
+      }
+    },
+    {
+      "id": "2026:401910124",
+      "season": 2026,
+      "tip": "2026-12-17T01:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Chicago Bulls",
+      "away": "Utah Jazz",
+      "homeCode": "CHI",
+      "awayCode": "UTAH",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.3697906458286499,
+        0.4686365262413301,
+        0.12494862546436991,
+        0.029195958291117968
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 4.44,
+          "total": 241.72,
+          "homeWinProb": 0.6442,
+          "why": "Blended points for and against",
+          "weight": 0.138
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 3.25,
+          "total": 241.72,
+          "homeWinProb": 0.6068,
+          "why": "Smoothed net points per game",
+          "weight": 0.145
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 3.74,
+          "total": 241.72,
+          "homeWinProb": 0.6224,
+          "why": "Pythagorean expectation",
+          "weight": 0.14
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 5.72,
+          "total": 241.72,
+          "homeWinProb": 0.6831,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.148
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 2.72,
+          "total": 241.72,
+          "homeWinProb": 0.5895,
+          "why": "Past ten real results",
+          "weight": 0.146
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 2.22,
+          "total": 238.54,
+          "homeWinProb": 0.5735,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.145
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 4.45,
+          "total": 241.72,
+          "homeWinProb": 0.6446,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.138
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 108,
+          "last10": -1.4,
+          "last5": -6.2,
+          "ewma": -2.2664181977854065,
+          "avgPoints": 114.1,
+          "avgAgainst": 115.5,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 109,
+          "last10": -1.8,
+          "last5": 0.2,
+          "ewma": -1.744916510615678,
+          "avgPoints": 114.4,
+          "avgAgainst": 116.2,
+          "restDays": 1.9583333333333333
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.04166666666666674,
+        "outH": 2,
+        "outA": 2,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": false,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 119.34816650435145,
+        "awayPts": 116.81276339582264,
+        "margin": 2.5354031085288042,
+        "total": 236.1609299001741,
+        "rawMargin": 3.7855344699826228,
+        "rawTotal": 241.25883637334812,
+        "homeWinProb": 0.5709333514928165,
+        "marginLow": -15.642102091471195,
+        "marginHigh": 20.712908308528803,
+        "totalLow": 211.70973714530177,
+        "totalHigh": 260.61212265504645
+      }
+    },
+    {
+      "id": "2026:401910125",
+      "season": 2026,
+      "tip": "2026-12-17T01:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Memphis Grizzlies",
+      "away": "Miami Heat",
+      "homeCode": "MEM",
+      "awayCode": "MIA",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.18538493608693093,
+        0.35619719780308967,
+        -0.3017643895643352,
+        -0.2429498345153667
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 2.22,
+          "total": 238.9,
+          "homeWinProb": 0.5735,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 2.04,
+          "total": 238.9,
+          "homeWinProb": 0.5675,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 1.74,
+          "total": 238.9,
+          "homeWinProb": 0.5578,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 2.3,
+          "total": 238.9,
+          "homeWinProb": 0.5758,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 1.91,
+          "total": 238.9,
+          "homeWinProb": 0.5631,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 1.72,
+          "total": 235.76,
+          "homeWinProb": 0.5571,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -1.53,
+          "total": 238.9,
+          "homeWinProb": 0.4492,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 0.22,
+          "total": 238.9,
+          "homeWinProb": 0.5075,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -0.61,
+          "total": 238.9,
+          "homeWinProb": 0.4798,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 110,
+          "last10": 4.2,
+          "last5": 5.4,
+          "ewma": 6.377198398830957,
+          "avgPoints": 109.1,
+          "avgAgainst": 104.9,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 108,
+          "last10": 5.3,
+          "last5": 7.4,
+          "ewma": 7.8429249530331155,
+          "avgPoints": 116.7,
+          "avgAgainst": 111.4,
+          "restDays": 2
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0,
+        "outH": 5,
+        "outA": 0,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 116.9636728773749,
+        "awayPts": 116.60981477472237,
+        "margin": 0.35385810265254036,
+        "total": 233.57348765209727,
+        "rawMargin": 1.1150178756916886,
+        "rawTotal": 238.54663275901183,
+        "homeWinProb": 0.5099517052264093,
+        "marginLow": -17.823647097347457,
+        "marginHigh": 18.53136330265254,
+        "totalLow": 209.12229489722495,
+        "totalHigh": 258.0246804069696
+      }
+    },
+    {
+      "id": "2026:401910126",
+      "season": 2026,
+      "tip": "2026-12-17T01:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "New Orleans Pelicans",
+      "away": "New York Knicks",
+      "homeCode": "NO",
+      "awayCode": "NY",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.5537475695910897,
+        -0.11527948996079203,
+        0.17025555338971848,
+        0.8618609336593092
+      ],
+      "pick": "AWAY",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -6.64,
+          "total": 227.12,
+          "homeWinProb": 0.2899,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": -2.92,
+          "total": 227.12,
+          "homeWinProb": 0.4038,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -7.26,
+          "total": 227.12,
+          "homeWinProb": 0.2725,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -2.61,
+          "total": 227.12,
+          "homeWinProb": 0.4139,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 1.47,
+          "total": 227.12,
+          "homeWinProb": 0.5489,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 1.93,
+          "total": 225.99,
+          "homeWinProb": 0.564,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": -4.07,
+          "total": 227.12,
+          "homeWinProb": 0.3673,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -6.16,
+          "total": 227.12,
+          "homeWinProb": 0.3037,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -3.18,
+          "total": 227.12,
+          "homeWinProb": 0.3956,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 109,
+          "last10": -2.9,
+          "last5": -1.6,
+          "ewma": -1.2616017551820213,
+          "avgPoints": 112,
+          "avgAgainst": 114.9,
+          "restDays": 1.9166666666666667
+        },
+        "formA": {
+          "games": 109,
+          "last10": -1,
+          "last5": -0.6,
+          "ewma": -0.1924950001364288,
+          "avgPoints": 110.4,
+          "avgAgainst": 111.4,
+          "restDays": 1.9791666666666667
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -0.0625,
+        "outH": 2,
+        "outA": 3,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 109.68427861198315,
+        "awayPts": 112.86688388702002,
+        "margin": -3.182605275036891,
+        "total": 222.55116249900317,
+        "rawMargin": -3.214108550663351,
+        "rawTotal": 226.99283280817943,
+        "homeWinProb": 0.4112308750089751,
+        "marginLow": -21.36011047503689,
+        "marginHigh": 14.994899924963107,
+        "totalLow": 198.09996974413085,
+        "totalHigh": 247.0023552538755
+      }
+    },
+    {
+      "id": "2026:401910127",
+      "season": 2026,
+      "tip": "2026-12-17T01:00:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "homeCode": "OKC",
+      "awayCode": "SAC",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        1.7060659369978524,
+        -0.17264173999220475,
+        0.5254857893217897,
+        -0.7319379105339091
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 20.47,
+          "total": 225.68,
+          "homeWinProb": 0.956,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 12.36,
+          "total": 225.68,
+          "homeWinProb": 0.8485,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 18.98,
+          "total": 225.68,
+          "homeWinProb": 0.9431,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 10.56,
+          "total": 225.68,
+          "homeWinProb": 0.8106,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 7.68,
+          "total": 225.68,
+          "homeWinProb": 0.739,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 9.32,
+          "total": 224.1,
+          "homeWinProb": 0.7813,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 12.27,
+          "total": 225.68,
+          "homeWinProb": 0.8467,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 19.05,
+          "total": 225.68,
+          "homeWinProb": 0.9438,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 9.32,
+          "total": 225.68,
+          "homeWinProb": 0.7813,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": -0.3,
+          "last5": 4.2,
+          "ewma": 3.389346627226948,
+          "avgPoints": 114.8,
+          "avgAgainst": 115.1,
+          "restDays": 3.1875
+        },
+        "formA": {
+          "games": 106,
+          "last10": -9.9,
+          "last5": -9,
+          "ewma": -9.473683891394575,
+          "avgPoints": 104.3,
+          "avgAgainst": 114.2,
+          "restDays": 2.9583333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.22916666666666652,
+        "outH": 4,
+        "outA": 1,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 115.69048015000116,
+        "awayPts": 105.43861006984396,
+        "margin": 10.251870080157206,
+        "total": 221.12909021984512,
+        "rawMargin": 13.231570669797046,
+        "rawTotal": 225.50219100612696,
+        "homeWinProb": 0.7650916434549654,
+        "marginLow": -7.925635119842793,
+        "marginHigh": 28.429375280157203,
+        "totalLow": 196.6778974649728,
+        "totalHigh": 245.58028297471745
+      }
+    },
+    {
+      "id": "2026:401910128",
+      "season": 2026,
+      "tip": "2026-12-17T01:30:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "homeCode": "HOU",
+      "awayCode": "MIL",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        1.5526779943232707,
+        -0.07607208841767488,
+        0.45997026562706467,
+        -0.6577137689969602
+      ],
+      "pick": "HOME",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 18.63,
+          "total": 228.1,
+          "homeWinProb": 0.9397,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 11.26,
+          "total": 228.1,
+          "homeWinProb": 0.826,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 17.57,
+          "total": 228.1,
+          "homeWinProb": 0.9284,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 12.74,
+          "total": 228.1,
+          "homeWinProb": 0.8558,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 10.65,
+          "total": 228.1,
+          "homeWinProb": 0.8127,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 11.66,
+          "total": 228.29,
+          "homeWinProb": 0.8345,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 11.29,
+          "total": 228.1,
+          "homeWinProb": 0.8267,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 19.63,
+          "total": 228.1,
+          "homeWinProb": 0.949,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 9.9,
+          "total": 228.1,
+          "homeWinProb": 0.7953,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 108,
+          "last10": 7.4,
+          "last5": 3.2,
+          "ewma": 3.225319773993029,
+          "avgPoints": 117.8,
+          "avgAgainst": 110.4,
+          "restDays": 2
+        },
+        "formA": {
+          "games": 110,
+          "last10": -7.7,
+          "last5": -15,
+          "ewma": -14.064607635769413,
+          "avgPoints": 111.1,
+          "avgAgainst": 118.8,
+          "restDays": 2.0208333333333335
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -0.02083333333333348,
+        "outH": 0,
+        "outA": 2,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 117.10052254835728,
+        "awayPts": 106.52727596950945,
+        "margin": 10.57324657884782,
+        "total": 223.62779851786672,
+        "rawMargin": 13.62498051028011,
+        "rawTotal": 228.12138209419993,
+        "homeWinProb": 0.7719955986094226,
+        "marginLow": -7.604258621152178,
+        "marginHigh": 28.75075177884782,
+        "totalLow": 199.1766057629944,
+        "totalHigh": 248.07899127273905
+      }
+    },
+    {
+      "id": "2026:401910129",
+      "season": 2026,
+      "tip": "2026-12-17T02:30:00.000Z",
+      "lockedAt": "2026-12-16T01:29:44.547Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "homeCode": "MIN",
+      "awayCode": "LAL",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.4734596251396894,
+        -0.04423146641118365,
+        0.002398649105032291,
+        -0.1846023809523822
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 5.68,
+          "total": 228.89,
+          "homeWinProb": 0.6821,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 3.97,
+          "total": 228.89,
+          "homeWinProb": 0.6295,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 5.01,
+          "total": 228.89,
+          "homeWinProb": 0.6619,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 2.18,
+          "total": 228.89,
+          "homeWinProb": 0.5722,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": 5.15,
+          "total": 228.89,
+          "homeWinProb": 0.666,
+          "why": "Past ten real results",
+          "weight": 0.114
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 3.42,
+          "total": 228.44,
+          "homeWinProb": 0.6123,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 1.46,
+          "total": 228.89,
+          "homeWinProb": 0.5485,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 4.69,
+          "total": 228.89,
+          "homeWinProb": 0.6522,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 1.3,
+          "total": 228.89,
+          "homeWinProb": 0.5431,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 110,
+          "last10": 7.1,
+          "last5": 3.2,
+          "ewma": 5.216805605102236,
+          "avgPoints": 117.8,
+          "avgAgainst": 110.7,
+          "restDays": 2.0208333333333335
+        },
+        "formA": {
+          "games": 107,
+          "last10": 2.2,
+          "last5": 2.4,
+          "ewma": 3.474455977451853,
+          "avgPoints": 109.2,
+          "avgAgainst": 107,
+          "restDays": 1.9791666666666667
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": 0.04166666666666674,
+        "outH": 3,
+        "outA": 1,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 113.36057159052753,
+        "awayPts": 110.95217613031441,
+        "margin": 2.408395460213105,
+        "total": 224.31274772084194,
+        "rawMargin": 3.6300593220872877,
+        "rawTotal": 228.83935819794755,
+        "homeWinProb": 0.5674149628330798,
+        "marginLow": -15.769109739786893,
+        "marginHigh": 20.585900660213102,
+        "totalLow": 199.86155496596962,
+        "totalHigh": 248.76394047571426
+      }
     }
   ],
-  "updatedAt": "2026-12-15T05:34:48.246Z",
+  "updatedAt": "2026-12-16T01:29:44.547Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 367,
@@ -55054,1314 +56988,8 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-15T05:34:48.246Z",
+    "updatedAt": "2026-12-16T01:29:44.547Z",
     "homeGames": {
-      "CLE": [
-        {
-          "date": "2025-10-22T23:00Z",
-          "final": true,
-          "for": 111,
-          "against": 119
-        },
-        {
-          "date": "2025-10-24T23:30Z",
-          "final": true,
-          "for": 131,
-          "against": 124
-        },
-        {
-          "date": "2025-10-26T22:00Z",
-          "final": true,
-          "for": 118,
-          "against": 113
-        },
-        {
-          "date": "2025-10-27T23:00Z",
-          "final": true,
-          "for": 116,
-          "against": 95
-        },
-        {
-          "date": "2025-10-29T23:00Z",
-          "final": true,
-          "for": 105,
-          "against": 125
-        },
-        {
-          "date": "2025-10-31T23:30Z",
-          "final": true,
-          "for": 101,
-          "against": 112
-        },
-        {
-          "date": "2025-11-02T23:00Z",
-          "final": true,
-          "for": 117,
-          "against": 109
-        },
-        {
-          "date": "2025-11-06T00:00Z",
-          "final": true,
-          "for": 132,
-          "against": 121
-        },
-        {
-          "date": "2025-11-08T00:00Z",
-          "final": true,
-          "for": 148,
-          "against": 115
-        },
-        {
-          "date": "2025-11-09T01:00Z",
-          "final": true,
-          "for": 128,
-          "against": 122
-        },
-        {
-          "date": "2025-11-11T00:30Z",
-          "final": true,
-          "for": 138,
-          "against": 140
-        },
-        {
-          "date": "2025-11-13T00:30Z",
-          "final": true,
-          "for": 130,
-          "against": 116
-        },
-        {
-          "date": "2025-11-14T00:00Z",
-          "final": true,
-          "for": 113,
-          "against": 126
-        },
-        {
-          "date": "2025-11-15T22:00Z",
-          "final": true,
-          "for": 108,
-          "against": 100
-        },
-        {
-          "date": "2025-11-18T00:00Z",
-          "final": true,
-          "for": 118,
-          "against": 106
-        },
-        {
-          "date": "2025-11-20T00:00Z",
-          "final": true,
-          "for": 104,
-          "against": 114
-        },
-        {
-          "date": "2025-11-22T00:00Z",
-          "final": true,
-          "for": 120,
-          "against": 109
-        },
-        {
-          "date": "2025-11-23T23:00Z",
-          "final": true,
-          "for": 120,
-          "against": 105
-        },
-        {
-          "date": "2025-11-25T00:00Z",
-          "final": true,
-          "for": 99,
-          "against": 110
-        },
-        {
-          "date": "2025-11-29T00:30Z",
-          "final": true,
-          "for": 123,
-          "against": 130
-        },
-        {
-          "date": "2025-11-30T23:00Z",
-          "final": true,
-          "for": 115,
-          "against": 117
-        },
-        {
-          "date": "2025-12-02T00:00Z",
-          "final": true,
-          "for": 135,
-          "against": 119
-        },
-        {
-          "date": "2025-12-04T00:00Z",
-          "final": true,
-          "for": 110,
-          "against": 122
-        },
-        {
-          "date": "2025-12-06T00:30Z",
-          "final": true,
-          "for": 130,
-          "against": 117
-        },
-        {
-          "date": "2025-12-07T00:30Z",
-          "final": true,
-          "for": 94,
-          "against": 99
-        },
-        {
-          "date": "2025-12-13T00:00Z",
-          "final": true,
-          "for": 130,
-          "against": 126
-        },
-        {
-          "date": "2025-12-14T20:30Z",
-          "final": true,
-          "for": 111,
-          "against": 119
-        },
-        {
-          "date": "2025-12-18T01:00Z",
-          "final": true,
-          "for": 111,
-          "against": 127
-        },
-        {
-          "date": "2025-12-20T00:30Z",
-          "final": true,
-          "for": 125,
-          "against": 136
-        },
-        {
-          "date": "2025-12-23T00:00Z",
-          "final": true,
-          "for": 139,
-          "against": 132
-        },
-        {
-          "date": "2025-12-24T00:30Z",
-          "final": true,
-          "for": 141,
-          "against": 118
-        },
-        {
-          "date": "2025-12-25T17:00Z",
-          "final": true,
-          "for": 124,
-          "against": 126
-        },
-        {
-          "date": "2025-12-28T01:00Z",
-          "final": true,
-          "for": 100,
-          "against": 117
-        },
-        {
-          "date": "2025-12-30T01:00Z",
-          "final": true,
-          "for": 113,
-          "against": 101
-        },
-        {
-          "date": "2025-12-31T20:30Z",
-          "final": true,
-          "for": 129,
-          "against": 113
-        },
-        {
-          "date": "2026-01-03T00:30Z",
-          "final": true,
-          "for": 113,
-          "against": 108
-        },
-        {
-          "date": "2026-01-04T19:00Z",
-          "final": true,
-          "for": 110,
-          "against": 114
-        },
-        {
-          "date": "2026-01-07T00:00Z",
-          "final": true,
-          "for": 120,
-          "against": 116
-        },
-        {
-          "date": "2026-01-09T01:00Z",
-          "final": true,
-          "for": 122,
-          "against": 131
-        },
-        {
-          "date": "2026-01-10T18:00Z",
-          "final": true,
-          "for": 146,
-          "against": 134
-        },
-        {
-          "date": "2026-01-13T00:00Z",
-          "final": true,
-          "for": 112,
-          "against": 123
-        },
-        {
-          "date": "2026-01-15T00:00Z",
-          "final": true,
-          "for": 133,
-          "against": 107
-        },
-        {
-          "date": "2026-01-17T00:00Z",
-          "final": true,
-          "for": 117,
-          "against": 115
-        },
-        {
-          "date": "2026-01-19T19:30Z",
-          "final": true,
-          "for": 104,
-          "against": 136
-        },
-        {
-          "date": "2026-01-22T00:00Z",
-          "final": true,
-          "for": 94,
-          "against": 87
-        },
-        {
-          "date": "2026-01-24T00:30Z",
-          "final": true,
-          "for": 123,
-          "against": 118
-        },
-        {
-          "date": "2026-01-25T00:00Z",
-          "final": true,
-          "for": 119,
-          "against": 105
-        },
-        {
-          "date": "2026-01-27T00:00Z",
-          "final": true,
-          "for": 114,
-          "against": 98
-        },
-        {
-          "date": "2026-01-29T00:00Z",
-          "final": true,
-          "for": 129,
-          "against": 99
-        },
-        {
-          "date": "2026-01-31T02:00Z",
-          "final": true,
-          "for": 113,
-          "against": 126
-        },
-        {
-          "date": "2026-02-02T02:00Z",
-          "final": true,
-          "for": 130,
-          "against": 111
-        },
-        {
-          "date": "2026-02-05T03:30Z",
-          "final": true,
-          "for": 124,
-          "against": 91
-        },
-        {
-          "date": "2026-02-08T03:00Z",
-          "final": true,
-          "for": 132,
-          "against": 126
-        },
-        {
-          "date": "2026-02-10T02:00Z",
-          "final": true,
-          "for": 119,
-          "against": 117
-        },
-        {
-          "date": "2026-02-12T00:00Z",
-          "final": true,
-          "for": 138,
-          "against": 113
-        },
-        {
-          "date": "2026-02-20T00:00Z",
-          "final": true,
-          "for": 112,
-          "against": 84
-        },
-        {
-          "date": "2026-02-21T00:00Z",
-          "final": true,
-          "for": 118,
-          "against": 113
-        },
-        {
-          "date": "2026-02-22T18:00Z",
-          "final": true,
-          "for": 113,
-          "against": 121
-        },
-        {
-          "date": "2026-02-25T00:30Z",
-          "final": true,
-          "for": 109,
-          "against": 94
-        },
-        {
-          "date": "2026-02-26T01:00Z",
-          "final": true,
-          "for": 116,
-          "against": 118
-        },
-        {
-          "date": "2026-02-28T00:00Z",
-          "final": true,
-          "for": 119,
-          "against": 122
-        },
-        {
-          "date": "2026-03-01T20:30Z",
-          "final": true,
-          "for": 106,
-          "against": 102
-        },
-        {
-          "date": "2026-03-04T00:00Z",
-          "final": true,
-          "for": 113,
-          "against": 109
-        },
-        {
-          "date": "2026-03-08T17:00Z",
-          "final": true,
-          "for": 98,
-          "against": 109
-        },
-        {
-          "date": "2026-03-09T23:00Z",
-          "final": true,
-          "for": 115,
-          "against": 101
-        },
-        {
-          "date": "2026-03-11T23:30Z",
-          "final": true,
-          "for": 122,
-          "against": 128
-        },
-        {
-          "date": "2026-03-13T23:30Z",
-          "final": true,
-          "for": 138,
-          "against": 105
-        },
-        {
-          "date": "2026-03-15T19:30Z",
-          "final": true,
-          "for": 120,
-          "against": 130
-        },
-        {
-          "date": "2026-03-18T00:00Z",
-          "final": true,
-          "for": 123,
-          "against": 116
-        },
-        {
-          "date": "2026-03-20T00:00Z",
-          "final": true,
-          "for": 115,
-          "against": 110
-        },
-        {
-          "date": "2026-03-21T23:00Z",
-          "final": true,
-          "for": 111,
-          "against": 106
-        },
-        {
-          "date": "2026-03-25T00:00Z",
-          "final": true,
-          "for": 136,
-          "against": 131
-        },
-        {
-          "date": "2026-03-25T23:30Z",
-          "final": true,
-          "for": 103,
-          "against": 120
-        },
-        {
-          "date": "2026-03-27T23:30Z",
-          "final": true,
-          "for": 149,
-          "against": 128
-        },
-        {
-          "date": "2026-03-31T01:00Z",
-          "final": true,
-          "for": 122,
-          "against": 113
-        },
-        {
-          "date": "2026-04-01T02:30Z",
-          "final": true,
-          "for": 113,
-          "against": 127
-        },
-        {
-          "date": "2026-04-03T02:00Z",
-          "final": true,
-          "for": 118,
-          "against": 111
-        },
-        {
-          "date": "2026-04-05T22:00Z",
-          "final": true,
-          "for": 117,
-          "against": 108
-        },
-        {
-          "date": "2026-04-07T00:00Z",
-          "final": true,
-          "for": 142,
-          "against": 126
-        },
-        {
-          "date": "2026-04-08T23:00Z",
-          "final": true,
-          "for": 122,
-          "against": 116
-        },
-        {
-          "date": "2026-04-10T23:00Z",
-          "final": true,
-          "for": 102,
-          "against": 124
-        },
-        {
-          "date": "2026-04-12T22:00Z",
-          "final": true,
-          "for": 130,
-          "against": 117
-        },
-        {
-          "date": "2026-10-22T23:00Z",
-          "final": true,
-          "for": 106,
-          "against": 114
-        },
-        {
-          "date": "2026-10-24T23:30Z",
-          "final": true,
-          "for": 125,
-          "against": 121
-        },
-        {
-          "date": "2026-10-26T23:00Z",
-          "final": true,
-          "for": 127,
-          "against": 125
-        },
-        {
-          "date": "2026-10-28T23:00Z",
-          "final": true,
-          "for": 121,
-          "against": 111
-        },
-        {
-          "date": "2026-10-30T00:00Z",
-          "final": true,
-          "for": 111,
-          "against": 114
-        },
-        {
-          "date": "2026-11-01T00:00Z",
-          "final": true,
-          "for": 136,
-          "against": 111
-        },
-        {
-          "date": "2026-11-03T00:00Z",
-          "final": true,
-          "for": 112,
-          "against": 117
-        },
-        {
-          "date": "2026-11-05T01:00Z",
-          "final": true,
-          "for": 116,
-          "against": 124
-        },
-        {
-          "date": "2026-11-07T00:30Z",
-          "final": true,
-          "for": 119,
-          "against": 95
-        },
-        {
-          "date": "2026-11-08T01:00Z",
-          "final": true,
-          "for": 97,
-          "against": 109
-        },
-        {
-          "date": "2026-11-10T00:00Z",
-          "final": true,
-          "for": 112,
-          "against": 124
-        },
-        {
-          "date": "2026-11-12T00:00Z",
-          "final": true,
-          "for": 115,
-          "against": 107
-        },
-        {
-          "date": "2026-11-14T01:00Z",
-          "final": true,
-          "for": 121,
-          "against": 133
-        },
-        {
-          "date": "2026-11-15T00:30Z",
-          "final": true,
-          "for": 127,
-          "against": 117
-        },
-        {
-          "date": "2026-11-17T00:00Z",
-          "final": true,
-          "for": 126,
-          "against": 115
-        },
-        {
-          "date": "2026-11-19T00:00Z",
-          "final": true,
-          "for": 121,
-          "against": 124
-        },
-        {
-          "date": "2026-11-21T00:30Z",
-          "final": true,
-          "for": 128,
-          "against": 119
-        },
-        {
-          "date": "2026-11-24T01:00Z",
-          "final": true,
-          "for": 108,
-          "against": 122
-        },
-        {
-          "date": "2026-11-26T00:30Z",
-          "final": true,
-          "for": 102,
-          "against": 121
-        },
-        {
-          "date": "2026-11-29T20:30Z",
-          "final": true,
-          "for": 119,
-          "against": 124
-        },
-        {
-          "date": "2026-12-02T00:00Z",
-          "final": true,
-          "for": 107,
-          "against": 124
-        },
-        {
-          "date": "2026-12-04T01:00Z",
-          "final": true,
-          "for": 116,
-          "against": 104
-        },
-        {
-          "date": "2026-12-06T23:00Z",
-          "final": true,
-          "for": 105,
-          "against": 118
-        },
-        {
-          "date": "2026-12-11T00:30Z",
-          "final": true,
-          "for": 89,
-          "against": 139
-        },
-        {
-          "date": "2026-12-13T01:00Z",
-          "final": true,
-          "for": 106,
-          "against": 116
-        }
-      ],
-      "SAS": [
-        {
-          "date": "2025-10-23T01:47Z",
-          "final": true,
-          "for": 125,
-          "against": 92
-        },
-        {
-          "date": "2025-10-25T00:00Z",
-          "final": true,
-          "for": 120,
-          "against": 116
-        },
-        {
-          "date": "2025-10-26T18:00Z",
-          "final": true,
-          "for": 118,
-          "against": 107
-        },
-        {
-          "date": "2025-10-28T00:00Z",
-          "final": true,
-          "for": 121,
-          "against": 103
-        },
-        {
-          "date": "2025-10-31T00:30Z",
-          "final": true,
-          "for": 107,
-          "against": 101
-        },
-        {
-          "date": "2025-11-03T01:00Z",
-          "final": true,
-          "for": 118,
-          "against": 130
-        },
-        {
-          "date": "2025-11-06T03:00Z",
-          "final": true,
-          "for": 116,
-          "against": 118
-        },
-        {
-          "date": "2025-11-08T00:30Z",
-          "final": true,
-          "for": 121,
-          "against": 110
-        },
-        {
-          "date": "2025-11-09T01:00Z",
-          "final": true,
-          "for": 126,
-          "against": 119
-        },
-        {
-          "date": "2025-11-11T01:00Z",
-          "final": true,
-          "for": 121,
-          "against": 117
-        },
-        {
-          "date": "2025-11-13T01:00Z",
-          "final": true,
-          "for": 120,
-          "against": 125
-        },
-        {
-          "date": "2025-11-15T02:30Z",
-          "final": true,
-          "for": 108,
-          "against": 109
-        },
-        {
-          "date": "2025-11-16T21:00Z",
-          "final": true,
-          "for": 123,
-          "against": 110
-        },
-        {
-          "date": "2025-11-19T01:00Z",
-          "final": true,
-          "for": 111,
-          "against": 101
-        },
-        {
-          "date": "2025-11-21T01:00Z",
-          "final": true,
-          "for": 135,
-          "against": 126
-        },
-        {
-          "date": "2025-11-24T01:00Z",
-          "final": true,
-          "for": 102,
-          "against": 111
-        },
-        {
-          "date": "2025-11-27T03:00Z",
-          "final": true,
-          "for": 115,
-          "against": 102
-        },
-        {
-          "date": "2025-11-29T02:30Z",
-          "final": true,
-          "for": 139,
-          "against": 136
-        },
-        {
-          "date": "2025-12-01T00:00Z",
-          "final": true,
-          "for": 112,
-          "against": 125
-        },
-        {
-          "date": "2025-12-03T01:00Z",
-          "final": true,
-          "for": 126,
-          "against": 119
-        },
-        {
-          "date": "2025-12-04T00:00Z",
-          "final": true,
-          "for": 114,
-          "against": 112
-        },
-        {
-          "date": "2025-12-06T00:30Z",
-          "final": true,
-          "for": 117,
-          "against": 130
-        },
-        {
-          "date": "2025-12-09T01:00Z",
-          "final": true,
-          "for": 135,
-          "against": 132
-        },
-        {
-          "date": "2025-12-11T03:00Z",
-          "final": true,
-          "for": 132,
-          "against": 119
-        },
-        {
-          "date": "2025-12-14T02:00Z",
-          "final": true,
-          "for": 111,
-          "against": 109
-        },
-        {
-          "date": "2025-12-17T01:30Z",
-          "final": true,
-          "for": 113,
-          "against": 124
-        },
-        {
-          "date": "2025-12-19T01:00Z",
-          "final": true,
-          "for": 119,
-          "against": 94
-        },
-        {
-          "date": "2025-12-20T00:30Z",
-          "final": true,
-          "for": 126,
-          "against": 98
-        },
-        {
-          "date": "2025-12-22T00:00Z",
-          "final": true,
-          "for": 124,
-          "against": 113
-        },
-        {
-          "date": "2025-12-24T01:30Z",
-          "final": true,
-          "for": 130,
-          "against": 110
-        },
-        {
-          "date": "2025-12-25T19:30Z",
-          "final": true,
-          "for": 117,
-          "against": 102
-        },
-        {
-          "date": "2025-12-28T01:00Z",
-          "final": true,
-          "for": 114,
-          "against": 127
-        },
-        {
-          "date": "2025-12-30T01:00Z",
-          "final": true,
-          "for": 101,
-          "against": 113
-        },
-        {
-          "date": "2026-01-01T00:00Z",
-          "final": true,
-          "for": 134,
-          "against": 132
-        },
-        {
-          "date": "2026-01-03T00:00Z",
-          "final": true,
-          "for": 123,
-          "against": 113
-        },
-        {
-          "date": "2026-01-04T01:00Z",
-          "final": true,
-          "for": 110,
-          "against": 115
-        },
-        {
-          "date": "2026-01-07T01:00Z",
-          "final": true,
-          "for": 105,
-          "against": 106
-        },
-        {
-          "date": "2026-01-08T02:30Z",
-          "final": true,
-          "for": 107,
-          "against": 91
-        },
-        {
-          "date": "2026-01-11T01:00Z",
-          "final": true,
-          "for": 100,
-          "against": 95
-        },
-        {
-          "date": "2026-01-12T00:00Z",
-          "final": true,
-          "for": 103,
-          "against": 104
-        },
-        {
-          "date": "2026-01-14T01:00Z",
-          "final": true,
-          "for": 98,
-          "against": 119
-        },
-        {
-          "date": "2026-01-16T01:00Z",
-          "final": true,
-          "for": 119,
-          "against": 101
-        },
-        {
-          "date": "2026-01-18T01:00Z",
-          "final": true,
-          "for": 126,
-          "against": 123
-        },
-        {
-          "date": "2026-01-19T22:00Z",
-          "final": true,
-          "for": 123,
-          "against": 110
-        },
-        {
-          "date": "2026-01-21T01:00Z",
-          "final": true,
-          "for": 106,
-          "against": 111
-        },
-        {
-          "date": "2026-01-23T02:00Z",
-          "final": true,
-          "for": 126,
-          "against": 109
-        },
-        {
-          "date": "2026-01-26T00:00Z",
-          "final": true,
-          "for": 95,
-          "against": 104
-        },
-        {
-          "date": "2026-01-29T02:42Z",
-          "final": true,
-          "for": 111,
-          "against": 99
-        },
-        {
-          "date": "2026-01-31T17:00Z",
-          "final": true,
-          "for": 106,
-          "against": 111
-        },
-        {
-          "date": "2026-02-02T02:00Z",
-          "final": true,
-          "for": 112,
-          "against": 103
-        },
-        {
-          "date": "2026-02-05T02:30Z",
-          "final": true,
-          "for": 116,
-          "against": 106
-        },
-        {
-          "date": "2026-02-06T01:30Z",
-          "final": true,
-          "for": 135,
-          "against": 123
-        },
-        {
-          "date": "2026-02-07T23:00Z",
-          "final": true,
-          "for": 138,
-          "against": 125
-        },
-        {
-          "date": "2026-02-11T03:30Z",
-          "final": true,
-          "for": 136,
-          "against": 108
-        },
-        {
-          "date": "2026-02-12T03:00Z",
-          "final": true,
-          "for": 126,
-          "against": 113
-        },
-        {
-          "date": "2026-02-20T01:30Z",
-          "final": true,
-          "for": 121,
-          "against": 94
-        },
-        {
-          "date": "2026-02-22T01:00Z",
-          "final": true,
-          "for": 139,
-          "against": 122
-        },
-        {
-          "date": "2026-02-24T00:00Z",
-          "final": true,
-          "for": 114,
-          "against": 103
-        },
-        {
-          "date": "2026-02-26T00:30Z",
-          "final": true,
-          "for": 110,
-          "against": 107
-        },
-        {
-          "date": "2026-02-27T00:30Z",
-          "final": true,
-          "for": 126,
-          "against": 110
-        },
-        {
-          "date": "2026-03-01T18:00Z",
-          "final": true,
-          "for": 89,
-          "against": 114
-        },
-        {
-          "date": "2026-03-04T01:00Z",
-          "final": true,
-          "for": 131,
-          "against": 91
-        },
-        {
-          "date": "2026-03-06T01:00Z",
-          "final": true,
-          "for": 121,
-          "against": 106
-        },
-        {
-          "date": "2026-03-07T02:30Z",
-          "final": true,
-          "for": 116,
-          "against": 112
-        },
-        {
-          "date": "2026-03-09T00:00Z",
-          "final": true,
-          "for": 145,
-          "against": 120
-        },
-        {
-          "date": "2026-03-11T00:00Z",
-          "final": true,
-          "for": 125,
-          "against": 116
-        },
-        {
-          "date": "2026-03-13T01:00Z",
-          "final": true,
-          "for": 131,
-          "against": 136
-        },
-        {
-          "date": "2026-03-14T19:30Z",
-          "final": true,
-          "for": 115,
-          "against": 102
-        },
-        {
-          "date": "2026-03-17T02:00Z",
-          "final": true,
-          "for": 119,
-          "against": 115
-        },
-        {
-          "date": "2026-03-18T02:00Z",
-          "final": true,
-          "for": 132,
-          "against": 104
-        },
-        {
-          "date": "2026-03-20T00:00Z",
-          "final": true,
-          "for": 101,
-          "against": 100
-        },
-        {
-          "date": "2026-03-22T00:00Z",
-          "final": true,
-          "for": 134,
-          "against": 119
-        },
-        {
-          "date": "2026-03-23T23:00Z",
-          "final": true,
-          "for": 136,
-          "against": 111
-        },
-        {
-          "date": "2026-03-26T00:00Z",
-          "final": true,
-          "for": 123,
-          "against": 98
-        },
-        {
-          "date": "2026-03-28T19:00Z",
-          "final": true,
-          "for": 127,
-          "against": 95
-        },
-        {
-          "date": "2026-03-31T00:00Z",
-          "final": true,
-          "for": 129,
-          "against": 114
-        },
-        {
-          "date": "2026-04-02T02:00Z",
-          "final": true,
-          "for": 127,
-          "against": 113
-        },
-        {
-          "date": "2026-04-03T02:30Z",
-          "final": true,
-          "for": 118,
-          "against": 99
-        },
-        {
-          "date": "2026-04-04T19:00Z",
-          "final": true,
-          "for": 134,
-          "against": 136
-        },
-        {
-          "date": "2026-04-07T00:00Z",
-          "final": true,
-          "for": 115,
-          "against": 102
-        },
-        {
-          "date": "2026-04-09T01:30Z",
-          "final": true,
-          "for": 112,
-          "against": 101
-        },
-        {
-          "date": "2026-04-11T00:00Z",
-          "final": true,
-          "for": 139,
-          "against": 120
-        },
-        {
-          "date": "2026-04-13T00:30Z",
-          "final": true,
-          "for": 118,
-          "against": 128
-        },
-        {
-          "date": "2026-10-21T01:50Z",
-          "final": true,
-          "for": 104,
-          "against": 116
-        },
-        {
-          "date": "2026-10-24T01:30Z",
-          "final": true,
-          "for": 110,
-          "against": 114
-        },
-        {
-          "date": "2026-10-25T00:00Z",
-          "final": true,
-          "for": 122,
-          "against": 106
-        },
-        {
-          "date": "2026-10-28T00:00Z",
-          "final": true,
-          "for": 130,
-          "against": 103
-        },
-        {
-          "date": "2026-10-29T01:00Z",
-          "final": true,
-          "for": 117,
-          "against": 111
-        },
-        {
-          "date": "2026-11-01T00:00Z",
-          "final": true,
-          "for": 121,
-          "against": 111
-        },
-        {
-          "date": "2026-11-03T01:30Z",
-          "final": true,
-          "for": 119,
-          "against": 97
-        },
-        {
-          "date": "2026-11-05T02:30Z",
-          "final": true,
-          "for": 112,
-          "against": 111
-        },
-        {
-          "date": "2026-11-07T03:00Z",
-          "final": true,
-          "for": 124,
-          "against": 109
-        },
-        {
-          "date": "2026-11-08T03:00Z",
-          "final": true,
-          "for": 125,
-          "against": 103
-        },
-        {
-          "date": "2026-11-10T02:00Z",
-          "final": true,
-          "for": 122,
-          "against": 96
-        },
-        {
-          "date": "2026-11-12T01:00Z",
-          "final": true,
-          "for": 124,
-          "against": 119
-        },
-        {
-          "date": "2026-11-14T02:30Z",
-          "final": true,
-          "for": 123,
-          "against": 85
-        },
-        {
-          "date": "2026-11-15T22:00Z",
-          "final": true,
-          "for": 110,
-          "against": 102
-        },
-        {
-          "date": "2026-11-18T01:00Z",
-          "final": true,
-          "for": 93,
-          "against": 105
-        },
-        {
-          "date": "2026-11-20T01:00Z",
-          "final": true,
-          "for": 124,
-          "against": 112
-        },
-        {
-          "date": "2026-11-22T01:00Z",
-          "final": true,
-          "for": 114,
-          "against": 91
-        },
-        {
-          "date": "2026-11-24T03:00Z",
-          "final": true,
-          "for": 123,
-          "against": 107
-        },
-        {
-          "date": "2026-11-26T03:00Z",
-          "final": true,
-          "for": 111,
-          "against": 116
-        },
-        {
-          "date": "2026-11-28T02:30Z",
-          "final": true,
-          "for": 99,
-          "against": 96
-        },
-        {
-          "date": "2026-11-29T21:00Z",
-          "final": true,
-          "for": 126,
-          "against": 105
-        },
-        {
-          "date": "2026-12-01T01:00Z",
-          "final": true,
-          "for": 125,
-          "against": 132
-        },
-        {
-          "date": "2026-12-03T01:00Z",
-          "final": true,
-          "for": 120,
-          "against": 109
-        },
-        {
-          "date": "2026-12-05T02:30Z",
-          "final": true,
-          "for": 129,
-          "against": 122
-        },
-        {
-          "date": "2026-12-09T02:30Z",
-          "final": true,
-          "for": 109,
-          "against": 91
-        },
-        {
-          "date": "2026-12-12T01:00Z",
-          "final": true,
-          "for": 84,
-          "against": 94
-        },
-        {
-          "date": "2026-12-14T00:00Z",
-          "final": true,
-          "for": 111,
-          "against": 106
-        }
-      ],
       "POR": [
         {
           "date": "2025-10-23T02:00Z",
@@ -63446,6 +64074,650 @@
           "against": 101
         }
       ],
+      "CLE": [
+        {
+          "date": "2025-10-22T23:00Z",
+          "final": true,
+          "for": 111,
+          "against": 119
+        },
+        {
+          "date": "2025-10-24T23:30Z",
+          "final": true,
+          "for": 131,
+          "against": 124
+        },
+        {
+          "date": "2025-10-26T22:00Z",
+          "final": true,
+          "for": 118,
+          "against": 113
+        },
+        {
+          "date": "2025-10-27T23:00Z",
+          "final": true,
+          "for": 116,
+          "against": 95
+        },
+        {
+          "date": "2025-10-29T23:00Z",
+          "final": true,
+          "for": 105,
+          "against": 125
+        },
+        {
+          "date": "2025-10-31T23:30Z",
+          "final": true,
+          "for": 101,
+          "against": 112
+        },
+        {
+          "date": "2025-11-02T23:00Z",
+          "final": true,
+          "for": 117,
+          "against": 109
+        },
+        {
+          "date": "2025-11-06T00:00Z",
+          "final": true,
+          "for": 132,
+          "against": 121
+        },
+        {
+          "date": "2025-11-08T00:00Z",
+          "final": true,
+          "for": 148,
+          "against": 115
+        },
+        {
+          "date": "2025-11-09T01:00Z",
+          "final": true,
+          "for": 128,
+          "against": 122
+        },
+        {
+          "date": "2025-11-11T00:30Z",
+          "final": true,
+          "for": 138,
+          "against": 140
+        },
+        {
+          "date": "2025-11-13T00:30Z",
+          "final": true,
+          "for": 130,
+          "against": 116
+        },
+        {
+          "date": "2025-11-14T00:00Z",
+          "final": true,
+          "for": 113,
+          "against": 126
+        },
+        {
+          "date": "2025-11-15T22:00Z",
+          "final": true,
+          "for": 108,
+          "against": 100
+        },
+        {
+          "date": "2025-11-18T00:00Z",
+          "final": true,
+          "for": 118,
+          "against": 106
+        },
+        {
+          "date": "2025-11-20T00:00Z",
+          "final": true,
+          "for": 104,
+          "against": 114
+        },
+        {
+          "date": "2025-11-22T00:00Z",
+          "final": true,
+          "for": 120,
+          "against": 109
+        },
+        {
+          "date": "2025-11-23T23:00Z",
+          "final": true,
+          "for": 120,
+          "against": 105
+        },
+        {
+          "date": "2025-11-25T00:00Z",
+          "final": true,
+          "for": 99,
+          "against": 110
+        },
+        {
+          "date": "2025-11-29T00:30Z",
+          "final": true,
+          "for": 123,
+          "against": 130
+        },
+        {
+          "date": "2025-11-30T23:00Z",
+          "final": true,
+          "for": 115,
+          "against": 117
+        },
+        {
+          "date": "2025-12-02T00:00Z",
+          "final": true,
+          "for": 135,
+          "against": 119
+        },
+        {
+          "date": "2025-12-04T00:00Z",
+          "final": true,
+          "for": 110,
+          "against": 122
+        },
+        {
+          "date": "2025-12-06T00:30Z",
+          "final": true,
+          "for": 130,
+          "against": 117
+        },
+        {
+          "date": "2025-12-07T00:30Z",
+          "final": true,
+          "for": 94,
+          "against": 99
+        },
+        {
+          "date": "2025-12-13T00:00Z",
+          "final": true,
+          "for": 130,
+          "against": 126
+        },
+        {
+          "date": "2025-12-14T20:30Z",
+          "final": true,
+          "for": 111,
+          "against": 119
+        },
+        {
+          "date": "2025-12-18T01:00Z",
+          "final": true,
+          "for": 111,
+          "against": 127
+        },
+        {
+          "date": "2025-12-20T00:30Z",
+          "final": true,
+          "for": 125,
+          "against": 136
+        },
+        {
+          "date": "2025-12-23T00:00Z",
+          "final": true,
+          "for": 139,
+          "against": 132
+        },
+        {
+          "date": "2025-12-24T00:30Z",
+          "final": true,
+          "for": 141,
+          "against": 118
+        },
+        {
+          "date": "2025-12-25T17:00Z",
+          "final": true,
+          "for": 124,
+          "against": 126
+        },
+        {
+          "date": "2025-12-28T01:00Z",
+          "final": true,
+          "for": 100,
+          "against": 117
+        },
+        {
+          "date": "2025-12-30T01:00Z",
+          "final": true,
+          "for": 113,
+          "against": 101
+        },
+        {
+          "date": "2025-12-31T20:30Z",
+          "final": true,
+          "for": 129,
+          "against": 113
+        },
+        {
+          "date": "2026-01-03T00:30Z",
+          "final": true,
+          "for": 113,
+          "against": 108
+        },
+        {
+          "date": "2026-01-04T19:00Z",
+          "final": true,
+          "for": 110,
+          "against": 114
+        },
+        {
+          "date": "2026-01-07T00:00Z",
+          "final": true,
+          "for": 120,
+          "against": 116
+        },
+        {
+          "date": "2026-01-09T01:00Z",
+          "final": true,
+          "for": 122,
+          "against": 131
+        },
+        {
+          "date": "2026-01-10T18:00Z",
+          "final": true,
+          "for": 146,
+          "against": 134
+        },
+        {
+          "date": "2026-01-13T00:00Z",
+          "final": true,
+          "for": 112,
+          "against": 123
+        },
+        {
+          "date": "2026-01-15T00:00Z",
+          "final": true,
+          "for": 133,
+          "against": 107
+        },
+        {
+          "date": "2026-01-17T00:00Z",
+          "final": true,
+          "for": 117,
+          "against": 115
+        },
+        {
+          "date": "2026-01-19T19:30Z",
+          "final": true,
+          "for": 104,
+          "against": 136
+        },
+        {
+          "date": "2026-01-22T00:00Z",
+          "final": true,
+          "for": 94,
+          "against": 87
+        },
+        {
+          "date": "2026-01-24T00:30Z",
+          "final": true,
+          "for": 123,
+          "against": 118
+        },
+        {
+          "date": "2026-01-25T00:00Z",
+          "final": true,
+          "for": 119,
+          "against": 105
+        },
+        {
+          "date": "2026-01-27T00:00Z",
+          "final": true,
+          "for": 114,
+          "against": 98
+        },
+        {
+          "date": "2026-01-29T00:00Z",
+          "final": true,
+          "for": 129,
+          "against": 99
+        },
+        {
+          "date": "2026-01-31T02:00Z",
+          "final": true,
+          "for": 113,
+          "against": 126
+        },
+        {
+          "date": "2026-02-02T02:00Z",
+          "final": true,
+          "for": 130,
+          "against": 111
+        },
+        {
+          "date": "2026-02-05T03:30Z",
+          "final": true,
+          "for": 124,
+          "against": 91
+        },
+        {
+          "date": "2026-02-08T03:00Z",
+          "final": true,
+          "for": 132,
+          "against": 126
+        },
+        {
+          "date": "2026-02-10T02:00Z",
+          "final": true,
+          "for": 119,
+          "against": 117
+        },
+        {
+          "date": "2026-02-12T00:00Z",
+          "final": true,
+          "for": 138,
+          "against": 113
+        },
+        {
+          "date": "2026-02-20T00:00Z",
+          "final": true,
+          "for": 112,
+          "against": 84
+        },
+        {
+          "date": "2026-02-21T00:00Z",
+          "final": true,
+          "for": 118,
+          "against": 113
+        },
+        {
+          "date": "2026-02-22T18:00Z",
+          "final": true,
+          "for": 113,
+          "against": 121
+        },
+        {
+          "date": "2026-02-25T00:30Z",
+          "final": true,
+          "for": 109,
+          "against": 94
+        },
+        {
+          "date": "2026-02-26T01:00Z",
+          "final": true,
+          "for": 116,
+          "against": 118
+        },
+        {
+          "date": "2026-02-28T00:00Z",
+          "final": true,
+          "for": 119,
+          "against": 122
+        },
+        {
+          "date": "2026-03-01T20:30Z",
+          "final": true,
+          "for": 106,
+          "against": 102
+        },
+        {
+          "date": "2026-03-04T00:00Z",
+          "final": true,
+          "for": 113,
+          "against": 109
+        },
+        {
+          "date": "2026-03-08T17:00Z",
+          "final": true,
+          "for": 98,
+          "against": 109
+        },
+        {
+          "date": "2026-03-09T23:00Z",
+          "final": true,
+          "for": 115,
+          "against": 101
+        },
+        {
+          "date": "2026-03-11T23:30Z",
+          "final": true,
+          "for": 122,
+          "against": 128
+        },
+        {
+          "date": "2026-03-13T23:30Z",
+          "final": true,
+          "for": 138,
+          "against": 105
+        },
+        {
+          "date": "2026-03-15T19:30Z",
+          "final": true,
+          "for": 120,
+          "against": 130
+        },
+        {
+          "date": "2026-03-18T00:00Z",
+          "final": true,
+          "for": 123,
+          "against": 116
+        },
+        {
+          "date": "2026-03-20T00:00Z",
+          "final": true,
+          "for": 115,
+          "against": 110
+        },
+        {
+          "date": "2026-03-21T23:00Z",
+          "final": true,
+          "for": 111,
+          "against": 106
+        },
+        {
+          "date": "2026-03-25T00:00Z",
+          "final": true,
+          "for": 136,
+          "against": 131
+        },
+        {
+          "date": "2026-03-25T23:30Z",
+          "final": true,
+          "for": 103,
+          "against": 120
+        },
+        {
+          "date": "2026-03-27T23:30Z",
+          "final": true,
+          "for": 149,
+          "against": 128
+        },
+        {
+          "date": "2026-03-31T01:00Z",
+          "final": true,
+          "for": 122,
+          "against": 113
+        },
+        {
+          "date": "2026-04-01T02:30Z",
+          "final": true,
+          "for": 113,
+          "against": 127
+        },
+        {
+          "date": "2026-04-03T02:00Z",
+          "final": true,
+          "for": 118,
+          "against": 111
+        },
+        {
+          "date": "2026-04-05T22:00Z",
+          "final": true,
+          "for": 117,
+          "against": 108
+        },
+        {
+          "date": "2026-04-07T00:00Z",
+          "final": true,
+          "for": 142,
+          "against": 126
+        },
+        {
+          "date": "2026-04-08T23:00Z",
+          "final": true,
+          "for": 122,
+          "against": 116
+        },
+        {
+          "date": "2026-04-10T23:00Z",
+          "final": true,
+          "for": 102,
+          "against": 124
+        },
+        {
+          "date": "2026-04-12T22:00Z",
+          "final": true,
+          "for": 130,
+          "against": 117
+        },
+        {
+          "date": "2026-10-22T23:00Z",
+          "final": true,
+          "for": 106,
+          "against": 114
+        },
+        {
+          "date": "2026-10-24T23:30Z",
+          "final": true,
+          "for": 125,
+          "against": 121
+        },
+        {
+          "date": "2026-10-26T23:00Z",
+          "final": true,
+          "for": 127,
+          "against": 125
+        },
+        {
+          "date": "2026-10-28T23:00Z",
+          "final": true,
+          "for": 121,
+          "against": 111
+        },
+        {
+          "date": "2026-10-30T00:00Z",
+          "final": true,
+          "for": 111,
+          "against": 114
+        },
+        {
+          "date": "2026-11-01T00:00Z",
+          "final": true,
+          "for": 136,
+          "against": 111
+        },
+        {
+          "date": "2026-11-03T00:00Z",
+          "final": true,
+          "for": 112,
+          "against": 117
+        },
+        {
+          "date": "2026-11-05T01:00Z",
+          "final": true,
+          "for": 116,
+          "against": 124
+        },
+        {
+          "date": "2026-11-07T00:30Z",
+          "final": true,
+          "for": 119,
+          "against": 95
+        },
+        {
+          "date": "2026-11-08T01:00Z",
+          "final": true,
+          "for": 97,
+          "against": 109
+        },
+        {
+          "date": "2026-11-10T00:00Z",
+          "final": true,
+          "for": 112,
+          "against": 124
+        },
+        {
+          "date": "2026-11-12T00:00Z",
+          "final": true,
+          "for": 115,
+          "against": 107
+        },
+        {
+          "date": "2026-11-14T01:00Z",
+          "final": true,
+          "for": 121,
+          "against": 133
+        },
+        {
+          "date": "2026-11-15T00:30Z",
+          "final": true,
+          "for": 127,
+          "against": 117
+        },
+        {
+          "date": "2026-11-17T00:00Z",
+          "final": true,
+          "for": 126,
+          "against": 115
+        },
+        {
+          "date": "2026-11-19T00:00Z",
+          "final": true,
+          "for": 121,
+          "against": 124
+        },
+        {
+          "date": "2026-11-21T00:30Z",
+          "final": true,
+          "for": 128,
+          "against": 119
+        },
+        {
+          "date": "2026-11-24T01:00Z",
+          "final": true,
+          "for": 108,
+          "against": 122
+        },
+        {
+          "date": "2026-11-26T00:30Z",
+          "final": true,
+          "for": 102,
+          "against": 121
+        },
+        {
+          "date": "2026-11-29T20:30Z",
+          "final": true,
+          "for": 119,
+          "against": 124
+        },
+        {
+          "date": "2026-12-02T00:00Z",
+          "final": true,
+          "for": 107,
+          "against": 124
+        },
+        {
+          "date": "2026-12-04T01:00Z",
+          "final": true,
+          "for": 116,
+          "against": 104
+        },
+        {
+          "date": "2026-12-06T23:00Z",
+          "final": true,
+          "for": 105,
+          "against": 118
+        },
+        {
+          "date": "2026-12-11T00:30Z",
+          "final": true,
+          "for": 89,
+          "against": 139
+        },
+        {
+          "date": "2026-12-13T01:00Z",
+          "final": true,
+          "for": 106,
+          "against": 116
+        }
+      ],
       "BKN": [
         {
           "date": "2025-10-22T23:00Z",
@@ -65376,6 +66648,668 @@
           "final": true,
           "for": 99,
           "against": 110
+        }
+      ],
+      "SAS": [
+        {
+          "date": "2025-10-23T01:47Z",
+          "final": true,
+          "for": 125,
+          "against": 92
+        },
+        {
+          "date": "2025-10-25T00:00Z",
+          "final": true,
+          "for": 120,
+          "against": 116
+        },
+        {
+          "date": "2025-10-26T18:00Z",
+          "final": true,
+          "for": 118,
+          "against": 107
+        },
+        {
+          "date": "2025-10-28T00:00Z",
+          "final": true,
+          "for": 121,
+          "against": 103
+        },
+        {
+          "date": "2025-10-31T00:30Z",
+          "final": true,
+          "for": 107,
+          "against": 101
+        },
+        {
+          "date": "2025-11-03T01:00Z",
+          "final": true,
+          "for": 118,
+          "against": 130
+        },
+        {
+          "date": "2025-11-06T03:00Z",
+          "final": true,
+          "for": 116,
+          "against": 118
+        },
+        {
+          "date": "2025-11-08T00:30Z",
+          "final": true,
+          "for": 121,
+          "against": 110
+        },
+        {
+          "date": "2025-11-09T01:00Z",
+          "final": true,
+          "for": 126,
+          "against": 119
+        },
+        {
+          "date": "2025-11-11T01:00Z",
+          "final": true,
+          "for": 121,
+          "against": 117
+        },
+        {
+          "date": "2025-11-13T01:00Z",
+          "final": true,
+          "for": 120,
+          "against": 125
+        },
+        {
+          "date": "2025-11-15T02:30Z",
+          "final": true,
+          "for": 108,
+          "against": 109
+        },
+        {
+          "date": "2025-11-16T21:00Z",
+          "final": true,
+          "for": 123,
+          "against": 110
+        },
+        {
+          "date": "2025-11-19T01:00Z",
+          "final": true,
+          "for": 111,
+          "against": 101
+        },
+        {
+          "date": "2025-11-21T01:00Z",
+          "final": true,
+          "for": 135,
+          "against": 126
+        },
+        {
+          "date": "2025-11-24T01:00Z",
+          "final": true,
+          "for": 102,
+          "against": 111
+        },
+        {
+          "date": "2025-11-27T03:00Z",
+          "final": true,
+          "for": 115,
+          "against": 102
+        },
+        {
+          "date": "2025-11-29T02:30Z",
+          "final": true,
+          "for": 139,
+          "against": 136
+        },
+        {
+          "date": "2025-12-01T00:00Z",
+          "final": true,
+          "for": 112,
+          "against": 125
+        },
+        {
+          "date": "2025-12-03T01:00Z",
+          "final": true,
+          "for": 126,
+          "against": 119
+        },
+        {
+          "date": "2025-12-04T00:00Z",
+          "final": true,
+          "for": 114,
+          "against": 112
+        },
+        {
+          "date": "2025-12-06T00:30Z",
+          "final": true,
+          "for": 117,
+          "against": 130
+        },
+        {
+          "date": "2025-12-09T01:00Z",
+          "final": true,
+          "for": 135,
+          "against": 132
+        },
+        {
+          "date": "2025-12-11T03:00Z",
+          "final": true,
+          "for": 132,
+          "against": 119
+        },
+        {
+          "date": "2025-12-14T02:00Z",
+          "final": true,
+          "for": 111,
+          "against": 109
+        },
+        {
+          "date": "2025-12-17T01:30Z",
+          "final": true,
+          "for": 113,
+          "against": 124
+        },
+        {
+          "date": "2025-12-19T01:00Z",
+          "final": true,
+          "for": 119,
+          "against": 94
+        },
+        {
+          "date": "2025-12-20T00:30Z",
+          "final": true,
+          "for": 126,
+          "against": 98
+        },
+        {
+          "date": "2025-12-22T00:00Z",
+          "final": true,
+          "for": 124,
+          "against": 113
+        },
+        {
+          "date": "2025-12-24T01:30Z",
+          "final": true,
+          "for": 130,
+          "against": 110
+        },
+        {
+          "date": "2025-12-25T19:30Z",
+          "final": true,
+          "for": 117,
+          "against": 102
+        },
+        {
+          "date": "2025-12-28T01:00Z",
+          "final": true,
+          "for": 114,
+          "against": 127
+        },
+        {
+          "date": "2025-12-30T01:00Z",
+          "final": true,
+          "for": 101,
+          "against": 113
+        },
+        {
+          "date": "2026-01-01T00:00Z",
+          "final": true,
+          "for": 134,
+          "against": 132
+        },
+        {
+          "date": "2026-01-03T00:00Z",
+          "final": true,
+          "for": 123,
+          "against": 113
+        },
+        {
+          "date": "2026-01-04T01:00Z",
+          "final": true,
+          "for": 110,
+          "against": 115
+        },
+        {
+          "date": "2026-01-07T01:00Z",
+          "final": true,
+          "for": 105,
+          "against": 106
+        },
+        {
+          "date": "2026-01-08T02:30Z",
+          "final": true,
+          "for": 107,
+          "against": 91
+        },
+        {
+          "date": "2026-01-11T01:00Z",
+          "final": true,
+          "for": 100,
+          "against": 95
+        },
+        {
+          "date": "2026-01-12T00:00Z",
+          "final": true,
+          "for": 103,
+          "against": 104
+        },
+        {
+          "date": "2026-01-14T01:00Z",
+          "final": true,
+          "for": 98,
+          "against": 119
+        },
+        {
+          "date": "2026-01-16T01:00Z",
+          "final": true,
+          "for": 119,
+          "against": 101
+        },
+        {
+          "date": "2026-01-18T01:00Z",
+          "final": true,
+          "for": 126,
+          "against": 123
+        },
+        {
+          "date": "2026-01-19T22:00Z",
+          "final": true,
+          "for": 123,
+          "against": 110
+        },
+        {
+          "date": "2026-01-21T01:00Z",
+          "final": true,
+          "for": 106,
+          "against": 111
+        },
+        {
+          "date": "2026-01-23T02:00Z",
+          "final": true,
+          "for": 126,
+          "against": 109
+        },
+        {
+          "date": "2026-01-26T00:00Z",
+          "final": true,
+          "for": 95,
+          "against": 104
+        },
+        {
+          "date": "2026-01-29T02:42Z",
+          "final": true,
+          "for": 111,
+          "against": 99
+        },
+        {
+          "date": "2026-01-31T17:00Z",
+          "final": true,
+          "for": 106,
+          "against": 111
+        },
+        {
+          "date": "2026-02-02T02:00Z",
+          "final": true,
+          "for": 112,
+          "against": 103
+        },
+        {
+          "date": "2026-02-05T02:30Z",
+          "final": true,
+          "for": 116,
+          "against": 106
+        },
+        {
+          "date": "2026-02-06T01:30Z",
+          "final": true,
+          "for": 135,
+          "against": 123
+        },
+        {
+          "date": "2026-02-07T23:00Z",
+          "final": true,
+          "for": 138,
+          "against": 125
+        },
+        {
+          "date": "2026-02-11T03:30Z",
+          "final": true,
+          "for": 136,
+          "against": 108
+        },
+        {
+          "date": "2026-02-12T03:00Z",
+          "final": true,
+          "for": 126,
+          "against": 113
+        },
+        {
+          "date": "2026-02-20T01:30Z",
+          "final": true,
+          "for": 121,
+          "against": 94
+        },
+        {
+          "date": "2026-02-22T01:00Z",
+          "final": true,
+          "for": 139,
+          "against": 122
+        },
+        {
+          "date": "2026-02-24T00:00Z",
+          "final": true,
+          "for": 114,
+          "against": 103
+        },
+        {
+          "date": "2026-02-26T00:30Z",
+          "final": true,
+          "for": 110,
+          "against": 107
+        },
+        {
+          "date": "2026-02-27T00:30Z",
+          "final": true,
+          "for": 126,
+          "against": 110
+        },
+        {
+          "date": "2026-03-01T18:00Z",
+          "final": true,
+          "for": 89,
+          "against": 114
+        },
+        {
+          "date": "2026-03-04T01:00Z",
+          "final": true,
+          "for": 131,
+          "against": 91
+        },
+        {
+          "date": "2026-03-06T01:00Z",
+          "final": true,
+          "for": 121,
+          "against": 106
+        },
+        {
+          "date": "2026-03-07T02:30Z",
+          "final": true,
+          "for": 116,
+          "against": 112
+        },
+        {
+          "date": "2026-03-09T00:00Z",
+          "final": true,
+          "for": 145,
+          "against": 120
+        },
+        {
+          "date": "2026-03-11T00:00Z",
+          "final": true,
+          "for": 125,
+          "against": 116
+        },
+        {
+          "date": "2026-03-13T01:00Z",
+          "final": true,
+          "for": 131,
+          "against": 136
+        },
+        {
+          "date": "2026-03-14T19:30Z",
+          "final": true,
+          "for": 115,
+          "against": 102
+        },
+        {
+          "date": "2026-03-17T02:00Z",
+          "final": true,
+          "for": 119,
+          "against": 115
+        },
+        {
+          "date": "2026-03-18T02:00Z",
+          "final": true,
+          "for": 132,
+          "against": 104
+        },
+        {
+          "date": "2026-03-20T00:00Z",
+          "final": true,
+          "for": 101,
+          "against": 100
+        },
+        {
+          "date": "2026-03-22T00:00Z",
+          "final": true,
+          "for": 134,
+          "against": 119
+        },
+        {
+          "date": "2026-03-23T23:00Z",
+          "final": true,
+          "for": 136,
+          "against": 111
+        },
+        {
+          "date": "2026-03-26T00:00Z",
+          "final": true,
+          "for": 123,
+          "against": 98
+        },
+        {
+          "date": "2026-03-28T19:00Z",
+          "final": true,
+          "for": 127,
+          "against": 95
+        },
+        {
+          "date": "2026-03-31T00:00Z",
+          "final": true,
+          "for": 129,
+          "against": 114
+        },
+        {
+          "date": "2026-04-02T02:00Z",
+          "final": true,
+          "for": 127,
+          "against": 113
+        },
+        {
+          "date": "2026-04-03T02:30Z",
+          "final": true,
+          "for": 118,
+          "against": 99
+        },
+        {
+          "date": "2026-04-04T19:00Z",
+          "final": true,
+          "for": 134,
+          "against": 136
+        },
+        {
+          "date": "2026-04-07T00:00Z",
+          "final": true,
+          "for": 115,
+          "against": 102
+        },
+        {
+          "date": "2026-04-09T01:30Z",
+          "final": true,
+          "for": 112,
+          "against": 101
+        },
+        {
+          "date": "2026-04-11T00:00Z",
+          "final": true,
+          "for": 139,
+          "against": 120
+        },
+        {
+          "date": "2026-04-13T00:30Z",
+          "final": true,
+          "for": 118,
+          "against": 128
+        },
+        {
+          "date": "2026-10-21T01:50Z",
+          "final": true,
+          "for": 104,
+          "against": 116
+        },
+        {
+          "date": "2026-10-24T01:30Z",
+          "final": true,
+          "for": 110,
+          "against": 114
+        },
+        {
+          "date": "2026-10-25T00:00Z",
+          "final": true,
+          "for": 122,
+          "against": 106
+        },
+        {
+          "date": "2026-10-28T00:00Z",
+          "final": true,
+          "for": 130,
+          "against": 103
+        },
+        {
+          "date": "2026-10-29T01:00Z",
+          "final": true,
+          "for": 117,
+          "against": 111
+        },
+        {
+          "date": "2026-11-01T00:00Z",
+          "final": true,
+          "for": 121,
+          "against": 111
+        },
+        {
+          "date": "2026-11-03T01:30Z",
+          "final": true,
+          "for": 119,
+          "against": 97
+        },
+        {
+          "date": "2026-11-05T02:30Z",
+          "final": true,
+          "for": 112,
+          "against": 111
+        },
+        {
+          "date": "2026-11-07T03:00Z",
+          "final": true,
+          "for": 124,
+          "against": 109
+        },
+        {
+          "date": "2026-11-08T03:00Z",
+          "final": true,
+          "for": 125,
+          "against": 103
+        },
+        {
+          "date": "2026-11-10T02:00Z",
+          "final": true,
+          "for": 122,
+          "against": 96
+        },
+        {
+          "date": "2026-11-12T01:00Z",
+          "final": true,
+          "for": 124,
+          "against": 119
+        },
+        {
+          "date": "2026-11-14T02:30Z",
+          "final": true,
+          "for": 123,
+          "against": 85
+        },
+        {
+          "date": "2026-11-15T22:00Z",
+          "final": true,
+          "for": 110,
+          "against": 102
+        },
+        {
+          "date": "2026-11-18T01:00Z",
+          "final": true,
+          "for": 93,
+          "against": 105
+        },
+        {
+          "date": "2026-11-20T01:00Z",
+          "final": true,
+          "for": 124,
+          "against": 112
+        },
+        {
+          "date": "2026-11-22T01:00Z",
+          "final": true,
+          "for": 114,
+          "against": 91
+        },
+        {
+          "date": "2026-11-24T03:00Z",
+          "final": true,
+          "for": 123,
+          "against": 107
+        },
+        {
+          "date": "2026-11-26T03:00Z",
+          "final": true,
+          "for": 111,
+          "against": 116
+        },
+        {
+          "date": "2026-11-28T02:30Z",
+          "final": true,
+          "for": 99,
+          "against": 96
+        },
+        {
+          "date": "2026-11-29T21:00Z",
+          "final": true,
+          "for": 126,
+          "against": 105
+        },
+        {
+          "date": "2026-12-01T01:00Z",
+          "final": true,
+          "for": 125,
+          "against": 132
+        },
+        {
+          "date": "2026-12-03T01:00Z",
+          "final": true,
+          "for": 120,
+          "against": 109
+        },
+        {
+          "date": "2026-12-05T02:30Z",
+          "final": true,
+          "for": 129,
+          "against": 122
+        },
+        {
+          "date": "2026-12-09T02:30Z",
+          "final": true,
+          "for": 109,
+          "against": 91
+        },
+        {
+          "date": "2026-12-12T01:00Z",
+          "final": true,
+          "for": 84,
+          "against": 94
+        },
+        {
+          "date": "2026-12-14T00:00Z",
+          "final": true,
+          "for": 111,
+          "against": 106
         }
       ],
       "CHI": [
@@ -74510,150 +76444,6 @@
       ]
     },
     "rosters": {
-      "CLE": {
-        "athletes": [
-          {
-            "id": "4066328",
-            "name": "Jarrett Allen"
-          },
-          {
-            "id": "4702099",
-            "name": "Zack Austin"
-          },
-          {
-            "id": "3934723",
-            "name": "Thomas Bryant"
-          },
-          {
-            "id": "4997530",
-            "name": "Khalifa Diop"
-          },
-          {
-            "id": "3992",
-            "name": "James Harden"
-          },
-          {
-            "id": "2995706",
-            "name": "Mario Hezonja"
-          },
-          {
-            "id": "4066757",
-            "name": "Sam Merrill"
-          },
-          {
-            "id": "3908809",
-            "name": "Donovan Mitchell"
-          },
-          {
-            "id": "4432158",
-            "name": "Evan Mobley"
-          },
-          {
-            "id": "4702134",
-            "name": "Norchad Omier"
-          },
-          {
-            "id": "4701233",
-            "name": "Craig Porter Jr."
-          },
-          {
-            "id": "5023693",
-            "name": "Tyrese Proctor"
-          },
-          {
-            "id": "5041951",
-            "name": "Meleek Thomas"
-          },
-          {
-            "id": "5106268",
-            "name": "Nae'Qwan Tomlin"
-          },
-          {
-            "id": "4683747",
-            "name": "Jaylon Tyson"
-          },
-          {
-            "id": "5106261",
-            "name": "Ernest Udeh Jr."
-          },
-          {
-            "id": "4576087",
-            "name": "Peyton Watson"
-          }
-        ]
-      },
-      "SAS": {
-        "athletes": [
-          {
-            "id": "6578",
-            "name": "Harrison Barnes"
-          },
-          {
-            "id": "5105337",
-            "name": "Maliq Brown"
-          },
-          {
-            "id": "5061568",
-            "name": "Carter Bryant"
-          },
-          {
-            "id": "4845367",
-            "name": "Stephon Castle"
-          },
-          {
-            "id": "4592479",
-            "name": "Julian Champagnie"
-          },
-          {
-            "id": "4066259",
-            "name": "De'Aaron Fox"
-          },
-          {
-            "id": "5107968",
-            "name": "Ja'Kobi Gillespie"
-          },
-          {
-            "id": "5037871",
-            "name": "Dylan Harper"
-          },
-          {
-            "id": "6440",
-            "name": "Tobias Harris"
-          },
-          {
-            "id": "4395723",
-            "name": "Keldon Johnson"
-          },
-          {
-            "id": "4713010",
-            "name": "David Jones Garcia"
-          },
-          {
-            "id": "3064560",
-            "name": "Luke Kornet"
-          },
-          {
-            "id": "3134916",
-            "name": "Jordan McLaughlin"
-          },
-          {
-            "id": "5101845",
-            "name": "Jayden Quaintance"
-          },
-          {
-            "id": "5105809",
-            "name": "Tarris Reed Jr."
-          },
-          {
-            "id": "4395630",
-            "name": "Devin Vassell"
-          },
-          {
-            "id": "5104157",
-            "name": "Victor Wembanyama"
-          }
-        ]
-      },
       "POR": {
         "athletes": [
           {
@@ -75474,6 +77264,78 @@
           }
         ]
       },
+      "CLE": {
+        "athletes": [
+          {
+            "id": "4066328",
+            "name": "Jarrett Allen"
+          },
+          {
+            "id": "4702099",
+            "name": "Zack Austin"
+          },
+          {
+            "id": "3934723",
+            "name": "Thomas Bryant"
+          },
+          {
+            "id": "4997530",
+            "name": "Khalifa Diop"
+          },
+          {
+            "id": "3992",
+            "name": "James Harden"
+          },
+          {
+            "id": "2995706",
+            "name": "Mario Hezonja"
+          },
+          {
+            "id": "4066757",
+            "name": "Sam Merrill"
+          },
+          {
+            "id": "3908809",
+            "name": "Donovan Mitchell"
+          },
+          {
+            "id": "4432158",
+            "name": "Evan Mobley"
+          },
+          {
+            "id": "4702134",
+            "name": "Norchad Omier"
+          },
+          {
+            "id": "4701233",
+            "name": "Craig Porter Jr."
+          },
+          {
+            "id": "5023693",
+            "name": "Tyrese Proctor"
+          },
+          {
+            "id": "5041951",
+            "name": "Meleek Thomas"
+          },
+          {
+            "id": "5106268",
+            "name": "Nae'Qwan Tomlin"
+          },
+          {
+            "id": "4683747",
+            "name": "Jaylon Tyson"
+          },
+          {
+            "id": "5106261",
+            "name": "Ernest Udeh Jr."
+          },
+          {
+            "id": "4576087",
+            "name": "Peyton Watson"
+          }
+        ]
+      },
       "BKN": {
         "athletes": [
           {
@@ -75695,6 +77557,78 @@
           {
             "id": "4684272",
             "name": "Ja'Kobe Walter"
+          }
+        ]
+      },
+      "SAS": {
+        "athletes": [
+          {
+            "id": "6578",
+            "name": "Harrison Barnes"
+          },
+          {
+            "id": "5105337",
+            "name": "Maliq Brown"
+          },
+          {
+            "id": "5061568",
+            "name": "Carter Bryant"
+          },
+          {
+            "id": "4845367",
+            "name": "Stephon Castle"
+          },
+          {
+            "id": "4592479",
+            "name": "Julian Champagnie"
+          },
+          {
+            "id": "4066259",
+            "name": "De'Aaron Fox"
+          },
+          {
+            "id": "5107968",
+            "name": "Ja'Kobi Gillespie"
+          },
+          {
+            "id": "5037871",
+            "name": "Dylan Harper"
+          },
+          {
+            "id": "6440",
+            "name": "Tobias Harris"
+          },
+          {
+            "id": "4395723",
+            "name": "Keldon Johnson"
+          },
+          {
+            "id": "4713010",
+            "name": "David Jones Garcia"
+          },
+          {
+            "id": "3064560",
+            "name": "Luke Kornet"
+          },
+          {
+            "id": "3134916",
+            "name": "Jordan McLaughlin"
+          },
+          {
+            "id": "5101845",
+            "name": "Jayden Quaintance"
+          },
+          {
+            "id": "5105809",
+            "name": "Tarris Reed Jr."
+          },
+          {
+            "id": "4395630",
+            "name": "Devin Vassell"
+          },
+          {
+            "id": "5104157",
+            "name": "Victor Wembanyama"
           }
         ]
       },
@@ -76994,38 +78928,14 @@
       }
     },
     "injuries": {
-      "CLE": [
-        {
-          "name": "Nae'Qwan Tomlin",
-          "status": "Out"
-        }
-      ],
-      "SAS": [
-        {
-          "name": "De'Aaron Fox",
-          "status": "Out"
-        },
-        {
-          "name": "Dylan Harper",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Keldon Johnson",
-          "status": "Out"
-        },
-        {
-          "name": "Luke Kornet",
-          "status": "Out"
-        },
-        {
-          "name": "Jayden Quaintance",
-          "status": "Out"
-        }
-      ],
       "POR": [
         {
           "name": "Toumani Camara",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Yang Hansen",
+          "status": "Out"
         },
         {
           "name": "Jrue Holiday",
@@ -77056,11 +78966,7 @@
           "status": "Day-To-Day"
         },
         {
-          "name": "Mitchell Robinson",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Jayson Tatum",
+          "name": "Derrick White",
           "status": "Day-To-Day"
         }
       ],
@@ -77068,6 +78974,10 @@
         {
           "name": "Justin Champagnie",
           "status": "Out"
+        },
+        {
+          "name": "Alex Sarr",
+          "status": "Day-To-Day"
         },
         {
           "name": "Tristan Vukcevic",
@@ -77091,6 +79001,10 @@
         },
         {
           "name": "Jordan Miller",
+          "status": "Out"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
           "status": "Out"
         }
       ],
@@ -77119,7 +79033,7 @@
       "PHX": [
         {
           "name": "Collin Gillespie",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Luke Kennard",
@@ -77127,7 +79041,7 @@
         },
         {
           "name": "Koa Peat",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Mark Williams",
@@ -77135,6 +79049,10 @@
         }
       ],
       "IND": [
+        {
+          "name": "Johnny Furphy",
+          "status": "Out"
+        },
         {
           "name": "Tyrese Haliburton",
           "status": "Day-To-Day"
@@ -77152,6 +79070,10 @@
         {
           "name": "Jimmy Butler III",
           "status": "Out"
+        },
+        {
+          "name": "Draymond Green",
+          "status": "Day-To-Day"
         },
         {
           "name": "Moses Moody",
@@ -77184,9 +79106,15 @@
           "status": "Out"
         }
       ],
+      "CLE": [
+        {
+          "name": "Nae'Qwan Tomlin",
+          "status": "Out"
+        }
+      ],
       "BKN": [
         {
-          "name": "Trey Murphy III",
+          "name": "Day'Ron Sharpe",
           "status": "Day-To-Day"
         },
         {
@@ -77226,16 +79154,38 @@
       ],
       "TOR": [
         {
-          "name": "RJ Barrett",
-          "status": "Day-To-Day"
+          "name": "Trayce Jackson-Davis",
+          "status": "Out"
         },
         {
-          "name": "Trayce Jackson-Davis",
+          "name": "Kawhi Leonard",
           "status": "Out"
         },
         {
           "name": "Collin Murray-Boyles",
           "status": "Day-To-Day"
+        }
+      ],
+      "SAS": [
+        {
+          "name": "De'Aaron Fox",
+          "status": "Out"
+        },
+        {
+          "name": "Dylan Harper",
+          "status": "Out"
+        },
+        {
+          "name": "Keldon Johnson",
+          "status": "Out"
+        },
+        {
+          "name": "Luke Kornet",
+          "status": "Out"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "status": "Out"
         }
       ],
       "CHI": [
@@ -77255,7 +79205,7 @@
         },
         {
           "name": "Darryn Peterson",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "MEM": [
@@ -77273,11 +79223,21 @@
         },
         {
           "name": "Karim Lopez",
+          "status": "Out"
+        },
+        {
+          "name": "Lawson Lovering",
           "status": "Day-To-Day"
         },
         {
           "name": "Richie Saunders",
           "status": "Out"
+        }
+      ],
+      "MIA": [
+        {
+          "name": "Nikola Jovic",
+          "status": "Day-To-Day"
         }
       ],
       "NOP": [
@@ -77297,11 +79257,11 @@
         },
         {
           "name": "Mohamed Diawara",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Miles McBride",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "OKC": [
@@ -77340,16 +79300,16 @@
         {
           "name": "Alperen Sengun",
           "status": "Day-To-Day"
-        },
-        {
-          "name": "Fred VanVleet",
-          "status": "Day-To-Day"
         }
       ],
       "MIL": [
         {
-          "name": "Jaime Jaquez Jr.",
+          "name": "Nate Ament",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Jaime Jaquez Jr.",
+          "status": "Out"
         },
         {
           "name": "Kyle Kuzma",
@@ -77385,7 +79345,7 @@
       "LAL": [
         {
           "name": "Luka Doncic",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Bronny James",
@@ -77434,12 +79394,12 @@
       "HOU": 1620.4644836205066,
       "LAL": 1636.7797108773348,
       "GSW": 1482.123814125944,
-      "NYK": 1568.5569420451393,
-      "CLE": 1507.348750649031,
       "CHA": 1464.2668636463854,
       "BKN": 1362.313026774943,
       "ORL": 1548.2559269985125,
       "MIA": 1582.1750662006953,
+      "NYK": 1568.5569420451393,
+      "CLE": 1507.348750649031,
       "BOS": 1663.6862238619917,
       "PHI": 1567.9354354947563,
       "ATL": 1578.0994649140616,
@@ -77467,12 +79427,12 @@
       "backtest": 1388,
       "validated": true,
       "weights": [
-        1.710680001264839,
-        5.349745563538525,
-        1.4886695449467915,
-        0.1648106331973112,
-        -1.2325725111831651,
-        1.4071778640860186
+        1.7138439709980962,
+        5.347955316932921,
+        1.4873882244115835,
+        0.16464598009507467,
+        -1.2313643208548313,
+        1.4085505990673406
       ],
       "marginMAE": 11.54,
       "eloBaselineMAE": 11.86,
@@ -77484,7 +79444,7 @@
       "historicalFinals": 1616,
       "rosterTeams": 30,
       "previousRosterTeams": 3,
-      "injuryTeams": 29
+      "injuryTeams": 30
     }
   }
 }
