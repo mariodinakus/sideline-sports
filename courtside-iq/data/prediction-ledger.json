@@ -57249,9 +57249,158 @@
         "totalLow": 198.83551707189227,
         "totalHigh": 247.60637776385832
       }
+    },
+    {
+      "id": "2026:401910132",
+      "season": 2026,
+      "tip": "2026-12-18T02:00:00.000Z",
+      "lockedAt": "2026-12-16T21:53:57.659Z",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "homeCode": "DEN",
+      "awayCode": "ATL",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        0.24236743707205122,
+        0.27530540083481125,
+        0.17409968975468967,
+        0.17728146536796682
+      ],
+      "pick": "NO_PICK",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": 2.91,
+          "total": 236.88,
+          "homeWinProb": 0.5958,
+          "why": "Blended points for and against",
+          "weight": 0.107
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": 2.48,
+          "total": 236.88,
+          "homeWinProb": 0.5817,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": 2.41,
+          "total": 236.88,
+          "homeWinProb": 0.5796,
+          "why": "Pythagorean expectation",
+          "weight": 0.109
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": 2.12,
+          "total": 236.88,
+          "homeWinProb": 0.5702,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.114
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": -0.25,
+          "total": 236.88,
+          "homeWinProb": 0.4916,
+          "why": "Past ten real results",
+          "weight": 0.113
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": 4.58,
+          "total": 234.15,
+          "homeWinProb": 0.6487,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.113
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 3.17,
+          "total": 236.88,
+          "homeWinProb": 0.6043,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.112
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": 4.56,
+          "total": 236.88,
+          "homeWinProb": 0.6481,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.107
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": 0.23,
+          "total": 236.88,
+          "homeWinProb": 0.5076,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 107,
+          "last10": -3.1,
+          "last5": -1,
+          "ewma": 0.19719118326230614,
+          "avgPoints": 116.8,
+          "avgAgainst": 119.9,
+          "restDays": 1.9166666666666667
+        },
+        "formA": {
+          "games": 107,
+          "last10": 2,
+          "last5": -4.8,
+          "ewma": -3.7323347417503516,
+          "avgPoints": 108.7,
+          "avgAgainst": 106.7,
+          "restDays": 3
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -1.0833333333333333,
+        "outH": 1,
+        "outA": 5,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 116.57226968826366,
+        "awayPts": 115.16480029920392,
+        "margin": 1.4074693890597372,
+        "total": 231.73706998746758,
+        "rawMargin": 2.452425127492939,
+        "rawTotal": 236.57207083155268,
+        "homeWinProb": 0.5396501461718012,
+        "marginLow": -16.71108451094026,
+        "marginHigh": 19.526023289059736,
+        "totalLow": 207.35163964148455,
+        "totalHigh": 256.1225003334506
+      }
     }
   ],
-  "updatedAt": "2026-12-16T12:50:49.139Z",
+  "updatedAt": "2026-12-16T21:53:57.659Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 369,
@@ -57296,7 +57445,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-16T12:50:49.139Z",
+    "updatedAt": "2026-12-16T21:53:57.659Z",
     "homeGames": {
       "BOS": [
         {
@@ -79262,22 +79411,14 @@
     "injuries": {
       "BOS": [
         {
-          "name": "Payton Pritchard",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Derrick White",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "WAS": [
         {
           "name": "Justin Champagnie",
           "status": "Out"
-        },
-        {
-          "name": "Alex Sarr",
-          "status": "Day-To-Day"
         },
         {
           "name": "Tristan Vukcevic",
@@ -79320,6 +79461,10 @@
         {
           "name": "Javonte Green",
           "status": "Out"
+        },
+        {
+          "name": "Isaiah Joe",
+          "status": "Day-To-Day"
         },
         {
           "name": "Taurean Prince",
@@ -79372,6 +79517,10 @@
           "status": "Out"
         },
         {
+          "name": "Stephen Curry",
+          "status": "Out"
+        },
+        {
           "name": "Draymond Green",
           "status": "Day-To-Day"
         },
@@ -79414,10 +79563,6 @@
       ],
       "BKN": [
         {
-          "name": "Day'Ron Sharpe",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Nolan Traore",
           "status": "Out"
         },
@@ -79437,11 +79582,7 @@
         },
         {
           "name": "Jett Howard",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Kyrie Irving",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Dereck Lively II",
@@ -79449,10 +79590,14 @@
         },
         {
           "name": "P.J. Washington",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "TOR": [
+        {
+          "name": "Jamison Battle",
+          "status": "Day-To-Day"
+        },
         {
           "name": "Trayce Jackson-Davis",
           "status": "Out"
@@ -79473,6 +79618,10 @@
         },
         {
           "name": "Dylan Harper",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Tobias Harris",
           "status": "Out"
         },
         {
@@ -79486,13 +79635,13 @@
         {
           "name": "Jayden Quaintance",
           "status": "Out"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "status": "Day-To-Day"
         }
       ],
       "CHI": [
-        {
-          "name": "Leonard Miller",
-          "status": "Out"
-        },
         {
           "name": "Caleb Wilson",
           "status": "Out"
@@ -79530,17 +79679,19 @@
           "status": "Day-To-Day"
         },
         {
+          "name": "Quinten Post",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Richie Saunders",
           "status": "Out"
         }
       ],
-      "MIA": [
-        {
-          "name": "Nikola Jovic",
-          "status": "Day-To-Day"
-        }
-      ],
       "NOP": [
+        {
+          "name": "AJ Johnson",
+          "status": "Day-To-Day"
+        },
         {
           "name": "Bennedict Mathurin",
           "status": "Out"
@@ -79588,10 +79739,6 @@
       ],
       "SAC": [
         {
-          "name": "Keegan Murray",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Ben Simmons",
           "status": "Out"
         }
@@ -79605,7 +79752,11 @@
       "MIL": [
         {
           "name": "Nate Ament",
-          "status": "Day-To-Day"
+          "status": "Out"
+        },
+        {
+          "name": "Kasparas Jakucionis",
+          "status": "Out"
         },
         {
           "name": "Jaime Jaquez Jr.",
@@ -79623,7 +79774,7 @@
       "MIN": [
         {
           "name": "Joan Beringer",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Jaylen Clark",
@@ -79638,8 +79789,12 @@
           "status": "Out"
         },
         {
-          "name": "Terrence Shannon Jr.",
+          "name": "Bones Hyland",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Terrence Shannon Jr.",
+          "status": "Out"
         }
       ],
       "LAL": [
@@ -79684,7 +79839,7 @@
           "status": "Out"
         },
         {
-          "name": "Dean Wade",
+          "name": "Labaron Philon Jr.",
           "status": "Out"
         }
       ],
@@ -79772,7 +79927,7 @@
       "historicalFinals": 1618,
       "rosterTeams": 30,
       "previousRosterTeams": 3,
-      "injuryTeams": 30
+      "injuryTeams": 29
     }
   }
 }
