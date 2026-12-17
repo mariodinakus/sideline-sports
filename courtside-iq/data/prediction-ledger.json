@@ -55324,7 +55324,12 @@
         "marginHigh": 20.965934653851708,
         "totalLow": 188.00140416894487,
         "totalHigh": 236.90378967868952
-      }
+      },
+      "actual": {
+        "home": 109,
+        "away": 86
+      },
+      "settledAt": "2026-12-17T02:44:14.751Z"
     },
     {
       "id": "2026:401910119",
@@ -55473,7 +55478,12 @@
         "marginHigh": 23.155247182600768,
         "totalLow": 190.80331071782916,
         "totalHigh": 239.7056962275738
-      }
+      },
+      "actual": {
+        "home": 108,
+        "away": 120
+      },
+      "settledAt": "2026-12-17T02:44:14.751Z"
     },
     {
       "id": "2026:401910120",
@@ -55622,7 +55632,12 @@
         "marginHigh": 18.12801486645231,
         "totalLow": 200.7417495458715,
         "totalHigh": 249.64413505561615
-      }
+      },
+      "actual": {
+        "home": 129,
+        "away": 106
+      },
+      "settledAt": "2026-12-17T02:44:14.751Z"
     },
     {
       "id": "2026:401910121",
@@ -55771,7 +55786,12 @@
         "marginHigh": 22.642828337420543,
         "totalLow": 200.2881609376743,
         "totalHigh": 249.19054644741894
-      }
+      },
+      "actual": {
+        "home": 112,
+        "away": 130
+      },
+      "settledAt": "2026-12-17T02:44:14.751Z"
     },
     {
       "id": "2026:401910122",
@@ -57400,48 +57420,48 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T21:53:57.659Z",
+  "updatedAt": "2026-12-17T02:44:14.751Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 369,
+    "sample": 373,
     "minimum": 50,
-    "holdout": 93,
+    "holdout": 94,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.208807547918399,
-    "marginModelHoldoutMAE": 11.150228078253642,
-    "totalHoldoutMAE": 13.749574744351174,
-    "totalModelHoldoutMAE": 14.008740959051192,
-    "sigmaMargin": 14.297892622708249,
-    "sigmaTotal": 19.028075647444908,
+    "marginHoldoutMAE": 11.370058866585342,
+    "marginModelHoldoutMAE": 11.304874246960098,
+    "totalHoldoutMAE": 13.846227032060698,
+    "totalModelHoldoutMAE": 14.203859685700674,
+    "sigmaMargin": 14.383421785078571,
+    "sigmaTotal": 18.986669283014912,
     "calibration": {
       "status": "calibrated",
-      "n": 369,
+      "n": 373,
       "halfLife": 250,
       "margin": {
-        "a": -0.5942,
-        "b": 0.8162,
-        "sigma": 14.138
+        "a": -0.5396,
+        "b": 0.799,
+        "sigma": 14.278
       },
       "total": {
         "a": 6,
-        "b": 0.9542,
-        "sigma": 18.42
+        "b": 0.9562,
+        "sigma": 18.357
       }
     }
   },
   "summary": {
-    "n": 369,
-    "winnerAccuracy": 0.6531165311653117,
-    "decisiveAccuracy": 0.6830188679245283,
-    "decisiveN": 265,
-    "scoreMAE": 9.643194420843987,
-    "marginMAE": 11.10630265350248,
-    "totalMAE": 15.19145833879006,
-    "brier": 0.22153447059361198,
-    "margin80Coverage": 0.7994579945799458
+    "n": 373,
+    "winnerAccuracy": 0.6487935656836461,
+    "decisiveAccuracy": 0.6779026217228464,
+    "decisiveN": 267,
+    "scoreMAE": 9.650645587912303,
+    "marginMAE": 11.208927091533866,
+    "totalMAE": 15.182074864534469,
+    "brier": 0.22244122213788978,
+    "margin80Coverage": 0.7935656836461126
   },
   "contextCache": {
     "schema": 4,
