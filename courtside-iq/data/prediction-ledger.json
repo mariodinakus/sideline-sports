@@ -59866,7 +59866,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T14:19:17.668Z",
+  "updatedAt": "2026-12-18T23:01:19.441Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 385,
@@ -59911,7 +59911,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-18T14:19:17.668Z",
+    "updatedAt": "2026-12-18T23:01:19.441Z",
     "homeGames": {
       "CHA": [
         {
@@ -81371,6 +81371,10 @@
           "status": "Out"
         },
         {
+          "name": "Anthony Davis",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Tristan Vukcevic",
           "status": "Out"
         },
@@ -81386,10 +81390,14 @@
         },
         {
           "name": "Mohamed Diawara",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Miles McBride",
+          "status": "Out"
+        },
+        {
+          "name": "Landry Shamet",
           "status": "Out"
         }
       ],
@@ -81400,7 +81408,7 @@
         },
         {
           "name": "Jamison Battle",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Trayce Jackson-Davis",
@@ -81413,10 +81421,6 @@
         {
           "name": "Kevin McCullar Jr.",
           "status": "Day-To-Day"
-        },
-        {
-          "name": "Collin Murray-Boyles",
-          "status": "Out"
         }
       ],
       "GSW": [
@@ -81430,11 +81434,11 @@
         },
         {
           "name": "Draymond Green",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "De'Anthony Melton",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Moses Moody",
@@ -81467,11 +81471,11 @@
       ],
       "BKN": [
         {
-          "name": "Nolan Traore",
+          "name": "Egor Demin",
           "status": "Out"
         },
         {
-          "name": "Moritz Wagner",
+          "name": "Nolan Traore",
           "status": "Out"
         }
       ],
@@ -81479,6 +81483,10 @@
         {
           "name": "Paolo Banchero",
           "status": "Out"
+        },
+        {
+          "name": "Wendell Carter Jr.",
+          "status": "Day-To-Day"
         },
         {
           "name": "Jonathan Isaac",
@@ -81522,6 +81530,16 @@
       "CLE": [
         {
           "name": "Nae'Qwan Tomlin",
+          "status": "Out"
+        }
+      ],
+      "MIA": [
+        {
+          "name": "Davion Mitchell",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Andrew Wiggins",
           "status": "Out"
         }
       ],
@@ -81582,7 +81600,7 @@
       "MIL": [
         {
           "name": "Nate Ament",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Tyler Herro",
@@ -81593,8 +81611,8 @@
           "status": "Out"
         },
         {
-          "name": "Kyle Kuzma",
-          "status": "Out"
+          "name": "Caris LeVert",
+          "status": "Day-To-Day"
         },
         {
           "name": "Myles Turner",
@@ -81633,14 +81651,6 @@
           "status": "Out"
         },
         {
-          "name": "Bones Hyland",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Jonathan Kuminga",
-          "status": "Day-To-Day"
-        },
-        {
           "name": "Terrence Shannon Jr.",
           "status": "Out"
         }
@@ -81670,7 +81680,7 @@
         },
         {
           "name": "Bryce McGowens",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "SAC": [
@@ -81752,7 +81762,7 @@
         },
         {
           "name": "Aaron Wiggins",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "DAL": [
@@ -81770,11 +81780,7 @@
         },
         {
           "name": "Kyrie Irving",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Tobi Lawal",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Dereck Lively II",
@@ -81810,7 +81816,7 @@
         },
         {
           "name": "Tyrese Haliburton",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Quenton Jackson",
@@ -81877,7 +81883,7 @@
       "historicalFinals": 1634,
       "rosterTeams": 29,
       "previousRosterTeams": 3,
-      "injuryTeams": 28
+      "injuryTeams": 29
     }
   }
 }
