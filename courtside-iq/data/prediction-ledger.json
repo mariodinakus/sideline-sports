@@ -57631,7 +57631,12 @@
         "marginHigh": 16.805616199336185,
         "totalLow": 187.65628897071218,
         "totalHigh": 236.06759197601718
-      }
+      },
+      "actual": {
+        "home": 121,
+        "away": 109
+      },
+      "settledAt": "2026-12-19T02:32:57.013Z"
     },
     {
       "id": "2026:401910135",
@@ -57785,7 +57790,12 @@
         "marginHigh": 13.178117570251542,
         "totalLow": 194.4842684955986,
         "totalHigh": 242.8955715009036
-      }
+      },
+      "actual": {
+        "home": 108,
+        "away": 105
+      },
+      "settledAt": "2026-12-19T02:32:57.013Z"
     },
     {
       "id": "2026:401910139",
@@ -59866,48 +59876,48 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T23:01:19.441Z",
+  "updatedAt": "2026-12-19T02:32:57.013Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 385,
+    "sample": 387,
     "minimum": 50,
     "holdout": 97,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.1809450327324,
-    "marginModelHoldoutMAE": 11.10045080462251,
-    "totalHoldoutMAE": 13.724444610089378,
-    "totalModelHoldoutMAE": 14.21272724138189,
-    "sigmaMargin": 14.288165371835735,
-    "sigmaTotal": 18.83684853660943,
+    "marginHoldoutMAE": 11.067397446151318,
+    "marginModelHoldoutMAE": 11.035963353154234,
+    "totalHoldoutMAE": 13.822901963685146,
+    "totalModelHoldoutMAE": 14.338808008251107,
+    "sigmaMargin": 14.273261350519505,
+    "sigmaTotal": 18.81294475502162,
     "calibration": {
       "status": "calibrated",
-      "n": 385,
+      "n": 387,
       "halfLife": 250,
       "margin": {
-        "a": -0.5358,
-        "b": 0.8029,
-        "sigma": 14.13
+        "a": -0.4207,
+        "b": 0.7916,
+        "sigma": 14.106
       },
       "total": {
         "a": 6,
-        "b": 0.9538,
-        "sigma": 18.141
+        "b": 0.9527,
+        "sigma": 18.102
       }
     }
   },
   "summary": {
-    "n": 385,
-    "winnerAccuracy": 0.6545454545454545,
-    "decisiveAccuracy": 0.6838235294117647,
-    "decisiveN": 272,
-    "scoreMAE": 9.5702653329717,
-    "marginMAE": 11.08639250935522,
-    "totalMAE": 15.081008872491331,
-    "brier": 0.22123591547224788,
-    "margin80Coverage": 0.7974025974025974
+    "n": 387,
+    "winnerAccuracy": 0.6511627906976745,
+    "decisiveAccuracy": 0.6813186813186813,
+    "decisiveN": 273,
+    "scoreMAE": 9.554599089463297,
+    "marginMAE": 11.08441415021233,
+    "totalMAE": 15.064641848666792,
+    "brier": 0.22189536997875958,
+    "margin80Coverage": 0.7984496124031008
   },
   "contextCache": {
     "schema": 4,
