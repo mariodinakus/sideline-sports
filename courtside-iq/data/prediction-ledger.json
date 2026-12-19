@@ -61408,7 +61408,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T18:44:37.811Z",
+  "updatedAt": "2026-12-19T22:29:23.178Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 397,
@@ -61453,7 +61453,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-19T14:33:30.120Z",
+    "updatedAt": "2026-12-19T22:29:23.178Z",
     "homeGames": {
       "CHA": [
         {
@@ -81700,10 +81700,6 @@
             "name": "Norman Powell"
           },
           {
-            "id": "4593049",
-            "name": "Orlando Robinson"
-          },
-          {
             "id": "4898010",
             "name": "Jaylin Sellers"
           },
@@ -83757,21 +83753,9 @@
         {
           "name": "Kon Knueppel",
           "status": "Out"
-        },
-        {
-          "name": "Brandon Miller",
-          "status": "Day-To-Day"
         }
       ],
       "POR": [
-        {
-          "name": "Yang Hansen",
-          "status": "Out"
-        },
-        {
-          "name": "Jrue Holiday",
-          "status": "Out"
-        },
         {
           "name": "Vit Krejci",
           "status": "Out"
@@ -83869,6 +83853,26 @@
           "status": "Day-To-Day"
         },
         {
+          "name": "Josh Giddey",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Tre Jones",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Norman Powell",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Jalen Smith",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Patrick Williams",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Caleb Wilson",
           "status": "Out"
         }
@@ -83877,24 +83881,20 @@
         {
           "name": "Trevon Brazile",
           "status": "Out"
-        },
-        {
-          "name": "Kris Dunn",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Rui Hachimura",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Derrick Jones Jr.",
-          "status": "Day-To-Day"
         }
       ],
       "LAL": [
         {
+          "name": "Luka Doncic",
+          "status": "Out"
+        },
+        {
           "name": "Bronny James",
           "status": "Out"
+        },
+        {
+          "name": "Adou Thiero",
+          "status": "Day-To-Day"
         },
         {
           "name": "Matisse Thybulle",
@@ -83902,10 +83902,6 @@
         }
       ],
       "BKN": [
-        {
-          "name": "Egor Demin",
-          "status": "Day-To-Day"
-        },
         {
           "name": "Nolan Traore",
           "status": "Out"
@@ -83921,6 +83917,10 @@
           "status": "Day-To-Day"
         },
         {
+          "name": "Tre Johnson",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Tristan Vukcevic",
           "status": "Out"
         },
@@ -83932,7 +83932,7 @@
       "TOR": [
         {
           "name": "Scottie Barnes",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Jamison Battle",
@@ -83952,6 +83952,10 @@
         },
         {
           "name": "Jakob Poeltl",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Jamal Shead",
           "status": "Day-To-Day"
         }
       ],
@@ -84042,7 +84046,7 @@
       "SAC": [
         {
           "name": "Keegan Murray",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Ben Simmons",
@@ -84060,7 +84064,7 @@
         },
         {
           "name": "Ajay Mitchell",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Thomas Sorber",
@@ -84095,6 +84099,10 @@
         {
           "name": "Bryce McGowens",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Trendon Watford",
+          "status": "Day-To-Day"
         }
       ],
       "SAS": [
@@ -84114,10 +84122,6 @@
       "BOS": [
         {
           "name": "Neemias Queta",
-          "status": "Day-To-Day"
-        },
-        {
-          "name": "Baylor Scheierman",
           "status": "Day-To-Day"
         }
       ],
