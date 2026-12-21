@@ -60256,7 +60256,12 @@
         "marginHigh": 14.820749411602161,
         "totalLow": 195.35633110805145,
         "totalHigh": 243.6858305456617
-      }
+      },
+      "actual": {
+        "home": 108,
+        "away": 106
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910151",
@@ -60405,7 +60410,12 @@
         "marginHigh": 19.510056564675274,
         "totalLow": 198.46330249609878,
         "totalHigh": 246.79280193370903
-      }
+      },
+      "actual": {
+        "home": 96,
+        "away": 105
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910152",
@@ -60536,7 +60546,12 @@
         "marginHigh": 22.930231574719663,
         "totalLow": 210.47903794548796,
         "totalHigh": 258.8085373830982
-      }
+      },
+      "actual": {
+        "home": 119,
+        "away": 115
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910153",
@@ -60685,7 +60700,12 @@
         "marginHigh": 26.92132850560661,
         "totalLow": 207.13130290727665,
         "totalHigh": 255.4608023448869
-      }
+      },
+      "actual": {
+        "home": 119,
+        "away": 107
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910154",
@@ -60834,7 +60854,12 @@
         "marginHigh": 18.23525282286743,
         "totalLow": 198.30588485106242,
         "totalHigh": 246.63538428867267
-      }
+      },
+      "actual": {
+        "home": 110,
+        "away": 120
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910155",
@@ -60983,7 +61008,12 @@
         "marginHigh": 11.53861027268513,
         "totalLow": 204.14088662973217,
         "totalHigh": 252.47038606734242
-      }
+      },
+      "actual": {
+        "home": 96,
+        "away": 109
+      },
+      "settledAt": "2026-12-21T02:33:53.820Z"
     },
     {
       "id": "2026:401910156",
@@ -62933,48 +62963,48 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T22:44:06.220Z",
+  "updatedAt": "2026-12-21T02:33:53.820Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 402,
+    "sample": 408,
     "minimum": 50,
-    "holdout": 101,
+    "holdout": 102,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.11643719891345,
-    "marginModelHoldoutMAE": 11.101069911240558,
-    "totalHoldoutMAE": 13.610987017058159,
-    "totalModelHoldoutMAE": 14.55850073977511,
-    "sigmaMargin": 14.17913553795966,
-    "sigmaTotal": 18.841222604882628,
+    "marginHoldoutMAE": 10.788760757040093,
+    "marginModelHoldoutMAE": 10.797582635027824,
+    "totalHoldoutMAE": 13.526585011054546,
+    "totalModelHoldoutMAE": 14.193493472160007,
+    "sigmaMargin": 14.10027565188335,
+    "sigmaTotal": 18.775845760346716,
     "calibration": {
       "status": "calibrated",
-      "n": 402,
+      "n": 408,
       "halfLife": 250,
       "margin": {
-        "a": -0.6632,
-        "b": 0.8001,
-        "sigma": 13.961
+        "a": -0.7612,
+        "b": 0.807,
+        "sigma": 13.833
       },
       "total": {
         "a": 6,
-        "b": 0.9517,
-        "sigma": 18.182
+        "b": 0.9497,
+        "sigma": 18.103
       }
     }
   },
   "summary": {
-    "n": 402,
-    "winnerAccuracy": 0.654228855721393,
-    "decisiveAccuracy": 0.6810035842293907,
-    "decisiveN": 279,
-    "scoreMAE": 9.526706453194715,
-    "marginMAE": 11.001295350245973,
-    "totalMAE": 15.060792652964142,
-    "brier": 0.2219540255458071,
-    "margin80Coverage": 0.8009950248756219
+    "n": 408,
+    "winnerAccuracy": 0.6519607843137255,
+    "decisiveAccuracy": 0.6819787985865724,
+    "decisiveN": 283,
+    "scoreMAE": 9.468690036375634,
+    "marginMAE": 10.929057791707402,
+    "totalMAE": 14.995986817652918,
+    "brier": 0.22164047308892249,
+    "margin80Coverage": 0.803921568627451
   },
   "contextCache": {
     "schema": 4,
