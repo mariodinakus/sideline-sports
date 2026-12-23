@@ -65727,7 +65727,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T10:47:14.835Z",
+  "updatedAt": "2026-12-23T18:09:04.233Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 424,
@@ -65772,7 +65772,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-23T10:47:14.835Z",
+    "updatedAt": "2026-12-23T18:09:04.233Z",
     "homeGames": {
       "ATL": [
         {
@@ -88458,6 +88458,10 @@
           "status": "Out"
         },
         {
+          "name": "Jase Richardson",
+          "status": "Out"
+        },
+        {
           "name": "Franz Wagner",
           "status": "Out"
         }
@@ -88478,6 +88482,10 @@
           "status": "Out"
         },
         {
+          "name": "Anthony Davis",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Tristan Vukcevic",
           "status": "Out"
         },
@@ -88493,7 +88501,7 @@
         },
         {
           "name": "Jaylon Tyson",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Peyton Watson",
@@ -88504,6 +88512,10 @@
         {
           "name": "Neemias Queta",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Amari Williams",
+          "status": "Out"
         }
       ],
       "POR": [
@@ -88529,10 +88541,6 @@
         }
       ],
       "BKN": [
-        {
-          "name": "Day'Ron Sharpe",
-          "status": "Day-To-Day"
-        },
         {
           "name": "Nolan Traore",
           "status": "Out"
@@ -88564,6 +88572,10 @@
         {
           "name": "Jalen Smith",
           "status": "Out"
+        },
+        {
+          "name": "Patrick Williams",
+          "status": "Day-To-Day"
         },
         {
           "name": "Caleb Wilson",
@@ -88687,7 +88699,7 @@
         },
         {
           "name": "Jakob Poeltl",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ],
       "MIL": [
@@ -88731,7 +88743,7 @@
         },
         {
           "name": "Terrence Shannon Jr.",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "NOP": [
@@ -88741,6 +88753,10 @@
         },
         {
           "name": "Karlo Matkovic",
+          "status": "Out"
+        },
+        {
+          "name": "Zion Williamson",
           "status": "Out"
         }
       ],
@@ -88771,10 +88787,14 @@
         },
         {
           "name": "Jaylin Williams",
-          "status": "Out"
+          "status": "Day-To-Day"
         }
       ],
       "PHX": [
+        {
+          "name": "Miles Bridges",
+          "status": "Day-To-Day"
+        },
         {
           "name": "Dillon Brooks",
           "status": "Out"
@@ -88903,7 +88923,7 @@
         },
         {
           "name": "Stephen Curry",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "Draymond Green",
@@ -88911,7 +88931,7 @@
         },
         {
           "name": "Al Horford",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "name": "De'Anthony Melton",
