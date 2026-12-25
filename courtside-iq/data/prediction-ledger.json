@@ -65948,7 +65948,12 @@
         "marginHigh": 14.812411190941427,
         "totalLow": 187.98942532426327,
         "totalHigh": 236.26288620964135
-      }
+      },
+      "actual": {
+        "home": 91,
+        "away": 93
+      },
+      "settledAt": "2026-12-25T20:48:32.197Z"
     },
     {
       "id": "2026:401909098",
@@ -67585,50 +67590,199 @@
         "totalLow": 196.1829150175312,
         "totalHigh": 244.4563759029093
       }
+    },
+    {
+      "id": "2026:401910194",
+      "season": 2026,
+      "tip": "2026-12-27T03:30:00.000Z",
+      "lockedAt": "2026-12-25T20:48:32.197Z",
+      "home": "LA Clippers",
+      "away": "Memphis Grizzlies",
+      "homeCode": "LAC",
+      "awayCode": "MEM",
+      "model": "multi-model-ensemble",
+      "features": [
+        1,
+        -0.23364086924819105,
+        -0.15758634122978493,
+        -0.3301830845481045,
+        0.08461076586678676
+      ],
+      "pick": "AWAY",
+      "modelVotes": [
+        {
+          "id": "scoring",
+          "label": "Attack / defence",
+          "margin": -2.8,
+          "total": 226.06,
+          "homeWinProb": 0.4076,
+          "why": "Blended points for and against",
+          "weight": 0.109
+        },
+        {
+          "id": "net",
+          "label": "Net-rating strength",
+          "margin": -0.75,
+          "total": 226.06,
+          "homeWinProb": 0.475,
+          "why": "Smoothed net points per game",
+          "weight": 0.113
+        },
+        {
+          "id": "pyth",
+          "label": "Pythagorean expectation",
+          "margin": -3.48,
+          "total": 226.06,
+          "homeWinProb": 0.3858,
+          "why": "Pythagorean expectation",
+          "weight": 0.11
+        },
+        {
+          "id": "bayes",
+          "label": "Bayesian win rates",
+          "margin": -6.59,
+          "total": 226.06,
+          "homeWinProb": 0.2914,
+          "why": "Beta(6,6) prior and Log5",
+          "weight": 0.113
+        },
+        {
+          "id": "form",
+          "label": "Last-10 form",
+          "margin": -4.74,
+          "total": 226.06,
+          "homeWinProb": 0.3465,
+          "why": "Past ten real results",
+          "weight": 0.113
+        },
+        {
+          "id": "momentum",
+          "label": "Recency-weighted form",
+          "margin": -8.82,
+          "total": 224.03,
+          "homeWinProb": 0.2311,
+          "why": "Exponentially weighted real match form",
+          "weight": 0.112
+        },
+        {
+          "id": "elo",
+          "label": "Historical Elo",
+          "margin": 0.79,
+          "total": 226.06,
+          "homeWinProb": 0.5263,
+          "why": "Chronological completed-game Elo",
+          "weight": 0.108
+        },
+        {
+          "id": "conditions",
+          "label": "Rest / roster / availability",
+          "margin": -2.34,
+          "total": 226.06,
+          "homeWinProb": 0.4228,
+          "why": "Rest days / verified OUT counts / roster overlap",
+          "weight": 0.109
+        },
+        {
+          "id": "ridge",
+          "label": "Online / validated ridge",
+          "margin": -2.67,
+          "total": 226.06,
+          "homeWinProb": 0.412,
+          "why": "Online ridge trained and prequentially tested on prior final games",
+          "weight": 0.112
+        }
+      ],
+      "conditions": {
+        "formH": {
+          "games": 111,
+          "last10": -8.7,
+          "last5": -15,
+          "ewma": -11.438929912978626,
+          "avgPoints": 106.7,
+          "avgAgainst": 115.4,
+          "restDays": 3
+        },
+        "formA": {
+          "games": 115,
+          "last10": 4.7,
+          "last5": 4,
+          "ewma": 9.923060209574878,
+          "avgPoints": 110.9,
+          "avgAgainst": 106.2,
+          "restDays": 3.1041666666666665
+        },
+        "rosterH": null,
+        "rosterA": null,
+        "restGapDays": -0.10416666666666652,
+        "outH": 4,
+        "outA": 5,
+        "sourceCoverage": {
+          "roster": true,
+          "previousRoster": false,
+          "injuries": true,
+          "rest": true,
+          "form": true,
+          "elo": true,
+          "note": "Context proxies are conservative; player minutes, opponent-adjusted strength and verified starting lineups may be unavailable."
+        }
+      },
+      "forecast": {
+        "homePts": 108.06133151672007,
+        "awayPts": 112.07275791558097,
+        "margin": -4.0114263988608885,
+        "total": 220.13408943230104,
+        "rawMargin": -3.5153220068716355,
+        "rawTotal": 225.8321972498429,
+        "homeWinProb": 0.3897648804990625,
+        "marginLow": -22.376037898860886,
+        "marginHigh": 14.353185101139111,
+        "totalLow": 195.96364173110808,
+        "totalHigh": 244.304537133494
+      }
     }
   ],
-  "updatedAt": "2026-12-25T15:05:43.462Z",
+  "updatedAt": "2026-12-25T20:48:32.197Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 439,
+    "sample": 440,
     "minimum": 50,
     "holdout": 110,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.649485469445422,
-    "marginModelHoldoutMAE": 11.607648422860619,
-    "totalHoldoutMAE": 14.288535616580763,
-    "totalModelHoldoutMAE": 14.96925161229754,
-    "sigmaMargin": 14.395685370284385,
-    "sigmaTotal": 18.834013844710732,
+    "marginHoldoutMAE": 11.560232074440174,
+    "marginModelHoldoutMAE": 11.554177813576693,
+    "totalHoldoutMAE": 14.354029680584905,
+    "totalModelHoldoutMAE": 15.074085533028905,
+    "sigmaMargin": 14.379516638725086,
+    "sigmaTotal": 18.860323593455544,
     "calibration": {
       "status": "calibrated",
-      "n": 439,
+      "n": 440,
       "halfLife": 250,
       "margin": {
-        "a": -1.2259,
-        "b": 0.7955,
-        "sigma": 14.358
+        "a": -1.2178,
+        "b": 0.7947,
+        "sigma": 14.33
       },
       "total": {
         "a": 6,
-        "b": 0.9459,
-        "sigma": 18.255
+        "b": 0.9482,
+        "sigma": 18.326
       }
     }
   },
   "summary": {
-    "n": 439,
-    "winnerAccuracy": 0.6469248291571754,
-    "decisiveAccuracy": 0.6821192052980133,
-    "decisiveN": 302,
-    "scoreMAE": 9.539309282646654,
-    "marginMAE": 11.135054574798254,
-    "totalMAE": 15.115520508662547,
-    "brier": 0.2219479879464641,
-    "margin80Coverage": 0.7949886104783599
+    "n": 440,
+    "winnerAccuracy": 0.6477272727272727,
+    "decisiveAccuracy": 0.6831683168316832,
+    "decisiveN": 303,
+    "scoreMAE": 9.549590574921266,
+    "marginMAE": 11.113356913739755,
+    "totalMAE": 15.14509013424957,
+    "brier": 0.2218096226802524,
+    "margin80Coverage": 0.7954545454545454
   },
   "contextCache": {
     "schema": 4,
