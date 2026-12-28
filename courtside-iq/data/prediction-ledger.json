@@ -68106,7 +68106,12 @@
         "marginHigh": 23.83960891256858,
         "totalLow": 204.4758248903807,
         "totalHigh": 252.6174568955692
-      }
+      },
+      "actual": {
+        "home": 123,
+        "away": 104
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910197",
@@ -68260,7 +68265,12 @@
         "marginHigh": 18.930984729822484,
         "totalLow": 197.67977839905294,
         "totalHigh": 245.82141040424145
-      }
+      },
+      "actual": {
+        "home": 123,
+        "away": 129
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910198",
@@ -68414,7 +68424,12 @@
         "marginHigh": 22.620353241604167,
         "totalLow": 186.36277699740572,
         "totalHigh": 234.50440900259423
-      }
+      },
+      "actual": {
+        "home": 115,
+        "away": 106
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910199",
@@ -68563,7 +68578,12 @@
         "marginHigh": 25.917129410383332,
         "totalLow": 194.77805778305768,
         "totalHigh": 242.9196897882462
-      }
+      },
+      "actual": {
+        "home": 113,
+        "away": 92
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910200",
@@ -68694,7 +68714,12 @@
         "marginHigh": 16.611356942301825,
         "totalLow": 204.2423979826737,
         "totalHigh": 252.38402998786222
-      }
+      },
+      "actual": {
+        "home": 117,
+        "away": 122
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910201",
@@ -68843,7 +68868,12 @@
         "marginHigh": 21.00739612122533,
         "totalLow": 191.83383470308152,
         "totalHigh": 239.97546670827003
-      }
+      },
+      "actual": {
+        "home": 104,
+        "away": 97
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910202",
@@ -68992,7 +69022,12 @@
         "marginHigh": 22.851668786809906,
         "totalLow": 195.87636096712205,
         "totalHigh": 244.01799297231057
-      }
+      },
+      "actual": {
+        "home": 132,
+        "away": 96
+      },
+      "settledAt": "2026-12-28T03:12:01.939Z"
     },
     {
       "id": "2026:401910203",
@@ -70187,48 +70222,48 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T23:11:21.116Z",
+  "updatedAt": "2026-12-28T03:12:01.939Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 453,
+    "sample": 460,
     "minimum": 50,
-    "holdout": 114,
+    "holdout": 115,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.10029730137063,
-    "marginModelHoldoutMAE": 11.06137789702001,
-    "totalHoldoutMAE": 13.52333923200661,
-    "totalModelHoldoutMAE": 14.218333876875475,
-    "sigmaMargin": 14.448773806172092,
-    "sigmaTotal": 18.693023817771948,
+    "marginHoldoutMAE": 10.96681855623094,
+    "marginModelHoldoutMAE": 10.986825060127527,
+    "totalHoldoutMAE": 13.181057189465594,
+    "totalModelHoldoutMAE": 13.925845588456491,
+    "sigmaMargin": 14.450652012345223,
+    "sigmaTotal": 18.64505197431902,
     "calibration": {
       "status": "calibrated",
-      "n": 453,
+      "n": 460,
       "halfLife": 250,
       "margin": {
-        "a": -1.3291,
-        "b": 0.8068,
-        "sigma": 14.448
+        "a": -1.1894,
+        "b": 0.8453,
+        "sigma": 14.45
       },
       "total": {
         "a": 6,
-        "b": 0.9503,
-        "sigma": 18.074
+        "b": 0.9517,
+        "sigma": 17.994
       }
     }
   },
   "summary": {
-    "n": 453,
-    "winnerAccuracy": 0.6467991169977925,
-    "decisiveAccuracy": 0.6818181818181818,
-    "decisiveN": 308,
-    "scoreMAE": 9.490127615640105,
-    "marginMAE": 11.150582177241402,
-    "totalMAE": 14.916064101440375,
-    "brier": 0.22228039623773377,
-    "margin80Coverage": 0.7947019867549668
+    "n": 460,
+    "winnerAccuracy": 0.65,
+    "decisiveAccuracy": 0.6858974358974359,
+    "decisiveN": 312,
+    "scoreMAE": 9.48253703801627,
+    "marginMAE": 11.151065926499756,
+    "totalMAE": 14.884418749956872,
+    "brier": 0.2214505406240689,
+    "margin80Coverage": 0.7956521739130434
   },
   "contextCache": {
     "schema": 4,
