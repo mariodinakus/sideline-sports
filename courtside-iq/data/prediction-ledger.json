@@ -73890,7 +73890,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T17:56:07.775Z",
+  "updatedAt": "2026-12-30T23:56:48.373Z",
   "model": {
     "status": "baseline-holdout-rejected",
     "sample": 477,
@@ -73935,7 +73935,7 @@
   },
   "contextCache": {
     "schema": 4,
-    "updatedAt": "2026-12-30T17:56:07.775Z",
+    "updatedAt": "2026-12-30T23:56:48.373Z",
     "homeGames": {
       "DET": [
         {
@@ -95647,20 +95647,12 @@
           "status": "Out"
         },
         {
-          "name": "Jalen Duren",
-          "status": "Out"
-        },
-        {
           "name": "Ugonna Onyenso",
           "status": "Day-To-Day"
         },
         {
           "name": "Taurean Prince",
           "status": "Out"
-        },
-        {
-          "name": "Tolu Smith",
-          "status": "Day-To-Day"
         }
       ],
       "NOP": [
@@ -95670,17 +95662,13 @@
         },
         {
           "name": "Michael Porter Jr.",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "TOR": [
         {
           "name": "Scottie Barnes",
           "status": "Out"
-        },
-        {
-          "name": "Nate Bittle",
-          "status": "Day-To-Day"
         },
         {
           "name": "Trayce Jackson-Davis",
@@ -95696,7 +95684,7 @@
         },
         {
           "name": "Immanuel Quickley",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "WAS": [
@@ -95706,11 +95694,11 @@
         },
         {
           "name": "Kyshawn George",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Draymond Green",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Moses Moody",
@@ -95746,7 +95734,7 @@
       "BOS": [
         {
           "name": "Devin Carter",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "PHX": [
@@ -95765,11 +95753,15 @@
       ],
       "PHI": [
         {
-          "name": "Jaylen Brown",
-          "status": "Day-To-Day"
+          "name": "Joel Embiid",
+          "status": "Out"
         },
         {
           "name": "Ariel Hukporti",
+          "status": "Out"
+        },
+        {
+          "name": "LeBron James",
           "status": "Out"
         }
       ],
@@ -95777,6 +95769,10 @@
         {
           "name": "Josh Green",
           "status": "Out"
+        },
+        {
+          "name": "Jaxson Hayes",
+          "status": "Day-To-Day"
         },
         {
           "name": "Jusuf Nurkic",
@@ -95819,11 +95815,19 @@
           "status": "Out"
         },
         {
+          "name": "Gary Payton II",
+          "status": "Out"
+        },
+        {
           "name": "Will Richard",
           "status": "Day-To-Day"
         }
       ],
       "HOU": [
+        {
+          "name": "Kevin Durant",
+          "status": "Out"
+        },
         {
           "name": "Tari Eason",
           "status": "Day-To-Day"
@@ -95831,6 +95835,14 @@
         {
           "name": "Julian Phillips",
           "status": "Day-To-Day"
+        },
+        {
+          "name": "Alperen Sengun",
+          "status": "Day-To-Day"
+        },
+        {
+          "name": "Fred VanVleet",
+          "status": "Out"
         }
       ],
       "CHA": [
@@ -95890,11 +95902,11 @@
         },
         {
           "name": "Kyle Kuzma",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Ryan Rollins",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Myles Turner",
@@ -95921,8 +95933,16 @@
           "status": "Out"
         },
         {
+          "name": "Baba Miller",
+          "status": "Day-To-Day"
+        },
+        {
           "name": "Jordan Miller",
           "status": "Out"
+        },
+        {
+          "name": "Keaton Wagler",
+          "status": "Day-To-Day"
         }
       ],
       "IND": [
@@ -95972,7 +95992,7 @@
         },
         {
           "name": "Jaylen Clark",
-          "status": "Day-To-Day"
+          "status": "Out"
         },
         {
           "name": "Anthony Edwards",
@@ -96006,7 +96026,7 @@
         },
         {
           "name": "Derrick Jones Jr.",
-          "status": "Day-To-Day"
+          "status": "Out"
         }
       ],
       "SAC": [
@@ -96058,10 +96078,6 @@
         },
         {
           "name": "Jalen Williams",
-          "status": "Out"
-        },
-        {
-          "name": "Jaylin Williams",
           "status": "Out"
         }
       ],
