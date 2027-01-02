@@ -74116,7 +74116,12 @@
         "marginHigh": 7.141943934500997,
         "totalLow": 196.9890262484946,
         "totalHigh": 244.57579173633002
-      }
+      },
+      "actual": {
+        "home": 101,
+        "away": 120
+      },
+      "settledAt": "2027-01-02T01:32:13.578Z"
     },
     {
       "id": "2026:401910236",
@@ -76328,48 +76333,48 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T20:22:40.406Z",
+  "updatedAt": "2027-01-02T01:32:13.578Z",
   "model": {
     "status": "baseline-holdout-rejected",
-    "sample": 492,
+    "sample": 493,
     "minimum": 50,
-    "holdout": 123,
+    "holdout": 124,
     "marginWeights": null,
     "totalWeights": null,
     "marginValidated": false,
     "totalValidated": false,
-    "marginHoldoutMAE": 11.125957385057555,
-    "marginModelHoldoutMAE": 11.267240890983945,
-    "totalHoldoutMAE": 13.725783556607182,
-    "totalModelHoldoutMAE": 13.98715895975163,
-    "sigmaMargin": 14.397557947415123,
-    "sigmaTotal": 18.53461919112521,
+    "marginHoldoutMAE": 11.098859329407905,
+    "marginModelHoldoutMAE": 11.238605332271332,
+    "totalHoldoutMAE": 13.616846519921541,
+    "totalModelHoldoutMAE": 13.887587934025342,
+    "sigmaMargin": 14.387200451069795,
+    "sigmaTotal": 18.515814454228234,
     "calibration": {
       "status": "calibrated",
-      "n": 492,
+      "n": 493,
       "halfLife": 250,
       "margin": {
-        "a": -1.29,
-        "b": 0.9394,
-        "sigma": 14.349
+        "a": -1.339,
+        "b": 0.9492,
+        "sigma": 14.329
       },
       "total": {
         "a": 6,
         "b": 0.9498,
-        "sigma": 17.838
+        "sigma": 17.805
       }
     }
   },
   "summary": {
-    "n": 492,
-    "winnerAccuracy": 0.6605691056910569,
-    "decisiveAccuracy": 0.7018072289156626,
-    "decisiveN": 332,
-    "scoreMAE": 9.407580408331336,
-    "marginMAE": 11.11121633639125,
-    "totalMAE": 14.825039643244333,
-    "brier": 0.2188992314515112,
-    "margin80Coverage": 0.7947154471544715
+    "n": 493,
+    "winnerAccuracy": 0.6612576064908722,
+    "decisiveAccuracy": 0.7027027027027027,
+    "decisiveN": 333,
+    "scoreMAE": 9.396374158501557,
+    "marginMAE": 11.10443049896348,
+    "totalMAE": 14.795409929987423,
+    "brier": 0.21855044610777669,
+    "margin80Coverage": 0.795131845841785
   },
   "contextCache": {
     "schema": 4,
